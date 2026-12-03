@@ -11,3 +11,15 @@ Ngân hàng tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin TCBS 04/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Báo cáo cập nhật KQKD Q3/2026 (TCBS, đề ngày 27/11)
+- **TCBS: EIB "chưa phải là một cơ hội đầu tư hấp dẫn của ngành ngân hàng trong thời điểm này" (2026-11-30)**, do khả năng sinh lời thấp và chất lượng tài sản còn chịu áp lực.
+- **KQKD Q3/2026:** LNST mẹ 144 tỷ (−67,6%), TOI 1.343 tỷ (−19,7%), NIM riêng quý 1,9% (từ 2,3% Q2). ROE trượt 4 quý 0,7%. LNTT 9 tháng đạt 57,0% kế hoạch 1.515 tỷ (đã hạ từ 4.066 tỷ).
+- **Điểm tích cực:** bán nợ cho VAMC, nợ xấu về 2,6% (từ 3,1%); ban lãnh đạo mới đã kiện toàn; ĐHĐCĐ 14/10 bãi bỏ trần sở hữu nước ngoài; chi phí nhân viên −6,3%.
+- **Rủi ro:** nợ nhóm 2 lên 3,0% (từ 1,6%); cho vay −17,6% từ đầu năm khi cơ cấu lại danh mục; NIM còn chịu áp lực khi lãi suất cho vay giảm theo chỉ đạo.
+- **Dự phóng TCBS 2026:** LNST mẹ ~863 tỷ (−24,1%), LNTT 1.114 tỷ (73,5% kế hoạch), tín dụng −16,7%, NIM 2,0%, nợ xấu 2,9%, bao phủ nợ xấu 38,1%.
+- Giá 14.750 đ (26/11); vốn hoá 27.475 tỷ; P/B 1,0 (thấp hơn trung vị NHTMCP tư nhân ~5%); P/E 143,7 (gồm quý lỗ Q4/2025).
+- Chi tiết ngành: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [Báo cáo TCBS EIB Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_EIB_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
+
+**Quyết định của mình:**

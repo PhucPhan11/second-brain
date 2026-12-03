@@ -1,0 +1,38 @@
+# Ngành Dệt may
+
+Chủ đề ngành: 9 doanh nghiệp dệt may niêm yết TCBS theo dõi (VGT, TNG, MSH, TCM, STK, GIL, HTG, ADS, PPH). Ngành chịu tác động trực tiếp nhất từ thuế Mục 301 của Mỹ. File ghi dồn, mới nhất ở dưới.
+
+---
+
+### [[invest/daily/2026/12/2026-12-01|2026-12-01]]: Báo cáo ngành Dệt may – Cập nhật KQKD Q3/2026 (TCBS)
+**Quan điểm TCBS:** thận trọng chờ quyết định thuế quan (2026-12-01). VGT, MSH, TNG được đánh giá khả quan **nếu** mức thuế Mục 301 cuối cùng thuận lợi hơn đề xuất.
+
+**Ngành và KQKD:**
+- Xuất khẩu dệt may 10 tháng 33,74 tỷ USD (+2,2%).
+- Q3/2026, 9 DN: doanh thu 12.416 tỷ (+11,0%), LNST mẹ 793 tỷ (+18,5%). 9 tháng 2.122 tỷ (+20,3%), nhưng **99% mức tăng đến từ hệ Vinatex** (VGT, HTG, PPH).
+- Loại VGT và GIL, 7 DN còn lại: doanh thu Q3 +14,6% nhưng lợi nhuận −3,2% do chi phí lãi vay +45%.
+- Q4 dự báo giảm so với cùng kỳ, vì Q4/2025 là quý cao nhất năm (895 tỷ).
+
+**Rủi ro và yếu tố cần theo dõi:**
+- Mùa ký đơn hàng 2027 trùng giai đoạn chờ quyết định thuế, rủi ro dồn vào nhóm may xuất khẩu (TNG, MSH, HTG). → [[invest/themes/us-section-301|us-section-301]]
+- Ba quyết định của Mỹ còn mở: thuế 301 dư thừa công suất (điều trần 25/1/2027, chậm nhất 11/3/2027), sở hữu trí tuệ (chậm nhất 28/2/2027), vụ kiện thuế lao động cưỡng bức.
+- Chi phí: Brent giảm từ bình quân 123,9 USD (tháng 10) về 91,8 USD (24/11); giá bông ICE lên 79,65 cent/lb (25/11, +4,9% trong tuần); lương tối thiểu vùng +7,3–9,2% từ 1/1/2027.
+
+**Quan điểm theo mã (giá 30/11):**
+
+| Mã | Quan điểm TCBS | Giá | P/E | P/B | LNST mẹ 9T YoY |
+|---|---|---|---|---|---|
+| VGT | Khả quan nếu thuế thuận lợi | 10.400 | 4,5 | 0,64 | +53,3% |
+| MSH | Khả quan nếu thuế thuận lợi | 30.300 | 5,7 | 1,96 | −2,6% |
+| TNG | Khả quan nếu thuế thuận lợi | 15.900 | 4,3 | 1,01 | +29,0% |
+| HTG | Theo dõi | 34.300 | 4,2 | 1,12 | +15,0% |
+| TCM | Chưa hấp dẫn | 14.200 | 8,2 | 0,68 | −28,8% |
+| PPH | Chưa hấp dẫn | 26.400 | 3,9 | 0,88 | +20,1% |
+| GIL | Chưa hấp dẫn | 8.520 | 4,9 | 0,34 | lãi so với lỗ |
+| ADS | Chưa hấp dẫn | 7.330 | 5,7 | 0,59 | +2,7% |
+| STK | Chưa hấp dẫn | 6.710 | âm | 0,63 | lỗ |
+
+- Định giá nhóm: P/E trung vị 4,7, P/B trung vị 0,68; vốn hoá 18.338 tỷ; 5/9 mã đạt ngưỡng thanh khoản (HTG, PPH, ADS, STK dưới 50.000 cp/phiên).
+- Nguồn: [Báo cáo ngành Dệt may TCBS 01/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_Nganh_Det_may_Cap_nhat_KQKD_quy_3_2026.pdf)
+
+**Quyết định của mình:**

@@ -1,0 +1,19 @@
+# VPL: CTCP Vinpearl (HOSE)
+
+Khách sạn, nghỉ dưỡng, vui chơi giải trí và BĐS nghỉ dưỡng; thành viên Vingroup. File ghi dồn, mới nhất ở dưới.
+
+---
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Báo cáo cập nhật KQKD Q3/2026 (TCBS, đề ngày 27/11)
+- **TCBS: Chờ mua (2026-11-30).** Chờ vùng giá hấp dẫn hơn hoặc chờ xác nhận lợi nhuận cốt lõi khi BĐS nghỉ dưỡng ghi nhận từ Q4.
+- **KQKD Q3/2026:** doanh thu thuần 3.892 tỷ (+25,5%), LNST 649 tỷ (+283%). 9 tháng: doanh thu 10.686 tỷ (66,8% kế hoạch), LNST 2.829 tỷ (~94% kế hoạch 3.000 tỷ).
+- **Luận điểm:**
+  - Lưu trú phục hồi: công suất phòng 9 tháng 64% (từ 55%), doanh thu/phòng +29%.
+  - Vui chơi: 8,9 triệu lượt (+6%), chi tiêu/khách +20%, biên EBITDA 63%.
+  - 255 triệu USD cổ phần ưu đãi chuyển đổi từ SeaTown (Temasek) và Vietnam Oman Investment.
+  - Người mua trả trước 22.446 tỷ; tồn kho BĐS nghỉ dưỡng 23.413 tỷ (từ 5.491), phần lớn dự kiến ghi nhận Q4.
+- **Rủi ro:** ~48% lợi nhuận 9 tháng là khoản không thường xuyên (~1.365 tỷ ở Q1); Q3 chủ yếu nhờ lãi tiền gửi. ROE ~10%. P/E 48,1, dự phóng 2026 ~45,4; cổ tức 0%.
+- Giá 94.000 đ (12/11); vốn hoá 168.570 tỷ; P/B 3,7.
+- Nguồn: [Báo cáo TCBS VPL Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_VPL_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
+
+**Quyết định của mình:**

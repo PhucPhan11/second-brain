@@ -60,3 +60,30 @@ Chủ đề ngành, gồm hai nhóm: (1) vận tải biển (tàu dầu PVT, PVP
 - Nguồn: [Báo cáo ngành TCBS 25/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261125_TCBS_Bao_Cao_Nganh_Cang_Van_Tai_Bien_Q3_2026_VN.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Báo cáo sự kiện "Thuế Mục 301 – tác động tới cảng biển ở mức có thể kiểm soát" (TCBS, đề ngày 27/11)
+**Kết luận TCBS:** tác động trực tiếp lên nhóm cảng niêm yết có thể kiểm soát, vì doanh thu cảng gắn với sản lượng container chứ không gắn giá trị hàng, và hàng đi Mỹ tập trung ở hai cụm nước sâu Cái Mép – Thị Vải và Lạch Huyện.
+
+**Phân loại mức độ tác động trực tiếp:**
+
+| Mã | Giá 26/11 | Phiên 26/11 | Từ 23/11 | P/E | P/B | Tác động | Kênh chịu tác động |
+|---|---|---|---|---|---|---|---|
+| GMD | 48.850 | −6,95% | −5,9% | 11,8 | 2,3 | Cao nhất nhóm | Gemalink (Cái Mép); LDLK = 49,1% LNTT Q3 |
+| SGP | 17.062 | −1,94% | −2,7% | 9,5 | 1,2 | Trung bình | SSIT, SP-PSA, CMIT (Cái Mép); LDLK = 67,3% LNTT |
+| MVN | 49.280 | −9,74% | −10,9% | 21,0 | 3,7 | Trung bình | CMIT, SSIT, SP-PSA (Cái Mép) |
+| PHP | 42.590 | −4,51% | −5,5% | 10,2 | 2,1 | Trung bình | HTIT (Lạch Huyện, ~55% hàng đi Mỹ) |
+| VSC | 12.050 | −6,95% | −8,0% | 17,7 | 0,8 | Thấp | Khách hàng nội Á (HAH) |
+| DVP | 74.400 | −0,67% | −1,1% | 7,9 | 2,2 | Thấp | SITC 60–70% sản lượng |
+| CDN | 25.000 | 0% | −2,0% | 5,5 | 1,1 | Chưa đủ dữ liệu | Tiên Sa có tuyến thẳng Mỹ từ 9/2023 |
+| Ngành vận tải | — | — | — | 11,9 | 1,8 | | |
+
+**Hai kịch bản:**
+- Ký Hiệp định, thuế 20%: tác động không đáng kể; Gemalink tiếp tục chạy vượt công suất đến khi 2A vận hành.
+- Không ký, thuế 35%: GMD, SGP, MVN chịu qua Cái Mép, PHP qua Lạch Huyện; tốc độ lấp đầy Gemalink 2A chậm lại.
+
+- Số liệu: sản lượng Cái Mép 10T/2026 6,94 triệu TEU (+10,4%); hàng đi Mỹ chiếm 50–55% sản lượng Cái Mép (4/2025).
+- TCBS cho rằng cú giảm phiên 26/11 phản ánh tâm lý nhiều hơn mức độ phụ thuộc tuyến Mỹ của từng mã.
+- Liên quan: [[invest/themes/us-section-301|us-section-301]] · [[invest/tickers/GMD|GMD]] · [[invest/tickers/VSC|VSC]]
+- Nguồn: [Báo cáo sự kiện TCBS 27/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf)
+
+**Quyết định của mình:**

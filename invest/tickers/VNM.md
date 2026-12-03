@@ -23,3 +23,11 @@ Sản xuất sữa và sản phẩm từ sữa, có hoạt động quốc tế (
 - Nguồn: [Báo cáo TCBS VNM Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261126_VNM_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) · [1-click VNM](https://static.tcbs.com.vn/oneclick/VNM.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Cổ tức đợt 2/2026 và ĐHĐCĐ bất thường
+- Tạm ứng cổ tức đợt 2/2026 bằng tiền **15% (1.500 đ/cp)**. Chốt quyền 18/12/2026, thanh toán 25/3/2027.
+- Cùng ngày chốt danh sách cổ đông dự ĐHĐCĐ bất thường, dự kiến 21/1/2027 (bản tin chưa nêu nội dung họp).
+- Khối ngoại mua ròng VNM phiên 2/12. → [[invest/daily/2026/12/2026-12-02|2026-12-02]]
+- Nguồn: bản tin TCBS 30/11/2026
+
+**Quyết định của mình:**

@@ -49,3 +49,11 @@ File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo ngành TCBS 25/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261125_Bao-cao-nganh-Hoa-chat-Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-02|2026-12-02]]: DGC ra khỏi diện hạn chế giao dịch; CSV đóng nhà máy Đồng Nai
+- **DGC:** HoSE quyết định (30/11) đưa cổ phiếu ra khỏi diện hạn chế giao dịch từ 2/12/2026, vì doanh nghiệp đã khắc phục nguyên nhân. Cổ phiếu **vẫn thuộc diện cảnh báo** do kiểm toán ngoại trừ BCTC 2025. Tin đã có trong bản tin 1/12. → [[invest/daily/2026/12/2026-12-01|2026-12-01]]
+- **CSV:** HĐQT quyết định chấm dứt hoạt động Nhà máy Hoá chất Đồng Nai (KCN Biên Hoà 1) từ 1/1/2027. Nhà máy đã dừng sản xuất từ 6/2026 do đất thuê bị thu hồi để chuyển KCN thành khu đô thị – thương mại – dịch vụ.
+- Thị trường: nhóm Hoá chất – Phân bón tăng đồng loạt phiên 2/12.
+- Nguồn: bản tin TCBS 01/12 và 02/12/2026
+
+**Quyết định của mình:**

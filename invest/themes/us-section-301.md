@@ -37,3 +37,29 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: [Báo cáo TCBS 26/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261126_Thue_Muc_301_My_35_phan_tram_voi_Viet_Nam.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Báo cáo sự kiện TCBS về tác động lên cảng biển (đề ngày 27/11)
+**Cập nhật bối cảnh:**
+- Mức đề xuất 35% thay cho 12,5% hiện hành (không cộng dồn). Thái Lan, Malaysia, Indonesia, Campuchia đề xuất 18%; nếu ký Hiệp định, mức 20% của Việt Nam vẫn cao hơn nhóm này 2 điểm %, không ký thì chênh 17 điểm %.
+- Bốn nước kia còn có hạn ngạch ưu đãi cho dệt may dùng nguyên liệu Mỹ; Việt Nam chưa có.
+- Thuế 10–20% từ 8/2025 chưa làm giảm xuất khẩu sang Mỹ: 2025 đạt 153,1 tỷ USD (+28,4%), 10T/2026 159,8 tỷ USD (+26,6%), chiếm 32,1% tổng xuất khẩu.
+- **27/11: Thủ tướng cho biết hai bên về cơ bản đã xong phần đàm phán Hiệp định thương mại đối ứng**, chỉ còn một số nội dung kỹ thuật trước khi ký.
+- Lịch: hạn góp ý và đăng ký điều trần 5/1/2027; điều trần từ 25/1/2027; hạn chót quyết định cuối cùng 11/3/2027. Cuộc điều tra Mục 301 riêng về sở hữu trí tuệ được gia hạn đến 28/2/2027, có thể cộng thêm thuế.
+
+**Tác động lên cảng biển (TCBS): ở mức có thể kiểm soát.**
+- GMD chịu tác động lớn nhất (Gemalink ở Cái Mép; nếu hàng đi Mỹ −30% và không có hàng bù, LNTT −4,2–4,8%). → [[invest/tickers/GMD|GMD]]
+- SGP, MVN (liên doanh ở Cái Mép) và PHP (HTIT ở Lạch Huyện): trung bình. VSC, DVP: thấp (khách hàng nội Á). → [[invest/tickers/VSC|VSC]]
+- Rủi ro dài hạn: nếu thuế 35%, đơn hàng dệt may, giày dép, đồ gỗ dịch chuyển, làm chậm lấp đầy Gemalink 2A từ Q4/2027.
+- Chi tiết ngành: [[invest/themes/nganh-cang-bien|nganh-cang-bien]]
+- Nguồn: [Báo cáo sự kiện TCBS 27/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-01|2026-12-01]]: Báo cáo ngành Dệt may Q3/2026 (TCBS)
+- TCBS: ngành dệt may "thận trọng chờ quyết định thuế quan" (2026-12-01). VGT, MSH, TNG "khả quan nếu mức thuế cuối cùng thuận lợi hơn đề xuất".
+- Mùa ký đơn hàng 2027 trùng giai đoạn chờ quyết định thuế, nên rủi ro dồn vào nhóm may xuất khẩu (TNG, MSH, HTG).
+- Ba quyết định của Mỹ còn để ngỏ: thuế 301 dư thừa công suất (chậm nhất 11/3/2027), sở hữu trí tuệ (chậm nhất 28/2/2027), vụ kiện thuế lao động cưỡng bức (đến 27/11 chưa có phán quyết).
+- Chi tiết: [[invest/themes/nganh-det-may|nganh-det-may]]
+- Nguồn: [Báo cáo ngành Dệt may TCBS 01/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_Nganh_Det_may_Cap_nhat_KQKD_quy_3_2026.pdf)
+
+**Quyết định của mình:**

@@ -183,3 +183,48 @@ Danh sách báo cáo phân tích, mới nhất ở dưới. Cột Ngày link v�
 | [[invest/daily/2026/11/2026-11-26\|2026-11-26]] | 1-click | VPL | Báo cáo 1-click VPL | [PDF](https://static.tcbs.com.vn/oneclick/VPL.pdf) | (chưa fetch: vượt giới hạn) |
 | [[invest/daily/2026/11/2026-11-26\|2026-11-26]] | 1-click | CTD | Báo cáo 1-click CTD | [PDF](https://static.tcbs.com.vn/oneclick/CTD.pdf) | (chưa fetch: vượt giới hạn) |
 | [[invest/daily/2026/11/2026-11-26\|2026-11-26]] | 1-click | VPI | Báo cáo 1-click VPI | [PDF](https://static.tcbs.com.vn/oneclick/VPI.pdf) | (chưa fetch: vượt giới hạn) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | Phân tích | Chủ đề | Đề xuất thuế Mục 301 của Mỹ: tác động tới nhóm cảng biển ở mức có thể kiểm soát | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf) | [[invest/themes/nganh-cang-bien\|nganh-cang-bien]] · [[invest/themes/us-section-301\|us-section-301]] · [[invest/tickers/GMD\|GMD]] · [[invest/tickers/VSC\|VSC]] |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | Phân tích | BVH | BVH - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_BVH_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/BVH\|BVH]] |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | Phân tích | DXG | DXG - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_DXG_Bao_cao_cap_nhat_KQKD_Quy_3_Nam_2026.pdf) | [[invest/tickers/DXG\|DXG]] |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | Phân tích | EIB | EIB - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_EIB_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/EIB\|EIB]] |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | Phân tích | GEL | GEL - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_GEL_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/GEL\|GEL]] |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | Phân tích | VPL | VPL - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_VPL_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/VPL\|VPL]] |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | IDC | Báo cáo 1-click IDC (khuyến nghị Nắm giữ) | [PDF](https://static.tcbs.com.vn/oneclick/IDC.pdf) | [[invest/tickers/IDC\|IDC]] |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | VIC | Báo cáo 1-click VIC | [PDF](https://static.tcbs.com.vn/oneclick/VIC.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | VCB | Báo cáo 1-click VCB | [PDF](https://static.tcbs.com.vn/oneclick/VCB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | MSN | Báo cáo 1-click MSN | [PDF](https://static.tcbs.com.vn/oneclick/MSN.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | VPB | Báo cáo 1-click VPB | [PDF](https://static.tcbs.com.vn/oneclick/VPB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | FPT | Báo cáo 1-click FPT | [PDF](https://static.tcbs.com.vn/oneclick/FPT.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | TCB | Báo cáo 1-click TCB | [PDF](https://static.tcbs.com.vn/oneclick/TCB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | BID | Báo cáo 1-click BID | [PDF](https://static.tcbs.com.vn/oneclick/BID.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | VNM | Báo cáo 1-click VNM | [PDF](https://static.tcbs.com.vn/oneclick/VNM.pdf) | (chưa fetch) |
+| [[invest/daily/2026/11/2026-11-30\|2026-11-30]] | 1-click | VHM | Báo cáo 1-click VHM | [PDF](https://static.tcbs.com.vn/oneclick/VHM.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | Phân tích | Chủ đề | Ngành Dệt may - Cập nhật KQKD quý 3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_Nganh_Det_may_Cap_nhat_KQKD_quy_3_2026.pdf) | [[invest/themes/nganh-det-may\|nganh-det-may]] |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | Phân tích | Chủ đề | Cập nhật Ngành Điện - Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/30112026_Bao-cao-nganh-Dien-Q3_2026.pdf) | [[invest/themes/nganh-dien\|nganh-dien]] |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | Phân tích | CII | CII - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261130_CII_Bao_cao_cap_nhat_KQKD_Quy_3_Nam_2026.pdf) | [[invest/tickers/CII\|CII]] |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | Phân tích | DBD | DBD - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_DBD_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/DBD\|DBD]] |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | Phân tích | GEG | GEG - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261127_GEG_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/GEG\|GEG]] |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | Phân tích | SIP | SIP - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261126_SIP_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/SIP\|SIP]] |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | VJC | Báo cáo 1-click VJC (khuyến nghị Chờ mua) | [PDF](https://static.tcbs.com.vn/oneclick/VJC.pdf) | [[invest/tickers/VJC\|VJC]] |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | VPB | Báo cáo 1-click VPB | [PDF](https://static.tcbs.com.vn/oneclick/VPB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | FPT | Báo cáo 1-click FPT | [PDF](https://static.tcbs.com.vn/oneclick/FPT.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | HDB | Báo cáo 1-click HDB | [PDF](https://static.tcbs.com.vn/oneclick/HDB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | TCB | Báo cáo 1-click TCB | [PDF](https://static.tcbs.com.vn/oneclick/TCB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | MBB | Báo cáo 1-click MBB | [PDF](https://static.tcbs.com.vn/oneclick/MBB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | VIC | Báo cáo 1-click VIC | [PDF](https://static.tcbs.com.vn/oneclick/VIC.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | PNJ | Báo cáo 1-click PNJ | [PDF](https://static.tcbs.com.vn/oneclick/PNJ.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | DGC | Báo cáo 1-click DGC | [PDF](https://static.tcbs.com.vn/oneclick/DGC.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-01\|2026-12-01]] | 1-click | BCM | Báo cáo 1-click BCM | [PDF](https://static.tcbs.com.vn/oneclick/BCM.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | Phân tích | Chủ đề | Dòng vốn ngoại và bản đồ room - Kỳ tháng 11/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/FFRM_2026-11.pdf) | [[invest/themes/dong-von-ngoai\|dong-von-ngoai]] |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | Phân tích | CTD | CTD - Cập nhật KQKD Q1/2027 (niên độ kết thúc 30/6) | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_CTD_Bao_cao_cap_nhat_KQKD_Q1_2027.pdf) | [[invest/tickers/CTD\|CTD]] |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | Phân tích | GEE | GEE - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_GEE_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/GEE\|GEE]] |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | Phân tích | VGC | VGC - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261130_VGC_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/VGC\|VGC]] |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | Phân tích | VJC | VJC - Cập nhật KQKD Q3/2026 | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261130_VJC_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) | [[invest/tickers/VJC\|VJC]] |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | SSI | Báo cáo 1-click SSI (khuyến nghị Chờ mua) | [PDF](https://static.tcbs.com.vn/oneclick/SSI.pdf) | [[invest/tickers/SSI\|SSI]] |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | HDB | Báo cáo 1-click HDB | [PDF](https://static.tcbs.com.vn/oneclick/HDB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | STB | Báo cáo 1-click STB | [PDF](https://static.tcbs.com.vn/oneclick/STB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | MSN | Báo cáo 1-click MSN | [PDF](https://static.tcbs.com.vn/oneclick/MSN.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | VNM | Báo cáo 1-click VNM | [PDF](https://static.tcbs.com.vn/oneclick/VNM.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | VIC | Báo cáo 1-click VIC | [PDF](https://static.tcbs.com.vn/oneclick/VIC.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | TCB | Báo cáo 1-click TCB | [PDF](https://static.tcbs.com.vn/oneclick/TCB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-02\|2026-12-02]] | 1-click | BAF | Báo cáo 1-click BAF | [PDF](https://static.tcbs.com.vn/oneclick/BAF.pdf) | (chưa fetch) |

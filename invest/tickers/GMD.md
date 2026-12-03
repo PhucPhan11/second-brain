@@ -36,3 +36,17 @@ Khai thác cảng (chuỗi 8 cảng Bắc–Nam, nổi bật là cảng nước 
 - Nguồn: [1-click GMD](https://static.tcbs.com.vn/oneclick/GMD.pdf) · bản tin TCBS 26/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Báo cáo sự kiện thuế Mục 301 và cảng biển (TCBS, đề ngày 27/11)
+- **TCBS:** báo cáo không đổi khuyến nghị; vẫn là Nắm giữ từ 26/11. Đánh giá tác động lên GMD "có thể kiểm soát" (2026-11-30).
+- **Mức độ chịu tác động:** cao nhất nhóm cảng niêm yết, vì vị thế ở Cái Mép.
+  - Lãi LDLK Q3 348,8 tỷ = 49,1% LNTT 710 tỷ; riêng Gemalink ~40% LNTT Q3.
+  - Hàng đi Mỹ chiếm 50–55% sản lượng cụm Cái Mép, 20–25% tại Gemalink, dưới 10% tại Nam Đình Vũ.
+  - Nếu hàng đi Mỹ giảm 30% và không có hàng bù: LNTT ước −4,2–4,8%.
+- **Vì sao kiểm soát được:** doanh thu cảng theo sản lượng container chứ không theo giá trị hàng; Gemalink đang chạy vượt công suất, phần hụt tuyến Mỹ có thể bù bằng trung chuyển và tuyến châu Âu, Nam Mỹ.
+- **Rủi ro chính:** nếu thuế 35% (chênh 17 điểm % so với Thái Lan, Malaysia, Indonesia, Campuchia), đơn hàng dệt may, giày dép, đồ gỗ dịch chuyển, làm chậm lấp đầy Gemalink 2A từ Q4/2027.
+- Phiên 26/11: GMD giảm sàn −6,95%; giá 48.850 đ, P/E 11,8, P/B 2,3. TCBS cho rằng mức giảm phản ánh tâm lý hơn là mức độ phụ thuộc tuyến Mỹ.
+- Cần theo dõi: tiến độ ký Hiệp định thương mại đối ứng (27/11 Thủ tướng nói đàm phán về cơ bản đã xong) và phiên điều trần 25/1/2027. → [[invest/themes/us-section-301|us-section-301]] · [[invest/themes/nganh-cang-bien|nganh-cang-bien]]
+- Nguồn: [Báo cáo sự kiện TCBS 27/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf)
+
+**Quyết định của mình:**

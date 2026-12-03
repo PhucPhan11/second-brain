@@ -1,0 +1,17 @@
+# DXG: CTCP Bluemarq Group – tên cũ Tập đoàn Đất Xanh (HOSE)
+
+Phát triển và môi giới bất động sản. File ghi dồn, mới nhất ở dưới.
+
+---
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Báo cáo cập nhật KQKD Q3/2026 (TCBS, đề ngày 27/11)
+- **TCBS:** không đưa khuyến nghị Mua/Bán/Nắm giữ (2026-11-30). P/B ~0,9 đã phản ánh phần lớn giai đoạn trũng lợi nhuận; dư địa tái định giá phụ thuộc tiến độ The Privé và kiểm soát dòng tiền, phải thu.
+- **KQKD Q3/2026:** quý yếu nhất 11 quý. Doanh thu 683 tỷ (−36,1%), LNST hợp nhất 3,2 tỷ (−98%), LNST mẹ 15 tỷ (−83,6%). 9 tháng: doanh thu 2.823 tỷ (+3,5%), LNST mẹ 106 tỷ (−52,3%).
+- **Điểm sáng:** người mua trả tiền trước kỷ lục 9.057 tỷ (+46,6% từ đầu năm), chủ yếu từ The Privé chờ bàn giao 2027. Tổng vay 5.576 tỷ, gần bằng tiền và đầu tư ngắn hạn 5.107 tỷ.
+- **Rủi ro:** dòng tiền 9 tháng âm ~1.837 tỷ, tiền mặt còn 1.309 tỷ, phải thu 14.589 tỷ. P/E trượt ~112 lần.
+- **Dự phóng TCBS:** 2026 doanh thu 3.354 tỷ (−20%), LNST mẹ 135 tỷ (−41,7%); 2027 doanh thu 4.360 tỷ (+30%), LNST mẹ 193 tỷ (+43%) khi The Privé bàn giao từ Q2/2027.
+- Giá 10.150 đ; BVPS 11.292 đ.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS DXG Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_DXG_Bao_cao_cap_nhat_KQKD_Quy_3_Nam_2026.pdf)
+
+**Quyết định của mình:**

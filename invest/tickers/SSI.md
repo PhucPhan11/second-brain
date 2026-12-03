@@ -14,3 +14,16 @@ Công ty chứng khoán lớn. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin TCBS 03/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-02|2026-12-02]]: Khuyến nghị trong bản tin
+- **TCBS: Chờ mua (2026-12-02).** Theo dõi diễn biến thanh khoản và dòng vốn ngoại trước khi giải ngân. Bản tin không nêu giá mục tiêu.
+- **Luận điểm (TCBS):**
+  - Thanh khoản yếu đi trong Q4: GTGD bình quân phiên HoSE 15.376 tỷ; tháng 10 15.644 tỷ, tháng 11 15.196 tỷ, phiên 1/12 chỉ 13.072 tỷ. Khối ngoại bán ròng ~35.580 tỷ từ đầu quý. Nên KQKD Q4/2026 còn thách thức.
+  - Sang 2027 triển vọng cải thiện nhờ định giá thị trường đã thấp và hướng giảm lãi suất hỗ trợ tăng trưởng.
+  - Đầu ngành về quy mô vốn và thị phần môi giới, hưởng lợi trực tiếp khi thị trường phục hồi.
+- **Rủi ro:** P/B 1,5, cao hơn nhẹ bình quân ngành.
+- **1-click (lấy ngày 2/12):** giá 19,0 nghìn đ; vốn hoá 56.859 tỷ; P/E 12,8; P/B 1,5; cổ tức 5,3%; TCRating 2,8/5 (23/11 là 2,6/5).
+- Chi tiết ngành: [[invest/themes/nganh-chung-khoan|nganh-chung-khoan]]
+- Nguồn: [1-click SSI](https://static.tcbs.com.vn/oneclick/SSI.pdf) · bản tin TCBS 02/12/2026
+
+**Quyết định của mình:**

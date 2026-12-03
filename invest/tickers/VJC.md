@@ -1,0 +1,29 @@
+# VJC: CTCP Hàng không Vietjet (HOSE)
+
+Hãng hàng không giá rẻ, có mảng thương mại tàu bay (bán và thuê lại). File ghi dồn, mới nhất ở dưới.
+
+---
+
+### [[invest/daily/2026/12/2026-12-01|2026-12-01]]: Khuyến nghị trong bản tin
+- **TCBS: Chờ mua (2026-12-01).** Chờ mảng vận tải có lãi gộp trở lại và kết quả tranh chấp với FW Aviation trước khi giải ngân.
+- **1-click (lấy ngày 2/12):** giá 132,9 nghìn đ; vốn hoá 102.212 tỷ; P/E 46,4; P/B 3,9; cổ tức 0%; TCRating 2,3/5.
+- Nguồn: [1-click VJC](https://static.tcbs.com.vn/oneclick/VJC.pdf) · bản tin TCBS 01/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-02|2026-12-02]]: Báo cáo cập nhật KQKD Q3/2026 (TCBS, đề ngày 30/11)
+- **TCBS: định giá hiện tại "chưa hấp dẫn" (2026-12-02).** Theo dõi giá nhiên liệu bay và tranh chấp FW Aviation trước khi giải ngân.
+- **KQKD Q3/2026:**
+  - Doanh thu thuần 22.849 tỷ (+35,0%), LNST mẹ 347 tỷ (+8,6%), biên gộp 8,9% (−3,5 điểm %).
+  - Lãi gộp thương mại tàu bay 2.850 tỷ (gấp 6,6 lần), trong khi vận tải hàng không **lỗ gộp 1.210 tỷ** (cùng kỳ lãi 1.462 tỷ). Chi phí khai thác bay +24,5% do nhiên liệu cao, doanh thu vận tải chỉ +5,5%. TCBS: chất lượng lợi nhuận thấp.
+  - 7,3 triệu lượt khách (+3,3%), 39.000 chuyến (+2,4%). Doanh thu thuê chuyến 3.008 tỷ (+110%).
+  - 9 tháng: doanh thu 74.385 tỷ (+41,0%, 85,7% kế hoạch), LNTT 1.972 tỷ (−3,8%, 81,5% kế hoạch).
+- **Rủi ro:**
+  - Tài sản ở nước ngoài bị phong toả 251,6 triệu USD theo phán quyết toà Anh (tranh chấp FW Aviation), chưa phản ánh vào KQKD.
+  - Nợ vay ròng/VCSH 2,4 lần, tổng nợ vay 73.635 tỷ.
+  - P/E 47,4, P/B 3,9, cao hơn bình quân 8 quý (42,5 và 3,6).
+- **Dự phóng TCBS 2026:** LNST mẹ ~2.060 tỷ (−3,0%), EPS 2.678 đ, P/E dự phóng ~50,7. Hàm ý Q4 ~344 tỷ, thấp hơn 510 tỷ của Q4/2025.
+- Liên quan: Brent tăng lên ~95 USD/thùng cùng ngày là bất lợi cho chi phí nhiên liệu. → [[invest/daily/2026/12/2026-12-02|2026-12-02]]
+- Nguồn: [Báo cáo TCBS VJC Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261130_VJC_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
+
+**Quyết định của mình:**

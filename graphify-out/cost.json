@@ -23,8 +23,15 @@
       "input_tokens": 515019,
       "output_tokens": 0,
       "files": 88
+    },
+    {
+      "date": "2026-12-03T09:52:50.988741+00:00",
+      "input_tokens": 208474,
+      "output_tokens": 0,
+      "files": 33,
+      "note": "subagent total tokens (input+output combined)"
     }
   ],
-  "total_input_tokens": 1045813,
+  "total_input_tokens": 1254287,
   "total_output_tokens": 0
 }

@@ -40,3 +40,10 @@ Bán lẻ trang sức, vàng bạc đá quý. File ghi dồn, mới nhất ở d
 - Nguồn: [1-click PNJ](https://static.tcbs.com.vn/oneclick/PNJ.pdf) · bản tin TCBS 25/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-01|2026-12-01]]: Chốt ngày họp ĐHĐCĐ bất thường
+- HĐQT chốt quyền 21/12/2026 để lập danh sách dự ĐHĐCĐ bất thường lần 1 năm 2027, dự kiến tháng 1/2027.
+- Nội dung: thông qua việc **3 thành viên HĐQT độc lập từ nhiệm** và bầu bổ sung thành viên HĐQT. Đây là bước tiếp theo của tin đã ghi ngày 25/11.
+- Nguồn: bản tin TCBS 01/12/2026
+
+**Quyết định của mình:**

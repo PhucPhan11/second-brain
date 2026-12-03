@@ -27,3 +27,9 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: bản tin TCBS 09/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Lập công ty con MV3
+- HĐQT thông qua góp 3.656,5 tỷ (99% vốn điều lệ) để lập CTCP Kinh doanh Bất động sản MV3 Việt Nam, vốn điều lệ dự kiến 3.693,4 tỷ, ngành kinh doanh BĐS.
+- Nguồn: bản tin TCBS 30/11/2026
+
+**Quyết định của mình:**

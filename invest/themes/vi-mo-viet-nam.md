@@ -49,3 +49,29 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261110_BaoCao_NHNN_MuaUSD_ThanhKhoanVND.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Moody's nâng hạng tín nhiệm quốc gia lên Ba1
+- Ngày 27/11, Moody's nâng hạng tín nhiệm quốc gia dài hạn của Việt Nam từ **Ba2 lên Ba1**, triển vọng Ổn định. Ba1 là bậc ngay dưới mức đầu tư (Baa3).
+- Bộ Tài chính: quyết định phản ánh chất lượng quản trị cải thiện nhờ cải cách thể chế, triển vọng tăng trưởng tích cực hơn và nợ Chính phủ thấp.
+- Hệ quả ngày 30/11: Moody's nâng hạng 13 ngân hàng. → [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Tỷ giá trung tâm 25.682 đ/USD.
+- Nguồn: bản tin TCBS 30/11/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-01|2026-12-01]]: PMI sản xuất tháng 11
+- PMI sản xuất (S&P Global) **52,1**, từ 52,3; tháng thứ 17 liên tiếp trên 50.
+- Đơn hàng mới tăng nhanh nhất 3 tháng, nhưng **đơn hàng xuất khẩu mới giảm tháng thứ 4 liên tiếp** (cùng lúc với rủi ro thuế 301). → [[invest/themes/us-section-301|us-section-301]]
+- Tỷ giá trung tâm 25.685 đ/USD.
+- Nguồn: bản tin TCBS 01/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-02|2026-12-02]]: Chỉ đạo của Chính phủ và tỷ giá tăng
+- Phiên họp Chính phủ thường kỳ tháng 11: Thủ tướng Lê Minh Hưng yêu cầu giải ngân **100%** kế hoạch vốn đầu tư công 2026; giao NHNN điều hành tỷ giá, lãi suất phù hợp, bảo đảm thanh khoản và **thúc đẩy giảm lãi suất cho vay**.
+- Tỷ giá trung tâm 25.700 đ/USD (+15 đ). USD tại Vietcombank 25.990–26.370 đ, **+200 đ** cả hai chiều trong một ngày.
+- Bối cảnh bên ngoài cùng ngày: lợi suất TPCP Mỹ 10 năm lên 5,054%; Brent ~95 USD/thùng.
+- So với báo cáo 10/11 (TCBS cho rằng USD/VND khó xuống dưới 25.500): tỷ giá vẫn đi lên.
+- Nguồn: bản tin TCBS 02/12/2026
+
+**Quyết định của mình:**

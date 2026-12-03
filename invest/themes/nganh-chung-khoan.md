@@ -29,3 +29,12 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261105_Cap_nhat_nganh_chung_khoan_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-02|2026-12-02]]: Khuyến nghị Chờ mua SSI và thanh khoản Q4
+- TCBS: Chờ mua SSI (2026-12-02). → [[invest/tickers/SSI|SSI]]
+- **Thanh khoản thị trường đi xuống trong Q4:** GTGD bình quân phiên HoSE 15.376 tỷ; tháng 10 15.644 tỷ, tháng 11 15.196 tỷ, phiên 1/12 13.072 tỷ. Khối ngoại bán ròng ~35.580 tỷ từ đầu quý. KQKD Q4 của nhóm môi giới vì vậy còn thách thức.
+- Triển vọng 2027: định giá thị trường thấp và hướng giảm lãi suất (Chính phủ chỉ đạo ngày 2/12) là động lực. → [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Liên quan dòng vốn ngoại: [[invest/themes/dong-von-ngoai|dong-von-ngoai]]
+- Nguồn: bản tin TCBS 02/12/2026
+
+**Quyết định của mình:**

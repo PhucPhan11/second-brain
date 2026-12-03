@@ -24,3 +24,12 @@ Khai thác cảng sông ở Hải Phòng (Nam Hải Đình Vũ, VIP Green Port, 
 - Nguồn: [Báo cáo TCBS VSC Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261125_VSC_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) · [1-click VSC](https://static.tcbs.com.vn/oneclick/VSC.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/11/2026-11-30|2026-11-30]]: Báo cáo sự kiện thuế Mục 301 và cảng biển (TCBS, đề ngày 27/11)
+- **TCBS:** VSC chịu tác động trực tiếp **thấp** từ thuế 301, vì khách hàng chính là hãng tàu nội Á (Hải An – HAH, VSC sở hữu 17,68%) (2026-11-30).
+- Dù vậy VSC giảm sàn −6,95% phiên 26/11, ngang GMD. TCBS giải thích bằng rủi ro khác: danh mục chứng khoán kinh doanh 2.697 tỷ (giá gốc, ~37% VCSH) tại 30/9/2026, nên lợi nhuận nhạy với thị trường chứng khoán.
+- Giá 12.050 đ (26/11); P/E 17,7; P/B 0,8; −8,0% từ 23/11.
+- Chi tiết: [[invest/themes/nganh-cang-bien|nganh-cang-bien]] · [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: [Báo cáo sự kiện TCBS 27/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf)
+
+**Quyết định của mình:**
