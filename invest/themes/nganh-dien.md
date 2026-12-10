@@ -34,3 +34,34 @@ Chủ đề ngành: nhóm phát điện niêm yết (nhiệt điện than, khí;
 - Nguồn: [Báo cáo ngành Điện TCBS Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/30112026_Bao-cao-nganh-Dien-Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Báo cáo chuyên đề "Luật Điện lực (sửa đổi) 2026: Gỡ thủ tục, mở cơ chế giá" (TCBS, đề ngày 03/12)
+**TCBS (2026-12-04):** "Không mua đuổi theo tin", luật là câu chuyện dự án mới từ 2028; ưu tiên doanh nghiệp có dự án sẵn sàng triển khai: POW (điện khí LNG, hưởng giá công suất và Qc); REE, GEG, HDG (tái tạo chờ đấu thầu). Lợi nhuận 2026 của nhiệt điện đến từ El Niño, không phải từ luật.
+- **Hồ sơ:** Quốc hội thông qua 21/11/2026 (3 điều, 35 khoản, lần sửa thứ tư của Luật 61/2024/QH15); hiệu lực 01/06/2027; toàn văn chưa công bố.
+- **Ba cơ chế mới:**
+  1. Giá công suất lần đầu có trong luật, đi cùng Qc (hiện tối thiểu 65%, tối đa 10 năm), giúp LNG và lưu trữ thu hồi chi phí cố định.
+  2. Dự án trong quy hoạch chỉ còn thủ tục chấp thuận nhà đầu tư; bên mua điện phải ký theo giá trúng thầu, không đàm phán lại.
+  3. Giá bán lẻ tiến tới đủ chi phí theo lộ trình (tối thiểu hai thành phần, xoá dần bù chéo); không đổi KQKD 2026.
+- **Xếp hạng tác động (không phải khuyến nghị):**
+
+  | Nhóm | Mã | Tác động |
+  |---|---|---|
+  | Điện khí LNG | POW | CAO, trực tiếp, từ 2028 |
+  | Tái tạo | REE, GEG, HDG | TB–CAO, trực tiếp, 2028+ |
+  | Điện khí | NT2, PGV | TRUNG BÌNH, trực tiếp |
+  | Xây lắp, cơ khí | PC1, TV2, PVS | TRUNG BÌNH, gián tiếp |
+  | Nhiệt điện than, thuỷ điện | — | THẤP, gián tiếp |
+
+- Theo dõi: nghị định cơ chế giá; nghị định chấp thuận nhà đầu tư; giá chính thức 46 dự án tái tạo chuyển tiếp; lộ trình giá hai thành phần; số dư phải thu EVN.
+- Dự thảo điều chỉnh Quy hoạch điện VIII (chưa phê duyệt) đề xuất nâng mạnh điện mặt trời, gió trên bờ và lưu trữ đến 2030.
+- Liên quan: [[invest/tickers/GEG|GEG]] · [[invest/tickers/PC1|PC1]] · [[invest/tickers/PVS|PVS]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_Dien_Bao_cao_tac_dong_Luat_Dien_luc_sua_doi_2026.pdf) · bản tin TCBS 04/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-07|2026-12-07]]: Tham vấn Quy hoạch điện VIII điều chỉnh
+- Chiều 4/12 Bộ Công Thương họp tham vấn Hội đồng thẩm định QHĐ VIII điều chỉnh: Viện Năng lượng đề xuất nâng tỷ trọng DNNN trong đầu tư nguồn điện 2026–2035 từ ~10% lên ~25%; Hội đồng đề nghị đẩy nhanh BESS; Petrovietnam đề nghị xét tiến độ từng dự án LNG (Quảng Trạch III, Quỳnh Lập) thay vì lùi toàn bộ sau 2030.
+- 5/12: Bộ trưởng Công Thương yêu cầu EVN và Petrovietnam sớm thống nhất tháo gỡ hợp đồng mua bán điện Nhiệt điện Thái Bình 2.
+- Nguồn: bản tin TCBS 07/12/2026
+
+**Quyết định của mình:**

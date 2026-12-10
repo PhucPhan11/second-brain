@@ -37,3 +37,36 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin TCBS 30/11, 01/12, 02/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: Bán ròng gần 1.000 tỷ, tập trung VIC, VHM
+- 3/12: bán ròng **~1.000 tỷ** trên HoSE; VIC ~−404 tỷ, VHM ~−385 tỷ; mua FPT, VNM. Phiên bán ròng thứ tư liên tiếp.
+- Nguồn: bản tin TCBS 03/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Quay lại mua ròng sau bốn phiên bán
+- 4/12: mua ròng **+164,7 tỷ** (mua FPT, TCB, MBB; bán HDB, STB, VPL). Luỹ kế HoSE từ đầu năm −135.834,7 tỷ.
+- Báo cáo vĩ mô 11 tháng của TCBS: khối ngoại bán ròng ~133,2 nghìn tỷ trên HoSE từ 05/01, riêng tháng 11 −11,31 nghìn tỷ. → [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Nguồn: bản tin TCBS 04/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-07|2026-12-07]]: Mua ròng phiên thứ hai
+- 7/12: mua ròng **+50,7 tỷ** (mua HPG, FPT, CTG; bán FRT, ACB, HDB). Luỹ kế −135.783,9 tỷ.
+- Nguồn: bản tin TCBS 07/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-08|2026-12-08]]: Bán ròng gần 2.000 tỷ, chủ yếu MCH qua thoả thuận
+- 8/12: bán ròng **−1.990,3 tỷ**, chủ yếu MCH qua kênh thoả thuận, tiếp đến VIC, STB; mua FPT, DMX, MBB. Luỹ kế −137.774,2 tỷ.
+- Nguồn: bản tin TCBS 08/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-09|2026-12-09]]: Mua ròng trở lại khi có tin hoàn tất đàm phán thương mại
+- 9/12: mua ròng **+405,4 tỷ** (mua VIC, FPT, VHM; bán HDB, CTG, BSR). Luỹ kế −137.368,6 tỷ.
+- Báo cáo thuế quan của TCBS: khối ngoại bán ròng 4.323 tỷ trên HoSE từ 26/11 đến 9/12; báo cáo ghi mua ròng 429 tỷ phiên 9/12, khác số 405,4 tỷ của bản tin. → [[invest/themes/us-section-301|us-section-301]]
+- FPT được mua ròng ở cả 5 phiên 3–9/12 (top mua).
+- Nguồn: bản tin TCBS 09/12/2026
+
+**Quyết định của mình:**

@@ -11,3 +11,12 @@ Trồng và chế biến mủ cao su; có thu nhập từ đất KCN. File ghi d
 - Nguồn: bản tin TCBS 03/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-07|2026-12-07]]: Báo cáo giá hàng hoá tháng 11/2026 (TCBS)
+- **TCBS: nhóm cao su (GVR, PHR, DPR) "trung lập"; DPR (P/E 8,0) "đáng theo dõi" (2026-12-07).**
+- Q3 biên gộp DPR lên 42,6%, nhưng lợi nhuận khác (bồi thường đất, thanh lý vườn cây) chiếm 48% LNTT. RSS3 tháng 11 2,68 USD/kg, thuộc nhóm 10% cao nhất 10 năm.
+- Có thể được nâng nhận định nếu lợi nhuận cốt lõi tăng tương xứng với giá mủ.
+- Chi tiết: [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
+
+**Quyết định của mình:**

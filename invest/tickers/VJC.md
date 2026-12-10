@@ -27,3 +27,11 @@ Hãng hàng không giá rẻ, có mảng thương mại tàu bay (bán và thuê
 - Nguồn: [Báo cáo TCBS VJC Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261130_VJC_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-07|2026-12-07]]: Báo cáo giá hàng hoá tháng 11/2026 (TCBS)
+- **TCBS: VJC "trung lập" (2026-12-07).** Hưởng lợi khi giá dầu giảm nhưng P/B 3,8 còn cao, nợ vay ròng gấp 2,35 lần VCSH.
+- Biên gộp Q3 còn 8,9%; giá dầu giảm đi vào lợi nhuận hàng không chậm 1–2 quý.
+- Chi tiết: [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
+
+**Quyết định của mình:**

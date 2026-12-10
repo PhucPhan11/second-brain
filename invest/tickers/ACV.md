@@ -25,3 +25,9 @@ Khai thác hệ thống cảng hàng không, chủ đầu tư Cảng HKQT Long T
 - Nguồn: [Báo cáo TCBS ACV Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261126_ACV_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: Báo cáo sự kiện "Sân bay quốc tế Long Thành lùi thời điểm khai thác" (TCBS)
+- **TCBS:** chưa rõ nhận định; báo cáo **chưa fetch được** (link không trả về PDF), chỉ biết tiêu đề.
+- Nguồn: [Báo cáo sự kiện TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_LongThanh_Bao_cao_su_kien_lui_thoi_diem_khai_thac.pdf) · bản tin TCBS 03/12/2026
+
+**Quyết định của mình:**

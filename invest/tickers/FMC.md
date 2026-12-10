@@ -13,3 +13,13 @@ Chế biến, xuất khẩu tôm; có vùng nuôi tôm tự chủ. File ghi dồ
 - Nguồn: bản tin TCBS 27/10/2026 · [1-click FMC](https://static.tcbs.com.vn/oneclick/FMC.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Khuyến nghị trong bản tin (doanh số tháng 11)
+- **TCBS: Chờ mua (2026-12-04).** Không có giá mục tiêu.
+- **Tháng 11/2026:** doanh số 20,33 triệu USD (+26% YoY). Tôm thành phẩm tiêu thụ 1.760 tấn (+18%), nông sản 104 tấn (gấp 3,5 lần); sản xuất 1.986 tấn (bằng cùng kỳ). Doanh số tăng nhanh hơn sản lượng → giá bán bình quân cải thiện.
+- Tháng 11 tập trung giao đơn Giáng sinh – năm mới cho thị trường xa; tháng 12 giao thị trường gần, đẩy bán hàng cho đơn 2027. Đã thả giống xong cả hai khu nuôi trong tháng 11.
+- **1-click (lấy ngày 10/12):** giá 33,0 nghìn đ; vốn hoá 2.158 tỷ; GTGD 1,7 tỷ/ngày; P/E 4,0; P/B 0,8; cổ tức 6,1%; TCRating 2,9/5.
+- Ngày 9/12 TCBS chuyển quan điểm với doanh nghiệp xuất khẩu sang Mỹ từ "chưa hấp dẫn" sang "theo dõi". → [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: [1-click FMC](https://static.tcbs.com.vn/oneclick/FMC.pdf) · bản tin TCBS 04/12/2026
+
+**Quyết định của mình:**

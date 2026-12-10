@@ -18,3 +18,10 @@ Khu công nghiệp và vật liệu xây dựng (kính, gương, gạch, sứ). 
 - Nguồn: [Báo cáo TCBS VGC Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261130_VGC_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-09|2026-12-09]]: Ba luật bất động sản 2026 (TCBS)
+- **TCBS:** xếp VGC (cùng BCM, nhóm nhà ở xã hội) mức hưởng lợi **TRUNG BÌNH, tích cực** (2026-12-09), do dự án thương mại mới phải dành đất trong dự án cho NOXH. Xếp hạng tác động, không phải khuyến nghị mua/bán.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
+
+**Quyết định của mình:**

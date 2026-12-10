@@ -19,3 +19,11 @@ Sản xuất phân urê, NPK; kinh doanh phân bón. File ghi dồn, mới nhấ
 - Nguồn: bản tin TCBS 12/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-07|2026-12-07]]: Báo cáo giá hàng hoá tháng 11/2026 (TCBS)
+- **TCBS: DPM "kém khả quan" (2026-12-07).** Lợi nhuận Q3 chỉ còn 40 tỷ (−83%), tồn kho giá thành cao.
+- Urê đỉnh 857 USD/tấn (tháng 4), bình quân Q3 399, tháng 11 414,4. Cổ phiếu −15% từ đầu năm (đến 04/12).
+- Chi tiết: [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
+
+**Quyết định của mình:**

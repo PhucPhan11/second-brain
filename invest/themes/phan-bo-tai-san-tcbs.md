@@ -33,3 +33,29 @@ Các bản 23/10 và 30/10 chưa fetch (xem [[invest/reports/index|reports/index
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261106_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Bản cập nhật tuần 04/12
+- **TCBS: DUY TRÌ VỊ THẾ CỔ PHIẾU, 70–80% cổ phiếu / 20–30% tiền mặt (2026-12-04).** "Không nên hoảng loạn bán tháo" khi định giá đã về vùng rất hấp dẫn để nắm giữ trung – dài hạn; gia tăng bluechip định giá hấp dẫn, KQKD tích cực. Báo cáo ghi chỉ tham khảo, không phải khuyến nghị mua/bán cụ thể.
+- **Lịch sử 8 tuần:** 60–70% tuần 16/10, 70–80% từ 23/10 đến 04/12.
+- VN-Index 1.659,55 (+0,34% tuần, tuần tăng đầu tiên sau hai tuần giảm), RSI(14) 40,1. Phiên 03/12 mất 20 điểm khi VHM giảm gần 7% vì tin đồn giãn tiến độ (doanh nghiệp đã bác bỏ). → [[invest/tickers/VHM|VHM]]
+- **Yếu tố ủng hộ:**
+  - NHNN hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng (3/12), cung ~50.000 tỷ, sau khi bơm ròng >120.000 tỷ qua OMO tuần 23–27/11.
+  - Moody's nâng Việt Nam Ba2 → Ba1 (27/11), nâng tiếp 8 ngân hàng (30/11).
+  - Vĩ mô tháng 11: lạm phát bình quân 4,44%, PMI 52,1, FDI giải ngân 11 tháng cao nhất 5 năm.
+- **Yếu tố cảnh báo:**
+  - USD mạnh: lợi suất UST 10 năm 5,08% (3/12), DXY cao nhất 21 tháng, Fed họp 8–9/12 gần như chắc tăng lãi suất; tỷ giá trung tâm đỉnh mới 25.700, USD bán ra có lúc 26.550 (3/12).
+  - Dòng tiền dè dặt: khớp lệnh HoSE bình quân chỉ hơn 9.000 tỷ/phiên, thấp nhất từ 1/2025; VN-Index dưới MA20, MA50, MA200.
+  - Hiệp định thương mại đối ứng chưa ký; điều trần Mục 301 từ 25/1/2027. → [[invest/themes/us-section-301|us-section-301]]
+- **Kịch bản 1–3 tuần:**
+
+  | Kịch bản | Xác suất | VN-Index |
+  |---|---|---|
+  | Tăng | 30% | 1.700–1.725 |
+  | Đi ngang | 45% | 1.620–1.700 |
+  | Giảm | 25% | 1.580–1.620 |
+
+- **Nhóm ngành nên nắm giữ:** Ngân hàng (MBB, CTG, VPB; P/E ~5–6,5), Xây dựng & vật liệu (HPG, DPG, CTD; đầu tư công dồn ~160.000 tỷ vào 2 tháng cuối năm), Bán lẻ (MWG, MSN, FRT; bán lẻ tháng 11 +16,7%). → [[invest/tickers/VPB|VPB]] · [[invest/tickers/CTD|CTD]] · [[invest/tickers/MWG|MWG]] · [[invest/tickers/MSN|MSN]]
+- **Nên tránh:** Dệt may (TNG, TCM; xuất khẩu dệt may 11 tháng chỉ +2,6%), Lọc dầu – xăng dầu (BSR, PLX; Brent −19% trong tháng 11, OPEC+ dời quyết định sản lượng 2027). → [[invest/tickers/BSR|BSR]] · [[invest/themes/nganh-det-may|nganh-det-may]]
+- Nguồn: [Báo cáo TCBS 04/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261204_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

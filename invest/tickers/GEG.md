@@ -15,3 +15,11 @@
 - Nguồn: [Báo cáo TCBS GEG Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261127_GEG_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Luật Điện lực (sửa đổi) 2026 (TCBS, đề ngày 03/12)
+- **TCBS:** xếp GEG (cùng REE, HDG) nhóm hưởng lợi **TB–CAO, trực tiếp, từ 2028** nhờ dự án tái tạo chờ đấu thầu (2026-12-04). Đây là xếp hạng tác động, không phải khuyến nghị mua/bán; báo cáo khuyên "không mua đuổi theo tin".
+- Theo dõi: giá chính thức của 46 dự án tái tạo chuyển tiếp; nghị định chấp thuận nhà đầu tư.
+- Chi tiết ngành: [[invest/themes/nganh-dien|nganh-dien]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_Dien_Bao_cao_tac_dong_Luat_Dien_luc_sua_doi_2026.pdf) · bản tin TCBS 04/12/2026
+
+**Quyết định của mình:**

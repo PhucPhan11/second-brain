@@ -13,3 +13,11 @@ Dịch vụ kỹ thuật dầu khí: cơ khí xây dựng (EPC), vận hành b�
 - Nguồn: bản tin TCBS 30/10/2026 · [1-click PVS](https://static.tcbs.com.vn/oneclick/PVS.pdf) · báo cáo KQKD Q3 PVS chưa fetch
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Luật Điện lực sửa đổi; chuyên đề OPEC+ (TCBS)
+- **TCBS:** Luật Điện lực sửa đổi xếp PVS (cùng PC1, TV2) mức tác động **TRUNG BÌNH, gián tiếp** (xây lắp, cơ khí) (2026-12-04). Xếp hạng tác động, không phải khuyến nghị.
+- Chuyên đề OPEC+ (08/12): PVD và PVS phản ứng mạnh nhất trong rổ 7 mã dầu khí khi Brent tăng >2% sau cuộc họp, nhưng phần chênh mất sau ~1 tháng. → [[invest/daily/2026/12/2026-12-08|2026-12-08]]
+- Chi tiết: [[invest/themes/nganh-dien|nganh-dien]] · [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo Luật Điện lực](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_Dien_Bao_cao_tac_dong_Luat_Dien_luc_sua_doi_2026.pdf) · [Chuyên đề OPEC+](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261208_Dau_khi_Bao_cao_chuyen_de_OPEC_han_ngach_gia_Brent_va_co_phieu_dau_khi.pdf)
+
+**Quyết định của mình:**

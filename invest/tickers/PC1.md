@@ -10,3 +10,10 @@ Xây lắp điện, năng lượng, khai khoáng. File ghi dồn, mới nhất �
 - Nguồn: bản tin TCBS 12/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Luật Điện lực (sửa đổi) 2026 (TCBS, đề ngày 03/12)
+- **TCBS:** xếp PC1 (cùng TV2, PVS, nhóm xây lắp – cơ khí) mức tác động **TRUNG BÌNH, gián tiếp** (2026-12-04). Xếp hạng tác động, không phải khuyến nghị mua/bán.
+- Chi tiết ngành: [[invest/themes/nganh-dien|nganh-dien]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_Dien_Bao_cao_tac_dong_Luat_Dien_luc_sua_doi_2026.pdf) · bản tin TCBS 04/12/2026
+
+**Quyết định của mình:**

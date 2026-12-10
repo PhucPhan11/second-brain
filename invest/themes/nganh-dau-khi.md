@@ -1,0 +1,39 @@
+# Ngành Dầu khí – Xăng dầu
+
+Chủ đề ngành: thượng nguồn – dịch vụ dầu khí (PVS, PVD, PVT), khí (GAS), lọc dầu (BSR), phân phối xăng dầu (PLX, OIL), cùng chính sách giá xăng dầu và tác động của giá Brent. File ghi dồn, mới nhất ở dưới.
+
+---
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: Chuyên đề cổ tức bằng cổ phiếu, cổ phiếu thưởng nhóm dầu khí 2018–10/2026 (TCBS, đề ngày 03/12)
+**Lưu ý:** báo cáo thống kê sự kiện, **không có khuyến nghị mua/bán**.
+
+**Mẫu:** 301 đợt cổ tức cổ phiếu/thưởng cổ phiếu từ 2018 đến 10/2026, gồm 18 đợt của 6 doanh nghiệp dầu khí và 283 đợt của 103 mã thanh khoản cao nhất HoSE làm mặt bằng; thêm 46 đợt cổ tức tiền của 8 doanh nghiệp dầu khí.
+
+**Kết quả:**
+- Ngày GDKHQ (T0): giá thường đóng cửa trên tham chiếu dù giá trị doanh nghiệp không đổi. Mặt bằng: trung vị +1,7% (xác suất tăng 77%); dầu khí +1,6% (89%), 16/18 đợt trên tham chiếu, 4 đợt sát trần.
+- Mức tăng ngày T0 giảm rõ từ 2024: trung vị +2,2% (81%) giai đoạn 2018–2023, còn +0,8% (71%) giai đoạn 2024–10/2026.
+- Tỷ lệ càng lớn phản ứng càng mạnh: đợt ≥50% trung vị +4,0% (84%), 29% số đợt sát trần; đợt <10% +0,9%.
+- T0 đến T+20: gần như đi ngang so với VN-Index (mặt bằng −0,4%, dầu khí −0,1%).
+- Quanh ngày cổ phiếu mới về (10 phiên trước đến 20 phiên sau): đợt tỷ lệ ≥20% kém VN-Index 4,2%; toàn mặt bằng −2,5%; dầu khí −2,5% (8/17 đợt tốt hơn VN-Index), không tính PET thì +0,6%.
+- Cổ tức tiền của dầu khí: giá ngày GDKHQ giảm gần đúng bằng tiền cổ tức (trung vị 0,0%).
+- **Cần lưu ý:** mẫu dầu khí nhỏ, PVD và PVT chiếm 8/18 đợt; từng đợt chênh lớn (PVD 04/2022 kém VN-Index 18,8%; PVT 11/2020 hơn 19,2%).
+- Liên quan: [[invest/tickers/PVD|PVD]] · [[invest/tickers/PVT|PVT]]
+- Nguồn: [Báo cáo chuyên đề TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_Bao_cao_chuyen_de_Co_phieu_thuong_Dau_khi_2018_2026.pdf) · bản tin TCBS 03/12/2026
+
+**Giá xăng dầu và chính sách (bản tin 03/12 và 04/12):**
+- Kỳ điều hành 15h 3/12: E5 RON 92 −550 đ còn 17.840 đ/lít, E10 RON 95-III −470 đ còn 18.580 đ, diesel 0,05S −180 đ còn 24.780 đ (Petrolimex vùng 1); trích lập Quỹ bình ổn với xăng 1.400 → 600 đ/lít.
+- Văn bản 12202/VPCP-CN (26/11): Phó Thủ tướng Thường trực yêu cầu Bộ Công Thương nghiên cứu kiến nghị của thương nhân phân phối với dự thảo Nghị định kinh doanh xăng dầu (cho mua bán với nhau, chuyển tiếp tối thiểu 3 năm).
+- Liên quan: [[invest/daily/2026/12/2026-12-04|2026-12-04]]
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-08|2026-12-08]]: Chuyên đề "Hạn ngạch OPEC+ và cổ phiếu dầu khí: phản ứng ngắn, khác nhau giữa các mã" (TCBS)
+**TCBS:** nhà đầu tư không nên kỳ vọng cổ phiếu dầu khí biến động mạnh và kéo dài chỉ vì tin hạn ngạch OPEC+ (2026-12-08). Không có khuyến nghị mã.
+- **Bối cảnh:** 29/11/2026 OPEC+ hoãn quyết định hạn ngạch 2027 đến 6/2027; Iraq cảnh báo có thể rời nhóm. Mẫu: 48 quyết định OPEC/OPEC+ từ 9/2016.
+- **Chỉ cắt giảm làm Brent tăng rõ:** sau 10 lần cắt giảm, Brent +4,2% bình quân trong 2 phiên; tăng hoặc giữ hạn ngạch gần như không đổi giá.
+- **Cổ phiếu phản ứng 1–2 phiên:** khi Brent tăng >2% sau họp, rổ 7 mã (GAS, PVS, PVD, PVT, BSR, PLX, OIL) hơn VN-Index ~2,0% trong 2 phiên; PVD, PVS mạnh nhất, PLX gần như không phản ứng; phần chênh mất sau ~1 tháng. Khi Brent giảm, cổ phiếu chỉ giảm nhẹ.
+- **Năm 2026 cổ phiếu ít đi theo Brent:** từ khi chiến sự Iran (3/2026), Brent biến động mạnh nhưng cổ phiếu không tương ứng; hạn ngạch ít ý nghĩa khi sản lượng thực thấp hơn hạn ngạch do gián đoạn ở Hormuz.
+- Liên quan: [[invest/tickers/GAS|GAS]] · [[invest/tickers/PVS|PVS]] · [[invest/tickers/PVD|PVD]] · [[invest/tickers/PVT|PVT]] · [[invest/tickers/BSR|BSR]] · [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: [Báo cáo chuyên đề TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261208_Dau_khi_Bao_cao_chuyen_de_OPEC_han_ngach_gia_Brent_va_co_phieu_dau_khi.pdf) · bản tin TCBS 08/12/2026
+
+**Quyết định của mình:**

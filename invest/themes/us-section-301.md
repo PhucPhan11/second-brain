@@ -63,3 +63,24 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: [Báo cáo ngành Dệt may TCBS 01/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_Nganh_Det_may_Cap_nhat_KQKD_quy_3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-09|2026-12-09]]: Việt Nam hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ (TCBS, thông tin đến 15h 09/12)
+- **TCBS (2026-12-09):** nâng xác suất kịch bản ký kết từ 50% lên **70%**; chuyển quan điểm với doanh nghiệp xuất khẩu sang Mỹ thuộc diện chịu thuế **từ "chưa hấp dẫn" sang "theo dõi"**, chờ mức thuế được công bố trước khi giải ngân mới. Thị trường chung: tâm lý ngắn hạn tích cực nhưng dư địa hồi hạn chế, **"duy trì quan điểm thận trọng"**.
+- **Dệt may:** có thể hồi mạnh hơn thị trường ngắn hạn vì đã giảm sâu hơn; nhịp hồi là cơ hội cho người đang nắm giữ **giảm tỷ trọng**, trước hết ở doanh nghiệp đòn bẩy cao như TNG, vì mức 20% vẫn cao hơn hiện hành. → [[invest/themes/nganh-det-may|nganh-det-may]]
+- **Đã công bố:** sáng 9/12 tại VBF, Thủ tướng cho biết đã hoàn tất đàm phán, hai bên sẽ sớm công bố (27/11 mới là "cơ bản kết thúc"). Tổng Bí thư, Chủ tịch nước Tô Lâm công tác Hoa Kỳ 12–15/12 (G20 Miami 14–15/12), dịp gần nhất để công bố.
+- **Chưa công bố:** mức thuế theo Hiệp định và việc mức 12,5% hiện hành có được tính gộp; thời điểm ký, văn kiện; đến 15h 9/12 chưa có thông báo từ USTR hay Nhà Trắng.
+- **Ba kịch bản (TCBS):**
+
+  | Kịch bản | Xác suất 09/12 | Xác suất 04/12 | Thuế Mục 301 mới |
+  |---|---|---|---|
+  | Ký kết Hiệp định | 70% | 50% | 20% (theo USTR) |
+  | Ký chậm hơn dự kiến | 25% | 40% | Trên 20% và dưới 35%, hoặc chưa áp |
+  | Áp mức tối đa | 5% | 10% | 35% (hơn nhóm 18% tới 17 điểm %) |
+
+- Mức 20% vẫn cao hơn 7,5 điểm % so với mức 12,5% hiện hành và cao hơn mức áp cho các nước cạnh tranh (nhóm 18%: Bangladesh, Campuchia, Indonesia, Malaysia, Thái Lan).
+- Lịch Mục 301 chưa đổi: hạn góp ý 05/01/2027, điều trần 25/01/2027, hạn quyết định 11/03/2027.
+- Thị trường: từ 25/11 đến 9/12 nhóm dệt may (TNG, TCM, MSH, VGT) −4,8% bình quân (TCM −9,2%, MSH −6,2%, TNG −3,0%, VGT −0,9%) so với VN-Index −0,9%; phiên 9/12 nhóm dệt may +2,3%.
+- Liên quan: [[invest/tickers/FMC|FMC]] · [[invest/tickers/GMD|GMD]] · [[invest/themes/dong-von-ngoai|dong-von-ngoai]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_Viet_Nam_hoan_tat_dam_phan_Hiep_dinh_Thuong_mai_doi_ung_voi_My.pdf) · bản tin TCBS 09/12/2026
+
+**Quyết định của mình:**

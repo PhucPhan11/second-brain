@@ -75,3 +75,37 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin TCBS 02/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: CPI tháng 11
+- **CPI tháng 11: −1,41% so với tháng trước, +3,14% so với cùng kỳ** (tháng 10: +5,09%); bình quân 11 tháng +4,44%; lạm phát cơ bản tháng 11 +3,68% so với cùng kỳ.
+- Tỷ giá trung tâm 25.700 đ/USD, đi ngang.
+- Nguồn: bản tin TCBS 03/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Báo cáo "Cập nhật tình hình vĩ mô 11 tháng đầu năm 2026" (TCBS, đề ngày 03/12)
+**Đánh giá:** kinh tế thực tăng tốc vào quý IV, thị trường cổ phiếu đi ngược chiều. Báo cáo vĩ mô, không có khuyến nghị mã.
+- **Sản xuất:** IIP tháng 11 +18,6% YoY (+3,6% MoM), chế biến chế tạo +19,3%; 11 tháng +13,0%, cao nhất cùng kỳ 2019–2026 (mục tiêu 12–14%). PMI tháng 11 52,1 (tháng 10 52,3), tháng thứ 17 trên 50.
+- **Thương mại, đầu tư:** xuất khẩu 11 tháng +31,0% (564,68 tỷ USD); tháng 11 xuất siêu 4,24 tỷ USD, tháng thứ ba liên tiếp. FDI thực hiện 26,80 tỷ USD (+13,6%). Hàng hoá vận chuyển +15,6%.
+- **Tăng trưởng:** GDP Q3 9,95%, 9 tháng 9,01%; GDP Q4 và cả năm công bố đầu tháng 1/2027.
+- **Lạm phát:** CPI tháng 11 +3,14% YoY; nhóm giao thông −10,51% MoM sau khi thuế TTĐB với xăng về 0% từ 01/11 và Brent giảm >18%. Bình quân 11 tháng 4,44%, lạm phát cơ bản 4,19%; cả năm nhiều khả năng trong mục tiêu ~4,5%.
+- **Thị trường vốn lệch pha:** VN-Index −5,11% trong tháng 11 (1.652,64), −7,39% từ đầu năm, −12,11% so với cuối tháng 2; VN30 −13,25% từ đầu năm; khối ngoại bán ròng 11,31 nghìn tỷ trong tháng 11. → [[invest/themes/dong-von-ngoai|dong-von-ngoai]]
+- Báo cáo phân bổ 04/12 bổ sung: Moody's nâng tín nhiệm Việt Nam Ba2 → Ba1 (27/11), nâng tiếp 8 ngân hàng (30/11); NHNN hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng ngày 3/12 (~50.000 tỷ); giải ngân đầu tư công 11 tháng >809.000 tỷ. → [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Nguồn: [Báo cáo vĩ mô 11T2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_Bao_Cao_Vi_Mo_11M2026-1.pdf) · bản tin TCBS 04/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-07|2026-12-07]]: NHNN hút ròng qua thị trường mở
+- Tuần 30/11–4/12: NHNN **hút ròng 11.218,4 tỷ** qua OMO, sau khi bơm ròng >120.000 tỷ tuần trước; lãi suất liên ngân hàng qua đêm 6,1% → 4,5%/năm.
+- Tỷ giá trung tâm 25.695 đ/USD (−5 đ); USD Vietcombank 25.800–26.180.
+- Nguồn: bản tin TCBS 07/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-08|2026-12-08]]: Nghị quyết 418/NQ-CP
+- Chính phủ yêu cầu phấn đấu **GDP tăng từ 10% trở lên**, giữ ổn định vĩ mô, kiểm soát lạm phát khoảng 4,5%.
+- Giao NHNN theo dõi sát tỷ giá, lãi suất, thanh khoản, tiếp tục giảm lãi suất cho vay. → [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Tỷ giá trung tâm 25.689 đ/USD (−6 đ).
+- Nguồn: bản tin TCBS 08/12/2026
+
+**Quyết định của mình:**

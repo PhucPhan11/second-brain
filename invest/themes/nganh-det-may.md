@@ -36,3 +36,13 @@ Chủ đề ngành: 9 doanh nghiệp dệt may niêm yết TCBS theo dõi (VGT, 
 - Nguồn: [Báo cáo ngành Dệt may TCBS 01/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_Nganh_Det_may_Cap_nhat_KQKD_quy_3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-09|2026-12-09]]: Hoàn tất đàm phán thương mại với Mỹ; TCBS khuyên giảm tỷ trọng khi hồi
+- Bản tin: Mỹ là thị trường xuất khẩu lớn nhất của dệt may; thuế Mục 301 đề xuất tối đa 35%, có thể về 20% nếu có Hiệp định; điều trần từ 25/1/2027. VITAS ước xuất khẩu dệt may 2026 đạt 48 tỷ USD.
+- **TCBS (2026-12-09):** nhóm dệt may có thể hồi mạnh hơn thị trường ngắn hạn; nhịp hồi là cơ hội cho người đang nắm giữ **giảm tỷ trọng**, trước hết ở doanh nghiệp đòn bẩy cao như TNG. Điều kiện xem lại: văn kiện Hiệp định được công bố.
+- Từ 25/11 đến 9/12: TCM −9,2%, MSH −6,2%, TNG −3,0%, VGT −0,9% (VN-Index −0,9%).
+- Báo cáo phân bổ 04/12 xếp dệt may (TNG, TCM) vào nhóm "nên tránh": xuất khẩu dệt may 11 tháng chỉ +2,6%; nhãn hàng yêu cầu chia sẻ chi phí hoặc điều chỉnh đơn hàng. → [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Chi tiết: [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: [Báo cáo TCBS 09/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_Viet_Nam_hoan_tat_dam_phan_Hiep_dinh_Thuong_mai_doi_ung_voi_My.pdf) · bản tin TCBS 09/12/2026
+
+**Quyết định của mình:**

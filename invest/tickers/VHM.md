@@ -33,3 +33,19 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: bản tin TCBS 30/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: Bác tin giãn tiến độ dự án
+- **TCBS:** không có khuyến nghị mới (2026-12-03). Chỉ có tin doanh nghiệp.
+- **Tin:** Giám đốc Tài chính – Đầu tư Phạm Anh Khôi khẳng định tin công ty giãn tiến độ nhiều dự án do thiếu nguồn lực tài chính là "hoàn toàn sai"; điều chỉnh chỉ áp dụng với hạng mục chưa bán ở một số dự án theo rà soát định kỳ, không ảnh hưởng tiến độ bàn giao sản phẩm đã bán.
+- Phiên 3/12: khối ngoại bán ròng VHM ~385 tỷ; báo cáo phân bổ tài sản của TCBS ghi VHM giảm gần 7% trong phiên vì tin đồn này. → [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Nguồn: bản tin TCBS 03/12/2026 · [Báo cáo phân bổ 04/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261204_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-09|2026-12-09]]: Ba luật bất động sản 2026 (TCBS)
+- **TCBS:** xếp VHM (cùng KDH, NLG, nhóm đầu ngành) mức hưởng lợi **TB–CAO, tích cực**, nhờ nguồn lực tự tài trợ giai đoạn trước mở bán (2026-12-09). Xếp hạng tác động, không phải khuyến nghị mua/bán; ảnh hưởng KQKD từ 2028.
+- Phiên 9/12: khối ngoại mua ròng VHM (top 3).
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
+
+**Quyết định của mình:**

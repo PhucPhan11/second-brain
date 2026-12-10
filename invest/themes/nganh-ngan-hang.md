@@ -28,3 +28,27 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: [Báo cáo FFRM tháng 11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/FFRM_2026-11.pdf) · bản tin TCBS 30/11–02/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-07|2026-12-07]]: VCB chào bán riêng lẻ, khuyến nghị Nắm giữ
+- TCBS: Nắm giữ VCB (2026-12-07), "hấp dẫn để nắm giữ". Chào bán riêng lẻ 357,7 triệu cp (4,28%) giá 49.815 đ, thu ~17.817 tỷ; Mizuho nâng sở hữu lên 16,5%. → [[invest/tickers/VCB|VCB]]
+- Nguồn: bản tin TCBS 07/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-08|2026-12-08]]: Nghị quyết 418 và tín dụng tháng 11
+- NQ 418/NQ-CP: NHNN theo dõi sát tỷ giá, lãi suất, tín dụng; không để gián đoạn thanh khoản hay tăng đột biến lãi suất; tiếp tục giảm lãi suất cho vay; xây dựng kịch bản huy động vốn từ tín dụng 2027 (gửi Bộ Tài chính trước 10/12).
+- **Tín dụng đến cuối tháng 11 +14,4%** so với cuối 2025, sát mục tiêu ~15%.
+- Nguồn: bản tin TCBS 08/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-09|2026-12-09]]: Flash note "Tín dụng & Lãi suất ngân hàng T11/2026" (TCBS)
+**Lưu ý:** báo cáo chỉ tham khảo, **không phải khuyến nghị mua/bán**.
+- **Nhận định lãi suất: đi ngang hoặc giảm nhẹ, chưa đảo chiều**, do nhu cầu vốn mùa Tết và Fed tăng lãi suất thu hẹp dư địa nới lỏng; NHNN nhiều khả năng giữ lãi suất điều hành, hỗ trợ qua OMO và hoán đổi ngoại tệ.
+- **Tín dụng:** +14,4% đến cuối tháng 11 (cùng kỳ 2025: 16,56%), thêm ~2,5 điểm % so với 26/10; cả năm có thể >16% (TCTD kỳ vọng 16,4%).
+- **Huy động:** +13,46% đến 20/11; khoảng hụt dư nợ – huy động ~2,4 triệu tỷ (cuối 2025: 2,1 triệu tỷ), sẽ còn nới rộng (TCTD kỳ vọng huy động 14,3%).
+- **Lãi suất:** LS cho vay mới đã giảm ~0,5 điểm % so với đỉnh, nhưng LS bình quân còn cao vì khoản vay cũ tái tục; LS huy động 12 tháng tại quầy đi ngang (Big4 5,4%), không NH nào tăng. LS liên NH 1–3 tháng 7,1–7,4% (07/12), qua đêm 4,05%.
+- **Fed:** đã tăng lên 3,75–4% (tháng 9), dự báo +0,25 điểm % tại kỳ họp 8–9/12.
+- Nguồn: [Flash note TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_Flashnote_TinDung_LaiSuat_T11_2026.pdf) · bản tin TCBS 09/12/2026
+
+**Quyết định của mình:**

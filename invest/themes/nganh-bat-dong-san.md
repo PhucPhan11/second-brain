@@ -41,3 +41,27 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261112_Bao_cao_nganh_Bat_dong_san_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-09|2026-12-09]]: Báo cáo chuyên đề "Ba luật bất động sản 2026: Ít điểm mới, siết kỷ luật triển khai" (TCBS)
+**TCBS (2026-12-09):** "Không định giá như một đợt siết mới", phần lớn quy định đã áp dụng từ 2024–2026; ưu tiên năng lực triển khai và tài chính (VHM, KDH, NLG có nguồn lực tự tài trợ). Chưa điều chỉnh dự phóng biên lợi nhuận, chờ nghị định.
+- **Hồ sơ:** thông qua 21/11/2026: Luật Đất đai 47/2026/QH16 (112 điều), Luật Kinh doanh BĐS 48/2026/QH16 (63 điều), Luật Nhà ở 56/2026/QH16 (129 điều); hiệu lực 01/07/2027; bảng giá đất theo luật mới từ 01/01/2028 (chu kỳ 3 năm).
+- **Giữ nguyên:** bảng giá đất kèm hệ số (đã có từ 01/01/2026 theo NQ 254/2025/QH15); cọc 5%, tiến độ thanh toán 30%–70%–95%, vốn chủ sở hữu 15–20%.
+- **Thay đổi thực chất:**
+  1. Đất đai: dự án chậm tiến độ nộp khoản thu tăng thêm đến khi hoàn thành; chỉ thu hồi đất khi dự án bị chấm dứt.
+  2. Nhà ở: dự án thương mại mới phải dành đất trong dự án cho nhà cho thuê, NOXH, không còn lựa chọn đóng tiền; người nước ngoài chỉ được mua căn hộ; căn hộ được cho thuê lưu trú.
+  3. Kinh doanh BĐS: kiểm tra điều kiện mở bán rút từ 15 xuống 8 ngày; người nước ngoài được mua sàn trong công trình xây dựng.
+- **Xếp hạng tác động (không phải khuyến nghị), ảnh hưởng KQKD từ 2028:**
+
+  | Nhóm | Mã | Tác động |
+  |---|---|---|
+  | Đầu ngành | VHM, KDH, NLG | TB–CAO, tích cực |
+  | Tầm trung | DXG, TCH, HDC | TRUNG BÌNH, tích cực |
+  | Nhà ở xã hội | VGC, BCM | TRUNG BÌNH, tích cực |
+  | Chậm tiến độ | NVL, PDR, DIG | CAO, hai chiều |
+  | Môi giới | DXS | THẤP, trung tính |
+
+- Theo dõi: nghị định về mức thu tăng thêm; bảng giá đất đầu tiên theo luật mới; tỷ lệ đất dành cho NOXH; tỷ lệ sàn bán cho người nước ngoài.
+- Liên quan: [[invest/tickers/VHM|VHM]] · [[invest/tickers/KDH|KDH]] · [[invest/tickers/NLG|NLG]] · [[invest/tickers/DXG|DXG]] · [[invest/tickers/DIG|DIG]] · [[invest/tickers/VGC|VGC]]
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
+
+**Quyết định của mình:**

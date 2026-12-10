@@ -42,7 +42,8 @@ def main():
     for f in changed:
         if not f.endswith('.md'):
             continue
-        for target in link.findall((root / f).read_text(encoding='utf-8')):
+        text = re.sub(r'`[^`\n]*`', '', (root / f).read_text(encoding='utf-8'))  # skip inline-code examples
+        for target in link.findall(text):
             nlinks += 1
             if not (root / f'{target}.md').exists():
                 problems.append(f'broken link in {f}: [[{target}]]')

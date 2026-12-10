@@ -38,3 +38,14 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: bản tin TCBS 02/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-04|2026-12-04]]: Báo cáo sự kiện "Dự thảo sửa đổi Thông tư 121" (TCBS)
+- **TCBS: đánh giá "Trung tính" (2026-12-04).** Dự thảo chủ yếu nâng cấp quy định đang áp dụng, không siết cho vay ký quỹ, không đổi triển vọng tăng dư nợ 2027. Không có khuyến nghị mã; nên theo dõi bản Thông tư chính thức và kế hoạch tăng vốn của các CTCK sát trần.
+- **Nội dung:** cho vay ký quỹ thành chương riêng (IIIa), nâng Quyết định 87/QĐ-UBCK lên cấp Thông tư; giữ hạn mức trên VCSH: tổng dư nợ ký quỹ ≤200%, một khách hàng ≤3%, một mã ≤10%.
+- **Điểm mới:** đầu tư trái phiếu doanh nghiệp của một tổ chức ≤15% VCSH (giữ trần tổng 70%); công ty mẹ dùng VCSH trên BCTC riêng (có thể thu hẹp hạn mức nếu vốn đặt ở công ty con); lần đầu quy định trách nhiệm khi dùng công nghệ mới, gồm AI. Chuyển tiếp 1 năm nếu vượt hạn mức do đổi căn cứ VCSH.
+- **Mốc:** góp ý gửi UBCKNN trước 12/12/2026; dự kiến áp dụng 01/03/2027.
+- **Dư nợ ký quỹ 30/09/2026 (10 CTCK lớn nhất):** 237.381 tỷ (+1,2% so với Q2), bằng 100,1% VCSH. Tỷ lệ cao nhất: HCM 199,3% (~168% nếu tính ~2.700 tỷ từ đợt chào bán), MBS 138,3%, FTS 126,7%. → [[invest/tickers/FTS|FTS]]
+- Tin cùng ngày: ĐHĐCĐ HCM thông qua làm Thành viên bù trừ chung của VSDC theo mô hình CCP.
+- Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261204_TCBS_Nganh_Chung_khoan_Du_thao_sua_doi_TT121_VN.pdf) · bản tin TCBS 04/12/2026
+
+**Quyết định của mình:**
