@@ -19,3 +19,10 @@ Hạ tầng giao thông thu phí BOT (Trung Lương – Mỹ Thuận, Quốc l�
 - Nguồn: [Báo cáo TCBS CII Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261130_CII_Bao_cao_cap_nhat_KQKD_Quy_3_Nam_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Nhóm CII tăng sở hữu tại PC1 lên 15,39%
+- **Tin (bản tin sáng MBS):** nhóm CII tiếp tục tăng sở hữu tại PC1 lên 15,39%.
+- Liên quan: [[invest/tickers/PC1|PC1]]
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

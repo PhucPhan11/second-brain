@@ -1,0 +1,169 @@
+{
+  "_doc": "Data for ocr_mbs.py. Patterns are matched against text with Vietnamese accents removed, case-insensitive, on word boundaries. Edit freely; no code change needed.",
+  "ticker_aliases": {
+    "vietcombank": "VCB",
+    "eximbank": "EIB",
+    "viconship": "VSC",
+    "nhua tien phong": "NTP",
+    "pv drilling": "PVD",
+    "bidv": "BID",
+    "thien long": "TLG",
+    "co phan mb": "MBB",
+    "co phieu mb": "MBB",
+    "techcombank": "TCB",
+    "vpbank": "VPB",
+    "hoa phat": "HPG",
+    "vingroup": "VIC",
+    "vinhomes": "VHM",
+    "fpt": "FPT",
+    "gelex": "GEE",
+    "petrolimex": "PLX"
+  },
+  "not_tickers": [
+    "USD",
+    "VND",
+    "ADB",
+    "MBS",
+    "GDP",
+    "CPI",
+    "PMI",
+    "FDI",
+    "ETF",
+    "IPO",
+    "OPEC",
+    "NHNN",
+    "NHTW",
+    "FOMC",
+    "BDS",
+    "CEO",
+    "ESG",
+    "WTO",
+    "IMF",
+    "OMO",
+    "LNG",
+    "BOT",
+    "EVN",
+    "AI",
+    "VN",
+    "TP",
+    "HCM",
+    "UBCK",
+    "TGD",
+    "HDQT",
+    "DXY",
+    "WTI",
+    "XAU",
+    "FTSE",
+    "GD",
+    "ID",
+    "THE",
+    "CTCP",
+    "TNHH",
+    "ASEAN",
+    "LUMI",
+    "DHCD",
+    "NAV"
+  ],
+  "themes": {
+    "nganh-ngan-hang": {
+      "title": "Lãi suất và tin ngân hàng",
+      "keywords": [
+        "lai suat",
+        "fed",
+        "fomc",
+        "ngan hang",
+        "tin nhiem",
+        "moody",
+        "fitch",
+        "s&p"
+      ],
+      "tickers": [
+        "VCB",
+        "BID",
+        "CTG",
+        "MBB",
+        "VIB",
+        "KLB",
+        "EIB",
+        "ACB",
+        "TCB",
+        "VPB",
+        "HDB",
+        "STB",
+        "SHB",
+        "OCB",
+        "LPB",
+        "MSB",
+        "TPB",
+        "SSB",
+        "NAB",
+        "BAB",
+        "ABB",
+        "BVB",
+        "SGB",
+        "PGB",
+        "VAB"
+      ]
+    },
+    "nganh-dien": {
+      "title": "Tin ngành điện",
+      "keywords": [
+        "quy hoach dien",
+        "dien gio",
+        "dien mat troi",
+        "evn",
+        "luat dien luc",
+        "gia dien"
+      ]
+    },
+    "us-section-301": {
+      "title": "Thương mại Việt – Mỹ",
+      "keywords": [
+        "thuong mai voi my",
+        "doi ung",
+        "muc 301",
+        "ustr",
+        "thue quan"
+      ]
+    },
+    "vi-mo-viet-nam": {
+      "title": "Vĩ mô",
+      "keywords": [
+        "tang truong",
+        "gdp",
+        "ty gia",
+        "gia usd",
+        "lam phat",
+        "cpi",
+        "world bank",
+        "adb",
+        "xuat khau",
+        "dau tu cong"
+      ],
+      "sections": [
+        "domestic",
+        "intl"
+      ]
+    },
+    "gia-hang-hoa": {
+      "title": "Giá hàng hoá",
+      "keywords": [
+        "gia dau",
+        "dau tho",
+        "gia vang",
+        "opec",
+        "quang sat"
+      ]
+    },
+    "dong-von-ngoai": {
+      "title": "Khối ngoại",
+      "keywords": [
+        "khoi ngoai",
+        "von ngoai",
+        "nang hang thi truong",
+        "ftse russell",
+        "msci"
+      ]
+    }
+  }
+}

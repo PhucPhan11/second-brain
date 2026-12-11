@@ -12,3 +12,9 @@ Dịch vụ khoan dầu khí (giàn tự nâng). File ghi dồn, mới nhất �
 - Nguồn: bản tin TCBS 04/11/2026 · [1-click PVD](https://static.tcbs.com.vn/oneclick/PVD.pdf) · báo cáo KQKD Q3 PVD chưa fetch
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Sắp đón thêm giàn khoan mới
+- **Tin (bản tin sáng MBS):** PV Drilling sắp đón thêm giàn khoan mới, lợi nhuận dự báo tăng tốc trong hai năm tới (bản tin không nói nguồn dự báo).
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

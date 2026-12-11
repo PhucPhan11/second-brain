@@ -20,3 +20,10 @@ Hạ tầng giao thông thuộc Tập đoàn Đèo Cả: thu phí BOT (~61% doan
 - Nguồn: [Báo cáo TCBS HHV Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_HHV_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf) · bản tin TCBS 03/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Giảm 20 triệu cp trong phương án chào bán riêng lẻ
+- **Tin (bản tin sáng MBS):** giảm 20 triệu cổ phiếu trong phương án chào bán riêng lẻ.
+- Liên quan rủi ro pha loãng đã ghi ở entry 2026-12-03.
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

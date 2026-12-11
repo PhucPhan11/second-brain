@@ -52,3 +52,13 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: [Flash note TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_Flashnote_TinDung_LaiSuat_T11_2026.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Fed tăng lãi suất; tin ngân hàng
+- **Fed (FOMC) tăng 0,25 điểm % lên 4–4,25%**, đúng dự báo trong flash note TCBS 09/12; đa số thành viên dự kiến tăng thêm ít nhất hai lần trong 2027. NZ và Canada (lên 2,75%) cũng tăng lãi suất.
+- Moody's nâng hạng tín nhiệm BIDV lên mức cao nhất Việt Nam (BID chưa có file ticker).
+- Vietcombank chi gần 700 tỷ đồng mua cổ phần MB. → [[invest/tickers/VCB|VCB]]
+- VIB thoả thuận đột biến hơn 101 triệu cp; KLB tăng trần 5 phiên liên tiếp.
+- Viconship rời nhóm cổ đông lớn tại Eximbank. → [[invest/tickers/EIB|EIB]]
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

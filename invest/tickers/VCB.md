@@ -14,3 +14,10 @@ Ngân hàng thương mại nhà nước lớn nhất theo vốn hoá; cổ đôn
 - Nguồn: [1-click VCB](https://static.tcbs.com.vn/oneclick/VCB.pdf) · bản tin TCBS 07/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Chi gần 700 tỷ mua cổ phần MB
+- **Tin (bản tin sáng MBS):** Vietcombank chi gần 700 tỷ đồng mua cổ phần MB (MBB, chưa có file ticker).
+- Chi tiết ngành: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

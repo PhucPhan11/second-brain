@@ -84,3 +84,9 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_Viet_Nam_hoan_tat_dam_phan_Hiep_dinh_Thuong_mai_doi_ung_voi_My.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Thủ tướng: chuẩn bị công bố kết quả đàm phán
+- Thủ tướng: "Việt Nam hoàn tất đàm phán thương mại với Mỹ, chuẩn bị công bố kết quả". Chưa có nội dung mới so với entry 2026-12-09.
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

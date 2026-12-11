@@ -33,3 +33,10 @@ Khai thác cảng sông ở Hải Phòng (Nam Hải Đình Vũ, VIP Green Port, 
 - Nguồn: [Báo cáo sự kiện TCBS 27/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Rời nhóm cổ đông lớn tại Eximbank
+- **Tin (bản tin sáng MBS):** Viconship rời nhóm cổ đông lớn tại Eximbank.
+- Liên quan: [[invest/tickers/EIB|EIB]]
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

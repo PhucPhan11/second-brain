@@ -1,0 +1,3 @@
+# Raw sources: their content is already filed into ai/ and invest/ notes.
+# Keeping them out of the graph avoids one LLM extraction agent per image.
+inbox/

@@ -70,3 +70,10 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Số liệu phiên 09/12 theo MBS
+- Phiên 9/12 theo MBS: mua 2.081,7 tỷ, bán 1.674,8 tỷ, **mua ròng 407,0 tỷ**; bản tin TCBS ghi 405,4 tỷ, báo cáo thuế quan TCBS ghi 429 tỷ. CSV giữ số 405,4 của bản tin TCBS.
+- Tự doanh phiên 9/12: mua ròng 159,54 tỷ (khớp lệnh +232,34, thoả thuận −72,80).
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

@@ -23,3 +23,10 @@ Ngân hàng tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS EIB Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_EIB_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Viconship rời nhóm cổ đông lớn
+- **Tin (bản tin sáng MBS):** Viconship rời nhóm cổ đông lớn tại Eximbank.
+- Liên quan: [[invest/tickers/VSC|VSC]]
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

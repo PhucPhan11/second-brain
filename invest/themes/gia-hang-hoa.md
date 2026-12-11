@@ -28,3 +28,9 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: [Báo cáo chuyên đề TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Dầu WTI, vàng
+- WTI 81,63 USD/thùng (+0,16%); vàng 3.823,28 USD/oz (+1,75%); DXY 104,58 (−0,15%).
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

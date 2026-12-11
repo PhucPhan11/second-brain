@@ -23,3 +23,9 @@ Lợi nhuận đến gần như toàn bộ từ các liên doanh ô tô, xe máy
 - Nguồn: [Báo cáo TCBS VEA 23/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261123_VEA_Manh_ghep_cho_danh_muc_co_tuc.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: 1.855 tỷ cổ tức chưa thu từ Honda Việt Nam
+- **Tin (bản tin sáng MBS):** 1.855 tỷ đồng cổ tức chưa thu từ Honda Việt Nam.
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

@@ -13,3 +13,9 @@
 - Nguồn: [1-click NTP](https://static.tcbs.com.vn/oneclick/NTP.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Lãi kỷ lục, sắp chi hơn nghìn tỷ trả cổ tức
+- **Tin (bản tin sáng MBS):** lãi kỷ lục, Nhựa Tiền Phong sắp chi hơn nghìn tỷ đồng để trả cổ tức.
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

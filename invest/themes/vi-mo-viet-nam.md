@@ -109,3 +109,12 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin TCBS 08/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: ADB, World Bank nâng triển vọng tăng trưởng
+- ADB nâng dự báo tăng trưởng ASEAN, **Việt Nam dẫn đầu với 9%**; giữ dự báo châu Á – Thái Bình Dương ở 5%.
+- World Bank: Việt Nam trên đà đạt tốc độ tăng trưởng cao nhất trong 3 thập kỷ.
+- Giá USD ngân hàng và tự do giảm mạnh trước thềm Fed công bố lãi suất.
+- Liên quan: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

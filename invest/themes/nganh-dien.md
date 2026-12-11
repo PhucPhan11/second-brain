@@ -65,3 +65,9 @@ Chủ đề ngành: nhóm phát điện niêm yết (nhiệt điện than, khí;
 - Nguồn: bản tin TCBS 07/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Quy hoạch điện VIII ban hành trong tháng 12
+- Thủ tướng: sẽ khẩn trương hoàn thiện, ban hành Quy hoạch điện VIII (điều chỉnh) trong tháng 12.
+- Nguồn: bản tin sáng MBS 10/12/2026
+
+**Quyết định của mình:**

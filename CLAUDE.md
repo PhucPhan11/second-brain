@@ -27,7 +27,7 @@ second-brain/
 Quy ước chung:
 - Mỗi lĩnh vực tự tổ chức thư mục theo mục đích của nó, và cấu trúc được mô tả trong mục riêng của lĩnh vực bên dưới. Không đặt thư mục của lĩnh vực nào ở gốc repo.
 - Wikilink nội bộ dùng đường dẫn đầy đủ tính từ gốc repo (không có `.md`), vì nhiều file trùng tên theo ngày. Ví dụ `[[ai/sources/the-batch/2026-11-27]]`. Muốn hiển thị gọn thì thêm alias: `[[invest/daily/2026/11/2026-11-27|2026-11-27]]`.
-- Mỗi lĩnh vực có skill ingest riêng để chuyển file trong `inbox/<nguồn>/` thành note của lĩnh vực đó. Hiện có `/ingest-tcbs` (`.claude/skills/ingest-tcbs/`) cho `inbox/tcbs/` → `invest/`; các nguồn khác (vd `inbox/the-batch/`) vẫn làm thủ công.
+- Mỗi lĩnh vực có skill ingest riêng để chuyển file trong `inbox/<nguồn>/` thành note của lĩnh vực đó. Hiện có `/ingest-tcbs` (`.claude/skills/ingest-tcbs/`) cho `inbox/tcbs/` → `invest/`, và `/ingest-mbs` (`.claude/skills/ingest-mbs/`) cho ảnh bản tin sáng MBS `inbox/mbs/` → `invest/`; các nguồn khác (vd `inbox/the-batch/`) vẫn làm thủ công.
 - Skill dream và `tools/capture.py` chỉ làm việc với `notes/`, `log/`, `index.md`, `hot.md` ở gốc, không đụng tới các thư mục lĩnh vực.
 
 ## ai/
