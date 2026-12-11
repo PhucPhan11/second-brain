@@ -64,8 +64,9 @@ def main():
     shown = ", ".join(changed[:10]) + (f", … (+{len(changed) - 10} more)" if len(changed) > 10 else "")
     reason = (
         f"graphify graph is stale: {len(changed)} note/doc file(s) changed since the last build "
-        f"({shown}). Run the graphify skill with args '. --update' now - auto-update is approved "
-        f"by the user in CLAUDE.md, do not ask. Report the token cost briefly, do not commit, then finish."
+        f"({shown}). Launch the 'graph-updater' agent now (Agent tool, subagent_type='graph-updater'; "
+        f"it runs '/graphify . --update' on Sonnet) - do not run the graphify skill yourself. Auto-update "
+        f"is approved by the user in CLAUDE.md, do not ask. Report the token cost briefly, do not commit, then finish."
     )
     # ensure_ascii: Windows pipes default to cp1252, keep the JSON pure ASCII.
     print(json.dumps({"decision": "block", "reason": reason}))

@@ -30,10 +30,10 @@
     "semantic_hash": "8ef2b811744de3abfb11ddfaf7d57a72"
   },
   "CLAUDE.md": {
-    "mtime": 1796953198.5326993,
-    "seen": 1796953673.507607,
-    "ast_hash": "ce59d193330c9f870d3d40210c1e36b2",
-    "semantic_hash": "ce59d193330c9f870d3d40210c1e36b2"
+    "mtime": 1796984939.906119,
+    "seen": 1796985118.2940679,
+    "ast_hash": "538884a43c34ccf37a5dca820dac2528",
+    "semantic_hash": "538884a43c34ccf37a5dca820dac2528"
   },
   "README.md": {
     "mtime": 1790327974.5971951,
@@ -516,10 +516,10 @@
     "semantic_hash": "ebc2d34221fc51d2dbdd320fced54a55"
   },
   ".claude/hooks/graphify_stale.py": {
-    "mtime": 1796012516.0639198,
-    "seen": 1796291568.7480552,
-    "ast_hash": "c4696dd3c06049806cf6b8d96386aea0",
-    "semantic_hash": "c4696dd3c06049806cf6b8d96386aea0"
+    "mtime": 1796984923.993756,
+    "seen": 1796985118.2939548,
+    "ast_hash": "9db83d41dd53ce2c2ac4d56e36a358df",
+    "semantic_hash": "9db83d41dd53ce2c2ac4d56e36a358df"
   },
   ".mcp.json": {
     "mtime": 1796289637.2593007,
@@ -778,5 +778,11 @@
     "seen": 1796954908.7127895,
     "ast_hash": "a3908ee5b5bfb884aab5c8e44b25c650",
     "semantic_hash": "a3908ee5b5bfb884aab5c8e44b25c650"
+  },
+  ".claude/agents/graph-updater.md": {
+    "mtime": 1796984993.0917797,
+    "seen": 1796985118.2940602,
+    "ast_hash": "e2019b176cf251101ee4175b4f1f1c99",
+    "semantic_hash": "e2019b176cf251101ee4175b4f1f1c99"
   }
 }
