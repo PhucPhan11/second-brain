@@ -49,3 +49,11 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Báo cáo vay nợ BĐS nhà ở Q3/2026 (TCBS, đề ngày 10/12)
+- **TCBS:** báo cáo ghi không phải khuyến nghị đầu tư (2026-12-10). Đánh giá: "Vững": vay nhiều nhất nhưng cũng tạo ra tiền nhiều nhất.
+- Dư nợ 240.622 tỷ, +94.300 tỷ (+64,4%) so đầu năm, chiếm 84% mức tăng toàn nhóm; vay/VCSH 0,78. Phát hành 36.000 tỷ trái phiếu năm 2026 ở 12,0–12,5%. Lãi thực trả 9T 10.007 tỷ.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**

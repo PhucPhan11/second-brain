@@ -18,3 +18,11 @@ Bất động sản nhà ở. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Báo cáo vay nợ BĐS nhà ở Q3/2026 (TCBS, đề ngày 10/12)
+- **TCBS:** báo cáo ghi không phải khuyến nghị đầu tư (2026-12-10). Đánh giá: "Vững": tiền ròng dương, đòn bẩy thấp, vẫn tăng đầu tư.
+- Dư nợ 5.052 tỷ, −469 tỷ (−8,5%); vay/VCSH 0,33. Lãi thực trả 9T 367 tỷ, ghi nhận 223 tỷ (vốn hoá 39%).
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**

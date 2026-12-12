@@ -57,3 +57,12 @@ File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin TCBS 01/12 và 02/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: DCM Chờ mua; phân bón vào nhóm nên tránh; DGC nâng vốn dự án Nghi Sơn
+- TCBS: Chờ mua DCM (2026-12-11); biên lợi nhuận "đã đi qua vùng đỉnh và chưa hấp dẫn để giải ngân". Urea tháng 10 −20% YoY; giá Urea thế giới chịu áp lực, chờ thầu Ấn Độ. → [[invest/tickers/DCM|DCM]]
+- Báo cáo phân bổ tài sản: Phân bón (DPM, DCM) nên tránh; urê xuất khẩu ~400 USD/tấn, chưa bằng 2/3 đỉnh tháng 4–5. → [[invest/tickers/DPM|DPM]] · [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Phiên 11/12: Hoá chất – Phân bón giảm đồng loạt.
+- **DGC:** Dự án số 1 (Tổ hợp Hoá chất Đức Giang Nghi Sơn) nâng công suất 151.000 → 176.000 tấn/năm, vốn 2.400 → 2.900 tỷ, vay ngân hàng 1.440 → 1.940 tỷ. (chưa có file ticker)
+- Nguồn: [1-click DCM](https://static.tcbs.com.vn/oneclick/DCM.pdf) · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf) · bản tin TCBS 11/12/2026
+
+**Quyết định của mình:**

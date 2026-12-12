@@ -25,3 +25,12 @@ Khu công nghiệp và vật liệu xây dựng (kính, gương, gạch, sứ). 
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Báo cáo sự kiện FDI 11 tháng 2026 và cổ phiếu KCN (TCBS, đề ngày 10/12)
+- **TCBS:** đánh giá tác động **Tích cực**; báo cáo ghi không phải khuyến nghị đầu tư (2026-12-10).
+- Kết quả tốt nhất nhóm KCN: LNST cổ đông mẹ 9T +46,1% lên 1.243 tỷ, LNTT 9T ~125% kế hoạch năm. Quỹ đất >2.400 ha chưa cho thuê ở 19 KCN miền Bắc (gồm Thái Nguyên), hưởng lợi từ FDI điện tử. Rủi ro: nợ vay công ty mẹ, pháp lý đất.
+- Giá 39.500 đ; P/E 9,8; P/B 2,0.
+- Chi tiết ngành: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: [Báo cáo sự kiện TCBS FDI 11T2026 & KCN](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261210_FDI_KCN_Bao_cao_su_kien_FDI_11T2026.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**

@@ -50,3 +50,16 @@ Khai thác cảng (chuỗi 8 cảng Bắc–Nam, nổi bật là cảng nước 
 - Nguồn: [Báo cáo sự kiện TCBS 27/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Khuyến nghị trong bản tin
+- **TCBS: Nắm giữ (2026-12-10).** Theo dõi mức thuế chính thức sau chuyến công tác Mỹ của lãnh đạo cấp cao 12–15/12.
+- **Luận điểm:**
+  - 9/12 Thủ tướng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định thương mại đối ứng với Mỹ, kết quả sắp công bố.
+  - Theo kết luận sơ bộ 25/11, nếu ký hiệp định, thuế Mục 301 có thể về 20% thay vì tối đa 35%; chỉ chênh 2 điểm % so với đối thủ khu vực (18%), giảm nguy cơ dịch chuyển đơn hàng.
+  - Hàng đi Mỹ ~20–25% sản lượng Gemalink; lãi LDLK ~49% LNTT Q3/2026.
+  - Dài hạn: Gemalink giai đoạn 2A mở rộng công suất, đón tàu lớn.
+- **1-click (lấy ngày 11/12):** giá 48,0 nghìn đ; vốn hoá 31.168 tỷ; GTGD 112,9 tỷ/ngày; P/E 11,6; P/B 2,2; cổ tức 4,6%; TCRating 3,0/5.
+- Chi tiết: [[invest/themes/us-section-301|us-section-301]] · [[invest/themes/nganh-cang-bien|nganh-cang-bien]]
+- Nguồn: [1-click GMD](https://static.tcbs.com.vn/oneclick/GMD.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**

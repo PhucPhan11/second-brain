@@ -31,3 +31,9 @@ Sản xuất sữa và sản phẩm từ sữa, có hoạt động quốc tế (
 - Nguồn: bản tin TCBS 30/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Quỹ Kenno Vietnam Fund mua thêm VNM
+- **Tin (bản tin sáng MBS):** Quỹ ngoại Kenno Vietnam Fund tăng tích trữ tiền mặt, mua thêm cổ phiếu Vinamilk.
+- Nguồn: bản tin sáng MBS 11/12/2026
+
+**Quyết định của mình:**

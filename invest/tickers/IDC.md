@@ -16,3 +16,12 @@ Phát triển và cho thuê đất khu công nghiệp, kèm mảng điện, BOT.
 - Nguồn: [1-click IDC](https://static.tcbs.com.vn/oneclick/IDC.pdf) · bản tin TCBS 30/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Báo cáo sự kiện FDI 11 tháng 2026 và cổ phiếu KCN (TCBS, đề ngày 10/12)
+- **TCBS:** đánh giá tác động **Tích cực**; báo cáo ghi không phải khuyến nghị đầu tư (2026-12-10).
+- Doanh thu chưa thực hiện 5.593 tỷ (lớn nhất trong 5 mã KCN), phân bổ dần; quỹ đất đủ cho thuê 2–3 năm, KCN mới Tân Phước 1, Vinh Quang từ cuối 2026. LNTT 9T đạt 66,4% kế hoạch.
+- Giá 36.000 đ; P/E 8,2; P/B 2,1.
+- Chi tiết ngành: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: [Báo cáo sự kiện TCBS FDI 11T2026 & KCN](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261210_FDI_KCN_Bao_cao_su_kien_FDI_11T2026.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**

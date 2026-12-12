@@ -29,3 +29,11 @@ Bất động sản nhà ở TP.HCM, quỹ đất lớn; tham gia dự án BT. F
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Báo cáo vay nợ BĐS nhà ở Q3/2026 (TCBS, đề ngày 10/12)
+- **TCBS:** báo cáo ghi không phải khuyến nghị đầu tư (2026-12-10). Đánh giá: "Cần theo dõi": vay tăng 75% ở giai đoạn đầu chu kỳ dự án.
+- Dư nợ 17.776 tỷ, +7.627 tỷ (+75,1%); vay/VCSH 0,88. Lãi thực trả 9T 862 tỷ nhưng chỉ ghi nhận 37 tỷ vào chi phí (vốn hoá 96%), lãi thực trả = 319% lợi nhuận gộp. Vay đi vào triển khai Gladia và dự án kế tiếp.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**

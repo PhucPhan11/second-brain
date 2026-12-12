@@ -77,3 +77,25 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Bán ròng 60,0 tỷ
+- Bán ròng 60,0 tỷ trên HoSE, đảo chiều sau phiên mua ròng. Bán ròng VHM, VPL, BSR; mua ròng FPT, HPG, SHB. Luỹ kế từ đầu năm bán ròng 137.427,8 tỷ.
+- TCBS (báo cáo Fed): từ 16/9 đến 8/12 khối ngoại bán ròng ~43 nghìn tỷ trên HoSE; lợi suất Mỹ ~5% và USD mạnh giữ vốn ở tài sản Mỹ. → [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Liên quan: [[invest/tickers/VHM|VHM]] · [[invest/tickers/VPL|VPL]] · [[invest/tickers/BSR|BSR]] · [[invest/tickers/FPT|FPT]] · [[invest/tickers/SHB|SHB]]
+- Nguồn: bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Bán ròng 734,7 tỷ
+- Bán ròng 734,7 tỷ trên HoSE, phiên thứ hai liên tiếp. Bán mạnh nhất HDB, tiếp theo PNJ, STB; mua ròng FPT, SHB, TCB. Luỹ kế từ đầu năm bán ròng 138.162,5 tỷ.
+- Liên quan: [[invest/tickers/PNJ|PNJ]] · [[invest/tickers/FPT|FPT]] · [[invest/tickers/SHB|SHB]]
+- Nguồn: bản tin TCBS 11/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Khối ngoại (bản tin sáng MBS)
+- Phiên 10/12 theo MBS: mua 1.260,8 tỷ, bán 1.320,3 tỷ, **bán ròng 59,5 tỷ**. CSV ghi −60,0 tỷ (giữ số CSV).
+- Tự doanh: mua ròng 57,16 tỷ (khớp lệnh +141,14, thoả thuận −83,98).
+- Nguồn: bản tin sáng MBS 11/12/2026
+
+**Quyết định của mình:**

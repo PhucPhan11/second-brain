@@ -24,3 +24,9 @@ Theo dõi phát hành, lãi suất, đáo hạn trái phiếu doanh nghiệp và
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/10/20261028_TPVN_Bao_cao_thi_truong_trai_phieu_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Bản tin sáng MBS (bản tin sáng MBS)
+- BIDV chào bán 8.000 tỷ đồng trái phiếu đợt 1, mở màn kế hoạch huy động 20.000 tỷ.
+- Nguồn: bản tin sáng MBS 11/12/2026
+
+**Quyết định của mình:**

@@ -34,3 +34,9 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Giá hàng hoá (bản tin sáng MBS)
+- WTI 80,55 USD/thùng (−1,32%); vàng 3.665,94 USD/oz (−4,42%); DXY 105,69 (−1,00%).
+- Nguồn: bản tin sáng MBS 11/12/2026
+
+**Quyết định của mình:**

@@ -37,3 +37,12 @@ Chủ đề ngành: thượng nguồn – dịch vụ dầu khí (PVS, PVD, PVT)
 - Nguồn: [Báo cáo chuyên đề TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261208_Dau_khi_Bao_cao_chuyen_de_OPEC_han_ngach_gia_Brent_va_co_phieu_dau_khi.pdf) · bản tin TCBS 08/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Brent giảm về ~86 USD; lọc dầu – xăng dầu vào nhóm nên tránh
+- Brent tháng 2/2027: −1,16% còn 89,70 (9/12), +0,54% lên 90,18 (10/12), rồi giảm hơn 4,5% xuống ~86,1 lúc 16h30 11/12, sau khi Hạ viện Mỹ thông qua nghị quyết quyền chiến sự với Iran (213–208), chuyển sang Thượng viện.
+- Diesel trong nước −982 đ/lít từ 15h 10/12.
+- Báo cáo phân bổ tài sản: Lọc dầu – xăng dầu (BSR, PLX) nên tránh vì rủi ro lỗ tồn kho; LN Q4 chịu sức ép; BSR −7% trong tuần, thấp nhất từ cuối 1/2026. → [[invest/tickers/BSR|BSR]] · [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Phiên 10/12 phần lớn Dầu khí tăng; 11/12 phần lớn giảm.
+- Nguồn: bản tin TCBS 10/12 và 11/12/2026 · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

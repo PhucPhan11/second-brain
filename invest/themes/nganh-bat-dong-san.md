@@ -65,3 +65,32 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_BDS_Bao_cao_tac_dong_ba_luat_Dat_dai_Nha_o_KDBDS_2026.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Vay nợ ngành BĐS nhà ở Q3/2026 (TCBS, đề ngày 10/12)
+**Tổng quan 14 doanh nghiệp niêm yết (không phải khuyến nghị đầu tư):**
+- Dư nợ 30/9 đạt 415.166 tỷ, +112.379 tỷ (+37,1%) so đầu năm; VHM chiếm 84% mức tăng (+94.300 tỷ). Không tính VHM, 13 doanh nghiệp còn lại +11,6%; 6/14 giảm nợ, TCH trả hết nợ vay.
+- Đòn bẩy chưa đáng lo: vay/VCSH 0,80 lần, vay/tổng tài sản 21%, 70% dư nợ là dài hạn.
+- Vay đi đúng chỗ: tồn kho +136.282 tỷ, lớn hơn mức tăng nợ, tức tiền vay vào xây dựng chứ không đảo nợ. Ngoại lệ PDR: nợ +134% nhưng tồn kho giảm (vay để mua cổ phần).
+- **Chi phí là vấn đề:** coupon bình quân trái phiếu phát hành 2025–2026 11,86%/năm (VHM 12,0–12,5%). Lãi vốn hoá vào tồn kho: thực trả 9T 19.596 tỷ, chỉ ghi nhận 14.899 tỷ; rõ nhất KDH (trả 862 tỷ, ghi nhận 37 tỷ).
+- Chỉ 4/14 có tiền ròng dương (DIG, TCH, NLG, AGG).
+- **Sức ép lớn nhất:** PDR, VPI, HDC, NVL (tiền mỏng so với nợ ngắn hạn, dòng tiền kinh doanh âm, lãi thực trả ~ hoặc > lợi nhuận gộp). **Chịu được mặt bằng lãi suất:** TCH, DIG, NLG, DXG.
+
+| Mã | Dư nợ 30/9 (tỷ) | Thay đổi | Vay/VCSH | Đánh giá |
+|---|---|---|---|---|
+| VHM | 240.622 | +94.300 (+64,4%) | 0,78 | Vững |
+| KDH | 17.776 | +7.627 (+75,1%) | 0,88 | Cần theo dõi |
+| DXG | 5.576 | +780 (+16,3%) | 0,26 | Vững |
+| NLG | 5.052 | −469 (−8,5%) | 0,33 | Vững |
+| DIG | 1.265 | −972 (−43,5%) | 0,12 | Hạ đòn bẩy mạnh nhất |
+
+- Liên quan: [[invest/tickers/VHM|VHM]] · [[invest/tickers/KDH|KDH]] · [[invest/tickers/DXG|DXG]] · [[invest/tickers/NLG|NLG]] · [[invest/tickers/DIG|DIG]] · [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]]
+- Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Sun Group, Vingroup, Masterise và THACO cần hơn 1,7 triệu tỷ đồng cho 35 dự án trọng điểm.
+- AGG: cổ đông lớn tiếp tục tăng sở hữu tại Bất động sản An Gia.
+- Nguồn: bản tin sáng MBS 11/12/2026
+
+**Quyết định của mình:**

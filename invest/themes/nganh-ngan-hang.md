@@ -62,3 +62,24 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: NAB chào bán riêng lẻ; Fed và lãi suất trong nước
+- **NAB:** chào bán riêng lẻ xong 100 triệu cp giá 13.200 đ (1.320 tỷ), nhà đầu tư nước ngoài mua 86,54 triệu cp; vốn điều lệ lên 22.588,2 tỷ. (chưa có file ticker)
+- TCBS (báo cáo Fed): lãi suất huy động khó giảm nửa đầu 2027 vì tín dụng (+14,4% đến hết tháng 11) tăng nhanh hơn huy động; lãi suất liên ngân hàng ngắn hạn có thể nhích lên. → [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Nguồn: bản tin TCBS 10/12/2026 · [Đánh giá nhanh họp Fed T12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261210_Danh_gia_ky_hop_FED_T12_2026.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: HDBank Global; ngân hàng trong nhóm nên nắm giữ
+- **HDB:** HĐQT (9/12) thông qua thành lập HDBank Global, ngân hàng 100% vốn trong nước tại Trung tâm tài chính quốc tế, vốn điều lệ 3.000 tỷ. Cùng phiên 11/12, HDB bị khối ngoại bán ròng mạnh nhất. (chưa có file ticker)
+- Báo cáo phân bổ tài sản: Ngân hàng nên nắm giữ (MBB, CTG, VPB ~1,0–1,1 lần P/B; MBB vừa phát hành riêng lẻ gần 200 triệu cp cho Viettel, Vietcombank và 4 tổ chức nhà nước, cam kết không chuyển nhượng 5 năm). → [[invest/tickers/VPB|VPB]] · [[invest/tickers/VCB|VCB]] · [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Nguồn: bản tin TCBS 11/12/2026 · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Lãi suất và tin ngân hàng (bản tin sáng MBS)
+- Người dân để 1,17 triệu tỷ trong tài khoản thanh toán, gửi tiết kiệm 11,6 triệu tỷ.
+- BIDV chào bán 8.000 tỷ đồng trái phiếu đợt 1, mở màn kế hoạch huy động 20.000 tỷ.
+- Nguồn: bản tin sáng MBS 11/12/2026
+
+**Quyết định của mình:**

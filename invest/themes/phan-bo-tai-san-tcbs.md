@@ -59,3 +59,29 @@ Các bản 23/10 và 30/10 chưa fetch (xem [[invest/reports/index|reports/index
 - Nguồn: [Báo cáo TCBS 04/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261204_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Phân bổ Tiền mặt – Cổ phiếu 11/12/2026
+**Khuyến nghị tỷ trọng: "duy trì vị thế cổ phiếu" 70–80% cổ phiếu / 20–30% tiền mặt** (tuần thứ 8 liên tiếp). Ưu tiên ngân hàng, xây dựng & vật liệu, bán lẻ. Báo cáo ghi không phải khuyến nghị mua/bán cụ thể.
+- VN-Index 1.660,10 (+0,03% tuần), RSI(14) 42,7; tăng gần 30 điểm phiên 09/12 rồi chững dưới MA20; giữ điểm chủ yếu nhờ VIC, thanh khoản thấp nhất gần hai năm. "Không nên hoảng loạn bán tháo" khi định giá đã về vùng rất hấp dẫn cho trung và dài hạn.
+- **Yếu tố ủng hộ:**
+  - Hoàn tất đàm phán hiệp định thương mại với Mỹ (9/12), dù chưa ký, chưa có mức thuế. → [[invest/themes/us-section-301|us-section-301]]
+  - Brent dưới 90 USD/thùng, diesel trong nước giảm gần 1.000 đ/lít; lạm phát bình quân 11 tháng 4,44%, trong mục tiêu ~4,5%.
+  - Lãi suất qua đêm liên ngân hàng về ~4–4,5% (từ >7% ngày 30/11) sau khi NHNN hoán đổi thêm 2 tỷ USD (3/12); tỷ giá trung tâm ~25.689.
+- **Yếu tố cảnh báo:**
+  - Fed còn tăng trong 2027 (dot plot 4,6%); thị trường đặt gần 80% khả năng tăng tiếp cuối tháng 1/2027; DXY đỉnh mới từ 3/2025 (10/12). → [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+  - Dòng tiền mỏng: khớp lệnh HoSE bình quân <9.000 tỷ/phiên, thấp nhất từ 1/2025; chỉ số dưới MA20, MA50, MA200.
+  - Chứng khoán Mỹ 10/12 −~3%, Hàn Quốc 11/12 −5,4%; ECB, BoJ dự báo tăng lãi suất 17–18/12.
+- **Kịch bản 1–3 tuần:**
+
+  | Kịch bản | Xác suất | VN-Index |
+  |---|---|---|
+  | Tăng | 30% | 1.680–1.710 |
+  | Đi ngang | 45% | 1.620–1.680 |
+  | Giảm | 25% | 1.580–1.620 |
+
+  Mốc: đáo hạn phái sinh 17/12, cơ cấu quỹ chỉ số 18/12, đáy 1.622 phiên 26/11.
+- **Nhóm ngành nên nắm giữ:** Ngân hàng (MBB, CTG, VPB; ~1,0–1,1 lần P/B, ROE 18–23%), Xây dựng & vật liệu (HPG ~6 lần P/E, DPG, CTD ~0,75 lần P/B; nước rút giải ngân đầu tư công), Bán lẻ (MWG điện máy vượt kế hoạch năm sau 11 tháng, +27%; MSN WinMart +25% sau 10 tháng; FRT). → [[invest/tickers/VPB|VPB]] · [[invest/tickers/CTD|CTD]] · [[invest/tickers/MWG|MWG]] · [[invest/tickers/MSN|MSN]]
+- **Nên tránh:** Lọc dầu – xăng dầu (BSR, PLX; rủi ro lỗ tồn kho khi giá dầu giảm, BSR −7% trong tuần), Phân bón (DPM, DCM; urê xuất khẩu ~400 USD/tấn, về thấp nhất từ 4/2025). → [[invest/tickers/BSR|BSR]] · [[invest/tickers/DPM|DPM]] · [[invest/tickers/DCM|DCM]] · [[invest/themes/nganh-dau-khi|nganh-dau-khi]] · [[invest/themes/nganh-hoa-chat|nganh-hoa-chat]]
+- Nguồn: [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

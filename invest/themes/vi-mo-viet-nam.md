@@ -118,3 +118,35 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: Fed tăng lãi suất, tác động tới tỷ giá và lãi suất trong nước
+**Đánh giá nhanh của TCBS (đề ngày 10/12, không phải khuyến nghị đầu tư):**
+- Fed tăng 25 điểm cơ bản lên 4,00–4,25% (12/12 phiếu thuận), lần thứ hai sau tháng 9; PCE lõi 3,3%. Dot plot cuối 2027 nâng lên 4,6% từ 4,1% (thêm hai lần tăng); thị trường đặt ~74% khả năng tăng tiếp kỳ họp 27/1/2027.
+- **Tỷ giá:** áp lực tăng dần trong Q1/2027 (nhập khẩu máy móc, khối ngoại rút vốn, FDI chuyển lợi nhuận); TCBS dự báo USD/VND 26.000–26.400 trong Q1/2027.
+- **Lãi suất:** khó giảm nửa đầu 2027. Qua đêm VND ~4,1%, kỳ hạn 3–12 tháng 8–8,25%; tín dụng đến hết tháng 11 +14,4%, nhanh hơn huy động.
+- **NHNN** có thể giữ lãi suất điều hành 4,5% (CPI tháng 11 +3,14%); chỉ tính tăng nếu Fed tăng từ ba lần và DXY vượt 105.
+- **Chứng khoán:** từ lần tăng 16/9 đến 8/12, VN-Index −9,2%, khối ngoại bán ròng ~43 nghìn tỷ trên HoSE. Rủi ro điều chỉnh thêm nếu Fed tăng nhiều hơn kỳ vọng.
+- Mốc theo dõi: ECB/BOE 17/12; CPI Mỹ giữa tháng 1/2027; Fed 27/1/2027; Tết 6/2/2027; Fed 17/3/2027.
+
+**Trong nước (bản tin):**
+- Tỷ giá trung tâm 25.692 (−2 đ). Giá xăng từ 15h 10/12: E5 RON 92 17.928 đ/lít (+84), RON 95-III 18.733 (+151), diesel 23.805 (−982).
+- Giải ngân đầu tư công NSNN đến 3/12: 823.016,8 tỷ, 85% kế hoạch Thủ tướng giao (968.789,4 tỷ).
+- Liên quan: [[invest/themes/dong-von-ngoai|dong-von-ngoai]] · [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [Đánh giá nhanh họp Fed T12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261210_Danh_gia_ky_hop_FED_T12_2026.pdf) · bản tin TCBS 10/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Tỷ giá, CPI Mỹ tháng 11
+- Tỷ giá trung tâm 25.689 (−3 đ); USD Vietcombank 25.870–26.250 (+70 đ).
+- CPI Mỹ tháng 11: −0,1% m/m, +3,7% y/y; lõi +2,9% y/y. Chứng khoán Mỹ 10/12 giảm ~3%, Kospi 11/12 −5,36%.
+- Lãi suất qua đêm liên ngân hàng hạ về ~4–4,5% trong tuần, từ hơn 7% ngày 30/11 (theo báo cáo phân bổ tài sản). → [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Nguồn: bản tin TCBS 11/12/2026 · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Vĩ mô (bản tin sáng MBS)
+- USD áp sát đỉnh 21 tháng khi kỳ vọng Fed tiếp tục tăng lãi suất.
+- Ngân hàng Thế giới nâng dự báo tăng trưởng GDP Việt Nam lên 9,2% trong năm 2026.
+- Nguồn: bản tin sáng MBS 11/12/2026
+
+**Quyết định của mình:**

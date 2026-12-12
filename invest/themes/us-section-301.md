@@ -90,3 +90,17 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-10|2026-12-10]]: TCBS giữ Nắm giữ GMD; Mục 301 là biến số lớn nhất với FDI 2027
+- TCBS (khuyến nghị GMD, Nắm giữ): nếu ký hiệp định, thuế Mục 301 có thể về 20% thay vì tối đa 35%, chỉ chênh 2 điểm % so với đối thủ khu vực (18%). Theo dõi mức thuế chính thức sau chuyến công tác Mỹ 12–15/12. → [[invest/tickers/GMD|GMD]]
+- Báo cáo FDI & KCN: kết quả điều tra Mục 301 là biến số lớn nhất với quyết định đầu tư mới năm 2027 (35% hoặc 20% nếu có thoả thuận; điều trần từ 25/1/2027). → [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: bản tin TCBS 10/12/2026 · [Báo cáo sự kiện TCBS FDI 11T2026 & KCN](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261210_FDI_KCN_Bao_cao_su_kien_FDI_11T2026.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-11|2026-12-11]]: Tổng Bí thư, Chủ tịch nước công tác Hoa Kỳ 12–15/12
+- Bộ Ngoại giao (10/12): Tổng Bí thư, Chủ tịch nước Tô Lâm công tác Hoa Kỳ 12–15/12, dự Thượng đỉnh G20 và làm việc song phương; hai bên khẩn trương hoàn tất thủ tục kỹ thuật, pháp lý để sớm ký Hiệp định Thương mại đối ứng.
+- TCBS (phân bổ tài sản): kịch bản tăng (30%) cần hiệp định được ký và công bố chi tiết. → [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Nguồn: bản tin TCBS 11/12/2026 · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**
