@@ -49,6 +49,7 @@ Quy ước:
 - `tickers/` và `themes/` là **file ghi dồn**: chỉ append theo thời gian, mới nhất ở dưới, không sửa hay xoá dòng cũ. Nhận định đổi thì ghi thêm dòng mới.
 - **Mỗi dòng** trong tickers/themes link về daily của ngày đó: `[[invest/daily/YYYY/MM/YYYY-MM-DD|YYYY-MM-DD]]`.
 - Email TCBS thô để ở `inbox/tcbs/`, không commit (`.gitignore`: `inbox/**/*.eml`).
+- Ảnh MBS thô ở `inbox/mbs/` và `inbox/_processed/mbs/` cũng không commit (`.gitignore`: `inbox/**/*.jpg`, `*.jpeg`, `*.png`); chỉ commit kiến thức đã xử lý trong `invest/`.
 
 ## graphify
 

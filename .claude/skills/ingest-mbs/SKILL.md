@@ -58,9 +58,9 @@ $PY "$SK/write_notes.py" "$ROOT" "$OUT/<date>.json"
 
 ### Step 5: Move the images
 ```bash
-mkdir -p "$ROOT/inbox/_processed/mbs" && git -C "$ROOT" mv "inbox/mbs/<file>" "inbox/_processed/mbs/<file>"
+mkdir -p "$ROOT/inbox/_processed/mbs" && mv "$ROOT/inbox/mbs/<file>" "$ROOT/inbox/_processed/mbs/<file>"
 ```
-Use plain `mv` for untracked files.
+The images are gitignored (`inbox/**/*.jpg|jpeg|png`), like TCBS `.eml` files: only the notes in `invest/` are committed.
 
 ### Step 6: Verify
 ```bash
