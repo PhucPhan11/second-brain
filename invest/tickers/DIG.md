@@ -26,3 +26,10 @@ Bất động sản. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: VanEck Vietnam ETF dự kiến bán ra hơn 11 triệu cổ phiếu FTS, HSG và…
+- **Tin (bản tin sáng MBS):** VanEck Vietnam ETF dự kiến bán ra hơn 11 triệu cổ phiếu FTS, HSG và DIG trong kỳ cơ cấu danh mục cuối năm 2026.
+- Liên quan: [[invest/tickers/FTS|FTS]] · HSG (chưa có file ticker) · [[invest/themes/dong-von-ngoai|dong-von-ngoai]]
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

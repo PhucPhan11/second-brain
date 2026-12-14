@@ -10,3 +10,10 @@ Ngân hàng tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin TCBS 27/10/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Moody's nâng xếp hạng rủi ro đối tác của OCB lên Ba2
+- **Tin (bản tin sáng MBS):** Moody's nâng xếp hạng rủi ro đối tác của OCB lên Ba2.
+- Liên quan: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

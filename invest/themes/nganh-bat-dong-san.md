@@ -94,3 +94,9 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: bản tin sáng MBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Sức mua BĐS giảm mạnh, tỷ lệ hấp thụ từ hơn 80% xuống dưới 30%.
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

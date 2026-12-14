@@ -83,3 +83,16 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: bản tin sáng MBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Lãi suất và tin ngân hàng (bản tin sáng MBS)
+- Từ 1/3/2027 tài khoản ngân hàng không giao dịch từ 3 năm có thể bị đóng.
+- Giá USD ngân hàng tăng trở lại sau khi Fed nâng lãi suất.
+- HDBank trình 2 phương án tăng vốn điều lệ lên gần 75.000 tỷ đồng.
+- Moody's nâng xếp hạng rủi ro đối tác của OCB lên Ba2. → [[invest/tickers/OCB|OCB]]
+- SHB: Chính thức nâng vốn điều lệ lên 53.228 tỷ và tiếp tục thực hiện tăng vốn lên hơn 58.000 tỷ. → [[invest/tickers/SHB|SHB]]
+- Cổ đông ABBank sắp thực hiện quyền mua cổ phiếu tỷ lệ 50%.
+- Hơn 104 triệu cp LPB được sang tay, trị giá gần 3.254 tỷ.
+- Bộ 3 cổ đông lớn Viettel, Vietcombank và SCIC chi gần 1.600 tỷ gom thêm 105 triệu cp MBB.
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

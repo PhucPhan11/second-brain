@@ -66,3 +66,9 @@ File ghi dồn, mới nhất ở dưới.
 - Nguồn: [1-click DCM](https://static.tcbs.com.vn/oneclick/DCM.pdf) · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf) · bản tin TCBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Bản tin sáng MBS (bản tin sáng MBS)
+- DCM: Phân bón Cà Mau ước thu gần 22.000 tỷ đồng, lợi nhuận năm vượt kế hoạch. → [[invest/tickers/DCM|DCM]]
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

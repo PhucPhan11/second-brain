@@ -40,3 +40,13 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: bản tin sáng MBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Giá hàng hoá (bản tin sáng MBS)
+- WTI 76,36 USD/thùng (−5,2%); vàng 3.730,74 USD/oz (+1,31%); DXY 105,51 (−0,16%).
+- Kỳ vọng chấm dứt xung đột với Iran kéo giá dầu giảm mạnh.
+- Giá gạo thế giới tăng mạnh, lo ngại lạm phát lương thực quay trở lại.
+- Quặng sắt giảm sâu, giá thép Trung Quốc chạm đáy 18 tháng.
+- Đồng yen xuống mức thấp nhất hơn 4 tháng; WGC dự báo giá vàng tăng 20% năm 2027.
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

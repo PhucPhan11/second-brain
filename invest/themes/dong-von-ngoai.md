@@ -99,3 +99,12 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin sáng MBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Khối ngoại (bản tin sáng MBS)
+- Phiên 11/12 theo MBS: mua 1.253,9 tỷ, bán 1.996,9 tỷ, **bán ròng 742,9 tỷ**. CSV ghi −734,7 tỷ (giữ số CSV).
+- Tự doanh: bán ròng 771,36 tỷ (khớp lệnh −71,24, thoả thuận −700,12).
+- Quỹ ngoại 400 triệu USD Lumen Vietnam Fund lỗ tháng thứ ba liên tiếp.
+- VanEck Vietnam ETF dự kiến bán ra hơn 11 triệu cổ phiếu FTS, HSG và DIG trong kỳ cơ cấu danh mục cuối năm 2026. → [[invest/tickers/FTS|FTS]] · [[invest/tickers/DIG|DIG]]
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

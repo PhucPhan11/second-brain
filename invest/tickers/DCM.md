@@ -14,3 +14,10 @@ Sản xuất phân urê, NPK; kinh doanh phân bón tự doanh. File ghi dồn, 
 - Nguồn: [1-click DCM](https://static.tcbs.com.vn/oneclick/DCM.pdf) · bản tin TCBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: DCM: Phân bón Cà Mau ước thu gần 22.000 tỷ đồng, lợi nhuận năm vượt…
+- **Tin (bản tin sáng MBS):** DCM: Phân bón Cà Mau ước thu gần 22.000 tỷ đồng, lợi nhuận năm vượt kế hoạch.
+- Liên quan: [[invest/themes/nganh-hoa-chat|nganh-hoa-chat]]
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

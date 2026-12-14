@@ -49,3 +49,9 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261204_TCBS_Nganh_Chung_khoan_Du_thao_sua_doi_TT121_VN.pdf) · bản tin TCBS 04/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Bản tin sáng MBS (bản tin sáng MBS)
+- UPS: Chứng khoán UP muốn phát hành lại 67,6 triệu cổ phiếu riêng lẻ.
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

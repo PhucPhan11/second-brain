@@ -27,3 +27,10 @@ Ngân hàng thương mại tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS SHB Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261123_SHB_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: SHB: Chính thức nâng vốn điều lệ lên 53.228 tỷ và tiếp tục thực hiện…
+- **Tin (bản tin sáng MBS):** SHB: Chính thức nâng vốn điều lệ lên 53.228 tỷ và tiếp tục thực hiện tăng vốn lên hơn 58.000 tỷ.
+- Liên quan: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**

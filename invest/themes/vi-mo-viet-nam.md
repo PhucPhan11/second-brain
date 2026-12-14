@@ -150,3 +150,11 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin sáng MBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Vĩ mô (bản tin sáng MBS)
+- Doanh số ô tô tháng 11 giảm 32% so với cùng kỳ.
+- Giá USD ngân hàng tăng trở lại sau khi Fed nâng lãi suất.
+- Nhà Trắng: Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam tại hội nghị thượng đỉnh G20.
+- Nguồn: bản tin sáng MBS 14/12/2026
+
+**Quyết định của mình:**
