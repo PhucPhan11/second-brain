@@ -20,3 +20,12 @@ Lọc dầu Dung Quất. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Dầu khí Thận trọng (Outlook 2027, dữ liệu đến 2026-11-30).** BSR là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- Lợi nhuận 2026 ở mức đỉnh; **TCBS dự phóng LNST 2027 −12,1%**; nhạy với biên lọc dầu. P/B 1,9x; P/E trượt 7,3x; P/E 2027F 4,9x.
+- **Ngưỡng:** crack spread về trung bình 5 năm → giảm tỷ trọng lọc dầu.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
+
+**Quyết định của mình:**

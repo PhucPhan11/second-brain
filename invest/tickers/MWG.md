@@ -21,3 +21,11 @@ Chuỗi bán lẻ điện thoại, điện máy (TGDĐ, ĐMX), Bách Hoá Xanh. 
 - Nguồn: bản tin TCBS 28/10/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Bán lẻ và tiêu dùng Tích cực (Outlook 2027, dữ liệu đến 2026-11-30).** MWG là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- LNST 9T/2026 9.111 tỷ (+83,5%), hoàn thành ~99% kế hoạch năm. P/B 3,1x; P/E trượt 11,3x; P/E 2027F 8,7x. EPS 2027F cao hơn EPS 4 quý gần nhất 30–35% (dự phóng TCBS).
+- Chi tiết ngành: [[invest/themes/thuong-mai-dien-tu-ban-le|thuong-mai-dien-tu-ban-le]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.9)
+
+**Quyết định của mình:**

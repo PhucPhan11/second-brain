@@ -13,3 +13,10 @@ Vận tải dầu thô, sản phẩm dầu, LPG. File ghi dồn, mới nhất �
 - Nguồn: bản tin TCBS 05/11/2026 · [1-click PVT](https://static.tcbs.com.vn/oneclick/PVT.pdf) · báo cáo KQKD Q3 PVT chưa fetch
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Nhắc tới trong quan điểm ngành Dầu khí
+- **TCBS: ngành Dầu khí Thận trọng (Outlook 2027, dữ liệu đến 2026-11-30).** Báo cáo ghi vận tải dầu khí (PVT) khác chiều lọc dầu: cước tàu còn cao; rủi ro 2027 ở kỳ tái ký hợp đồng và tàu mới. Không có khuyến nghị cho mã.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
+
+**Quyết định của mình:**

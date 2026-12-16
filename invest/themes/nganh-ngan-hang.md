@@ -96,3 +96,18 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Trung lập + (Outlook 2027, dữ liệu đến 2026-11-30)**, tích cực có chọn lọc: ngân hàng quy mô lớn, đầu ngành hưởng lợi nhờ lợi thế nguồn vốn và khách hàng doanh nghiệp lớn. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Động lực 2027 (Cơ sở):**
+  - Tín dụng +15–16% nhờ nhu cầu vốn hạ tầng (hiện +14,4% từ đầu năm đến 30/11; dư nợ ~21,2 triệu tỷ, ~155% GDP).
+  - NIM đi ngang hoặc giảm nhẹ (NIM ngành niêm yết 3,2% Q3/2026; lãi vay bình quân 8,4–10,9% T9).
+  - Huy động chưa theo kịp: 9T/2026 tiền gửi +10,7%, cho vay +12,5%, giấy tờ có giá +31,2%.
+  - Chất lượng tài sản có thể xấu đi, là rủi ro chính: nợ xấu niêm yết 2,2%, bao phủ 105,9% (Q3/2026), từ 1,8% và 121,4% cuối 2025.
+- **Định giá:** P/B ngành 1,3x (Q3/2026), dưới trung bình 5 năm 1,7x. P/B cuối T10: VCB 1,9x, CTG 1,3x, MBB 1,2x, ACB 1,2x. P/E 2027F của VCB, CTG, MBB, ACB 4,5–9,4x. Chiết khấu chỉ thu hẹp khi nợ xấu ngừng tăng.
+- **Cổ phiếu đại diện:** VCB (chi phí vốn thấp nhất; nợ xấu 0,7%, bao phủ 243%), CTG (đầu tư công, tín dụng DN lớn; ROE 23%, P/B 1,2x), MBB (tín dụng cao, NIM 4,2%; ROE 23%, P/B 1,3x). → [[invest/tickers/VCB|VCB]]; CTG, MBB, ACB (chưa có file ticker)
+- **Nâng lên Tích cực nếu:** nợ xấu có xu hướng giảm; BĐS hồi phục 2 quý liên tiếp; Fed dừng tăng, bắt đầu nới lỏng.
+- **Theo dõi:** chỉ tiêu tín dụng 2027 và định hướng lãi suất của NHNN; nợ xấu cho vay BĐS, bán lẻ, SME; tỷ giá.
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.1)
+
+**Quyết định của mình:**

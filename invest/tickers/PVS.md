@@ -21,3 +21,12 @@ Dịch vụ kỹ thuật dầu khí: cơ khí xây dựng (EPC), vận hành b�
 - Nguồn: [Báo cáo Luật Điện lực](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_Dien_Bao_cao_tac_dong_Luat_Dien_luc_sua_doi_2026.pdf) · [Chuyên đề OPEC+](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261208_Dau_khi_Bao_cao_chuyen_de_OPEC_han_ngach_gia_Brent_va_co_phieu_dau_khi.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Dầu khí Thận trọng (Outlook 2027, dữ liệu đến 2026-11-30).** PVS là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- Nhà thầu EPC chính của chuỗi dự án Lô B – Ô Môn (dòng khí đầu tiên dự kiến 8/2027); LNST 9T +24,8%, Q3 −2,7%. P/B 1,3x; P/E trượt 9,3x; P/E 2027F 11,5x.
+- **Ngưỡng:** Lô B trễ sau 12/2027 → TCBS giảm tỷ trọng PVS.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
+
+**Quyết định của mình:**

@@ -25,3 +25,11 @@ Phát triển và cho thuê đất khu công nghiệp, kèm mảng điện, BOT.
 - Nguồn: [Báo cáo sự kiện TCBS FDI 11T2026 & KCN](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261210_FDI_KCN_Bao_cao_su_kien_FDI_11T2026.pdf) · bản tin TCBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành BĐS khu công nghiệp Tích cực (Outlook 2027, dữ liệu đến 2026-11-30).** IDC là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- ROE 35%, tỷ suất cổ tức ~9%, dòng tiền ổn định. P/B 2,2x; P/E trượt 6,9x, P/E 2027F 7,6x (vùng định giá thấp); EPS 2027F thấp hơn EPS 4 quý gần nhất.
+- Chi tiết ngành: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.3)
+
+**Quyết định của mình:**

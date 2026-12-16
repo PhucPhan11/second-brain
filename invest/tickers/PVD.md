@@ -18,3 +18,11 @@ Dịch vụ khoan dầu khí (giàn tự nâng). File ghi dồn, mới nhất �
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Trong bảng định giá ngành Dầu khí
+- **TCBS: ngành Dầu khí Thận trọng (Outlook 2027, dữ liệu đến 2026-11-30).** PVD chỉ nằm trong bảng định giá, không thuộc nhóm cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- P/B 1,0x; P/E trượt 15,4x; P/E 2027F 17,0x (30/10/2026).
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
+
+**Quyết định của mình:**

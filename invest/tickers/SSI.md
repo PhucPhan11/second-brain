@@ -27,3 +27,11 @@ Công ty chứng khoán lớn. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [1-click SSI](https://static.tcbs.com.vn/oneclick/SSI.pdf) · bản tin TCBS 02/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Chứng khoán Trung lập + (Outlook 2027, dữ liệu đến 2026-11-30).** SSI nằm trong bảng định giá 9 CTCK. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- P/B 1,4x; P/E trượt 12,2x; P/E 2027F 10,6x (8/12/2026). TCBS ưu tiên công ty vốn lớn, mạnh khách hàng tổ chức, hưởng lợi từ FTSE, CCP, MSCI.
+- Chi tiết ngành: [[invest/themes/nganh-chung-khoan|nganh-chung-khoan]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.4)
+
+**Quyết định của mình:**

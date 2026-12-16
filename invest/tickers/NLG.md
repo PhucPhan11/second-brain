@@ -26,3 +26,11 @@ Bất động sản nhà ở. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành BĐS dân cư Trung lập (Outlook 2027, dữ liệu đến 2026-11-30).** NLG là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- P/B 0,9x; hưởng lợi khi lãi vay mua nhà giảm. P/E trượt 18,0x, P/E 2027F 20,3x; EPS 2027F thấp hơn EPS 4 quý gần nhất.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.2)
+
+**Quyết định của mình:**

@@ -30,3 +30,14 @@ Theo dõi phát hành, lãi suất, đáo hạn trái phiếu doanh nghiệp và
 - Nguồn: bản tin sáng MBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Tiền gửi và trái phiếu trong chiến lược 2027 (TCBS)
+- **Thang lợi suất cuối T11/2026 (%/năm):** TPCP 10 năm 4,5% (đầu năm 4,00%); tiết kiệm 12T bình quân 33 NH 6,1%, cao nhất 7,0%; CCTG 12T NH lớn 7,5%; trái phiếu NH phát hành T9 8,9% (bình quân 8,94%); tiền gửi lớn ưu đãi 9,0%; TPDN iConnect (5 mã thanh khoản tốt nhất) 11,6%; TPDN BĐS phát hành T9 (Vinhomes 2 năm) 12,0%. Nhóm BĐS, hạ tầng phát hành 10–12,5%.
+- TPDN riêng lẻ T9: 61 lô, >70 nghìn tỷ (+41% yoy). Đáo hạn 2027 ~276 nghìn tỷ, trong đó BĐS ~156 nghìn tỷ (S&I Ratings, 10/2026), đỉnh Q2/2027.
+- **TCBS: ưu tiên khoá lợi suất cao trước khi lãi suất giảm; khoá tiền gửi kỳ hạn 12 tháng ở mức thực trả (~7,5%) (Outlook 2027, dữ liệu đến 2026-11-30).** Lợi suất thực ~3,5 điểm %, cao nhất nhiều năm.
+- **Lợi nhuận 12 tháng theo kịch bản:** tiền gửi +7,5% / +7,3% / +7,8% (kỳ vọng 7,5%); trái phiếu (50% NH 8,6–9,2%, 50% TPDN đầu ngành 10–12%) +10,0% / +11,0% / +7,0% (kỳ vọng 9,4%, giảm tạm thời tối đa −4%).
+- **Ba nguyên tắc TPDN 2027:** một tổ chức phát hành ≤20% phần trái phiếu; ưu tiên kỳ hạn còn lại <3 năm, có tài sản bảo đảm; khi Tiêu cực kích hoạt, dừng mua mới TPDN BĐS và chuyển tiền đáo hạn sang trái phiếu NH hoặc CCTG.
+- Liên quan: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]] · [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 3.1–3.2)
+
+**Quyết định của mình:**

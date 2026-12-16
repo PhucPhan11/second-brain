@@ -46,3 +46,21 @@ Chủ đề ngành: 9 doanh nghiệp dệt may niêm yết TCBS theo dõi (VGT, 
 - Nguồn: [Báo cáo TCBS 09/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261209_Viet_Nam_hoan_tat_dam_phan_Hiep_dinh_Thuong_mai_doi_ung_voi_My.pdf) · bản tin TCBS 09/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Thận trọng với ngành Xuất khẩu (dệt may, thuỷ sản) (Outlook 2027, dữ liệu đến 2026-11-30)**: kim ngạch chỉ tăng 3–7%, đơn hàng phụ thuộc kết luận Section 301 (chậm nhất 11/3/2027). USTR đề xuất tối đa 35% (gồm 12,5% hiện hành), cao hơn 18% của Thái Lan, Malaysia, Indonesia; có thể về 20% nếu ký hiệp định. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Hiện tại:** dệt may 11 tháng 36,93 tỷ USD (+2,6%) → giả định 2027 +3–5%; thuỷ sản 11 tháng 11,48 tỷ USD (+11,1%; tôm 8T +12,3%, cá tra 9T +10,7%) → +5–7%. CBPG tôm (POR19, 17/2/2026) giảm về 4,58% cho nhóm còn lại; POR21 cá tra bất lợi.
+- **Định giá (30/10/2026):** P/E 2027F của MSH, VHC, TNG 4,3–6,2x, thấp nhưng phản ánh rủi ro thuế; P/E ngành thuỷ sản 11,9x (TB 5 năm 9,5x).
+
+  | Mã | P/B | P/E trượt | P/E 2027F | Ghi chú |
+  |---|---|---|---|---|
+  | MSH | 1,8x | 6,5x | 6,1x | ROE 2027F 32%, cổ tức cao, đòn bẩy thấp |
+  | VHC | 1,1x | 7,4x | 6,2x | Đầu ngành cá tra, dịch chuyển sang châu Á |
+  | TNG | 1,1x | 4,9x | 4,3x | LNST Q3/2026 cao nhất từ khi niêm yết; đòn bẩy cao, Mỹ ~42% doanh thu |
+
+- **Ngưỡng:** Section 301 ≤18% → Trung lập; ~20% → giữ Thận trọng; 35% → giảm tỷ trọng tối đa. USD/VND >26.900 → Trung lập. Xuất khẩu sang Mỹ giảm 2 quý → giảm tỷ trọng tối đa.
+- **Theo dõi:** điều trần từ 25/1 (dệt may không được miễn trừ); quy tắc xuất xứ, chống chuyển tải; rà soát CBPG tôm, cá tra; đơn hàng xuân – hè 2027.
+- Liên quan: MSH, VHC, TNG (chưa có file ticker) · [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.10)
+
+**Quyết định của mình:**

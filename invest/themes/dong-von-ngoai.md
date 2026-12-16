@@ -108,3 +108,15 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Dòng vốn ngoại năm 2026 và giả định 2027 (TCBS)
+- **2026:** khối ngoại bán ròng trên HoSE ở **tất cả các tháng**, kể cả sau khi FTSE nâng hạng có hiệu lực (21/9). Luỹ kế 11 tháng −133,2 nghìn tỷ; đến 8/12 −137,3 nghìn tỷ (T12 thêm ~−4,1 nghìn tỷ).
+- Theo quý: Q1 −31,3, Q2 −48,5 (mạnh nhất, cú sốc giá dầu), Q3 −18,0, Q4 (đến 8/12) −39,4 nghìn tỷ. Tháng mạnh nhất: T10 −24,0 (UST 10 năm vượt 5%), T3 −17,6; T11 −11,3.
+- Nhà đầu tư cá nhân trong nước là lực mua đối ứng chính. Thanh khoản HoSE giảm ~56% so với T1; margin ≈ 30 phiên GTGD bình quân (cao nhất so với mốc 8–19 phiên của 2019–2025).
+- **Nhận định TCBS:** dòng vốn thụ động FTSE không đủ bù quy mô bán ròng của quỹ chủ động; luận điểm 2027 phải dựa vào sự quay lại của quỹ chủ động.
+- **Giả định 2027 (Outlook 2027, dữ liệu đến 2026-11-30):** Cơ sở 0; Tích cực +60 nghìn tỷ; Tiêu cực −100 nghìn tỷ; phép thử −120 nghìn tỷ. Tín hiệu: bán ròng >10 nghìn tỷ/tháng → Tiêu cực; mua ròng 2–3 tháng liên tiếp → Tích cực.
+- Mốc: FTSE đợt 2 (22/3), đợt 3 (21/6), đợt cuối (20/9/2027); MSCI phân loại T6/2027.
+- Liên quan: [[invest/themes/trien-vong-2027-tcbs|trien-vong-2027-tcbs]] · [[invest/themes/nganh-chung-khoan|nganh-chung-khoan]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.3, 2.3)
+
+**Quyết định của mình:**

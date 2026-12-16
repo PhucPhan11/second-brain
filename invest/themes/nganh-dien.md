@@ -71,3 +71,22 @@ Chủ đề ngành: nhóm phát điện niêm yết (nhiệt điện than, khí;
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Tích cực (Outlook 2027, dữ liệu đến 2026-11-30)**: nhu cầu điện +9–10%, El Niño kéo dài sang đầu năm tăng huy động nhiệt điện, cải cách giá điện cải thiện tài chính EVN. Nửa đầu 2027 ưu tiên nhiệt điện khí/than và xây lắp điện; khi El Niño kết thúc (~T3/2027), chuyển dần sang thuỷ điện từ mùa mưa. Trong kế hoạch danh mục, điện là nhóm ưu tiên nếu kịch bản Tiêu cực xảy ra. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Hiện tại:** sản lượng điện 9T/2026 265,79 tỷ kWh (+9,3%); Niño 3.4 +3,3°C (14/10), NOAA 97% khả năng El Niño kéo dài đến đầu xuân 2027; giá bình quân 2.204,07 đ/kWh (từ 5/2025), Nghị định 278/2026 (9/7/2026) sửa cơ chế giá; QHĐ VIII điều chỉnh 22.524 MW LNG đến 2030, nhiều dự án chậm.
+- **Định giá (30/10/2026):** P/E ngành 7,6x (TB 5 năm 13,2x).
+
+  | Mã | P/B | P/E trượt | P/E 2027F | Ghi chú |
+  |---|---|---|---|---|
+  | POW | 0,9x | 6,4x | 7,6x | LNST 9T 6.435 tỷ (gấp 3,5 lần), hưởng lợi huy động nhiệt điện |
+  | PC1 | 1,2x | 6,8x | 8,7x | Xây lắp điện, hưởng lợi đầu tư lưới truyền tải |
+  | REE | 1,3x | 10,8x | 8,9x | Công suất mới + M&E |
+
+  - EPS 2027F của POW, PC1 thấp hơn EPS 4 quý gần nhất do nền 2026 cao; REE tăng nhờ công suất mới.
+- **Ngưỡng:** hồ thuỷ điện mùa khô thấp hơn TB nhiều năm → tăng tỷ trọng nhiệt điện; giá điện bán lẻ tăng ≥3% → củng cố Tích cực; giá khí, than đầu vào +20% không chuyển được vào giá → Trung lập +.
+- **Theo dõi:** khoản phải thu từ EVN (biến số dòng tiền quan trọng nhất khi EVN còn lỗ luỹ kế); tiến độ lưới truyền tải, lưu trữ; bản tin ENSO; nhà máy LNG và DPPA.
+- Liên quan: [[invest/tickers/PC1|PC1]] · POW, REE (chưa có file ticker)
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.8)
+
+**Quyết định của mình:**

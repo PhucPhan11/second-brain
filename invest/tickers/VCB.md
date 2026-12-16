@@ -21,3 +21,11 @@ Ngân hàng thương mại nhà nước lớn nhất theo vốn hoá; cổ đôn
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Ngân hàng Trung lập + (Outlook 2027, dữ liệu đến 2026-11-30).** VCB là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- Chi phí vốn thấp nhất; nợ xấu 0,7%, bao phủ 243% (Q3/2026). P/B 1,9x (cuối T10/2026), cao nhất nhóm (ngành 1,3x).
+- Chi tiết ngành: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.1)
+
+**Quyết định của mình:**

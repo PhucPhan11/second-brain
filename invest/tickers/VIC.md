@@ -14,3 +14,12 @@ Tập đoàn đa ngành (BĐS, ô tô, bán lẻ, du lịch); chi phối VN-Inde
 - Nguồn: bản tin TCBS 26/10/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Vai trò của VIC trong thị trường 2026 (TCBS)
+- VIC +35,6% từ đầu năm đến 30/11/2026, trong khi VN-Index −7,4%, VN30 −13,3%, VNMidcap −20,8%: chỉ số giảm ít hơn nhờ một nhóm nhỏ vốn hoá lớn. Nhóm Vingroup chiếm ~31% vốn hoá HoSE.
+- VIC + VHM đóng góp 40,7% phần LNST tăng thêm 9T/2026 của toàn thị trường; LNST 9T ngành BĐS +151,5% chủ yếu từ VIC, VHM. TCBS cho rằng nền bàn giao của nhóm Vingroup năm 2026 cao nên tăng trưởng EPS toàn thị trường 2027 sẽ bình thường hoá.
+- Báo cáo không đưa quan điểm riêng hay khuyến nghị cho VIC.
+- Chi tiết: [[invest/themes/ket-qua-kinh-doanh-thi-truong|ket-qua-kinh-doanh-thi-truong]] · [[invest/outlook/2027|Outlook 2027]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.1–1.2, 3.3)
+
+**Quyết định của mình:**

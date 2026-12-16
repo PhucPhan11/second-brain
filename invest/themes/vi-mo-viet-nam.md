@@ -158,3 +158,16 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Vĩ mô 11 tháng 2026 và dự báo 2027 (TCBS)
+- **11 tháng 2026:** IIP T11 +18,6% (11T +13,0%, cao nhất cùng kỳ 2019–2026); PMI T11 52,1; bán lẻ T11 +16,7% (11T +13,9%, loại trừ giá +8,4%); xuất khẩu T11 +66,1% (11T 564,68 tỷ USD, +31,0%; điện tử, máy tính 31,6% kim ngạch, chủ yếu khối FDI); nhập siêu 11T 7,81 tỷ USD (cùng kỳ xuất siêu 20,63 tỷ); thặng dư với Mỹ 157,7 tỷ USD (+29,5%), nhập siêu từ Trung Quốc 149,5 tỷ USD (+43%).
+- **Lạm phát:** CPI T11 3,14% yoy (T10 5,09%), giảm 1,41% so với tháng trước nhờ giá xăng −21,5%; bình quân 11T 4,44%; lạm phát cơ bản 3,68%.
+- **Tín dụng, đầu tư:** tín dụng +14,4% đến cuối T11 (dư nợ ~21,2 triệu tỷ, ~155% GDP); giải ngân đầu tư công 809,4 nghìn tỷ (83,5% kế hoạch); FDI đăng ký 58,11 tỷ USD (+72,5%), giải ngân 26,8 tỷ USD (+13,6%). NHNN chào thầu 208 nghìn tỷ qua OMO tuần 24–27/11; lãi suất qua đêm ~6,1% (27/11); tỷ giá trung tâm 25.700 (3/12).
+- **GDP:** TCBS ước Q4/2026 ~12,5%, cả năm ~10,05%.
+- **TCBS dự báo 2027 (Cơ sở) (Outlook 2027, dữ liệu đến 2026-11-30):** GDP ~9,2%; CPI bình quân ~4,0% (nhích lên Q1 khi hết giảm 2% VAT 31/12/2026 và thuế TTĐB 0% với xăng 31/3/2027, hạ dần từ Q2); lãi suất huy động niêm yết bình quân ~5,8% cuối năm (hiện ~6,1%); tín dụng +15–16%; USD/VND ~26.600 cuối năm (+2,2%); đầu tư công dự toán 1.755.679 tỷ, giải ngân 85–90%; FDI giải ngân +8–10%; xuất khẩu +7–8%; Brent ~86 USD.
+- **So với dự báo chính thức 2027:** GDP IMF 8,9%, ADB 7,6%, WB 7,3%, Quốc hội ≥10%; CPI ADB 4,0%, mục tiêu ~4,5%; Fed trung vị dự báo (9/2026) 4,1%.
+- **Ba biến số cần theo dõi:** lạm phát hạ nhờ giá xăng cần xác nhận qua CPI T1–T2/2027; xuất khẩu tập trung ở điện tử FDI, kết quả đàm phán với Mỹ; tín dụng tăng nhanh hơn huy động nên lãi suất thực trả giảm chậm.
+- Liên quan: [[invest/themes/trien-vong-2027-tcbs|trien-vong-2027-tcbs]] · [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.4–1.6)
+
+**Quyết định của mình:**

@@ -34,3 +34,10 @@ Khu công nghiệp và vật liệu xây dựng (kính, gương, gạch, sứ). 
 - Nguồn: [Báo cáo sự kiện TCBS FDI 11T2026 & KCN](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261210_FDI_KCN_Bao_cao_su_kien_FDI_11T2026.pdf) · bản tin TCBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Nhắc tới trong quan điểm ngành KCN
+- **TCBS: ngành BĐS khu công nghiệp Tích cực (Outlook 2027, dữ liệu đến 2026-11-30).** VGC không nằm trong nhóm cổ phiếu đại diện; báo cáo chỉ lưu ý KBC, VGC, LHG ghi nhận doanh thu một lần khi bàn giao đất nên lợi nhuận quý dao động mạnh.
+- Chi tiết ngành: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.3)
+
+**Quyết định của mình:**

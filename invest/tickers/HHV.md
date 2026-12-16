@@ -27,3 +27,11 @@ Hạ tầng giao thông thuộc Tập đoàn Đèo Cả: thu phí BOT (~61% doan
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Xây dựng và đầu tư công Tích cực (Outlook 2027, dữ liệu đến 2026-11-30).** HHV là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- P/B 0,5x; hoạt động trong mảng BOT giao thông và xây lắp. P/E trượt 8,7x, P/E 2027F 6,7x (30/10/2026).
+- Chi tiết ngành: [[invest/themes/nganh-xay-dung-dau-tu-cong|nganh-xay-dung-dau-tu-cong]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.6)
+
+**Quyết định của mình:**

@@ -85,3 +85,21 @@ Các bản 23/10 và 30/10 chưa fetch (xem [[invest/reports/index|reports/index
 - Nguồn: [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Ba danh mục chuẩn năm 2027 (khác với khuyến nghị tỷ trọng hằng tuần)
+- **TCBS: danh mục chuẩn theo khẩu vị, giữ theo kịch bản Cơ sở cho đến khi bảng nhận diện xác nhận kịch bản khác (Outlook 2027, dữ liệu đến 2026-11-30).** Danh mục mô hình, không phải tư vấn cá nhân hoá; không dùng margin.
+
+  | Khẩu vị | Tiền gửi / TP / CP / Khác | Kỳ vọng | Cơ sở | Tích cực | Tiêu cực | Giảm tạm thời (giới hạn) |
+  |---|---|---|---|---|---|---|
+  | Thận trọng | 30 / 50 / 15 / 5 | 9,0% | +9,6% | +13,5% | +4,1% | −5,9% (−6%) |
+  | Cân bằng | 15 / 45 / 35 / 5 | 10,1% | +11,1% | +19,9% | −0,1% | −10,7% (−12%) |
+  | Tăng trưởng | 5 / 15 / 75 / 5 | 11,8% | +13,7% | +32,0% | −8,5% | −19,5% (−20%) |
+
+- Lợi nhuận kỳ vọng từng lớp: tiền gửi 7,5%, trái phiếu 9,4%, cổ phiếu 13,3%, tài sản khác (60% vàng, 40% USD) 0,4%.
+- **Khi xác nhận Tích cực:** cổ phiếu +5 đến +10 điểm %; tăng chứng khoán, BĐS dân cư, mã còn room ngoại. **Khi xác nhận Tiêu cực:** cổ phiếu −10 đến −20 điểm % sang tiền gửi, tài sản khác +5 điểm %; ưu tiên dầu khí thượng nguồn, điện; giảm xuất khẩu, KCN, BĐS, chứng khoán, bán lẻ. **Cơ sở:** ưu tiên đầu tư công, KCN, bán lẻ, ngân hàng chọn lọc.
+- Rà soát hằng quý tại mốc FTSE (22/3, 21/6, 20/9/2027) và MSCI (T6/2027); dải lệch ±5 điểm %; ≤10% phần cổ phiếu cho một mã.
+- **So với bản tuần:** khuyến nghị hằng tuần 70–80% cổ phiếu (11/12) là tỷ trọng tiền mặt – cổ phiếu ngắn hạn; danh mục chuẩn Outlook 2027 phân bổ toàn bộ tài sản, cổ phiếu chỉ 15–75% tuỳ khẩu vị.
+- Chi tiết: [[invest/outlook/2027|Outlook 2027]] · [[invest/themes/trien-vong-2027-tcbs|trien-vong-2027-tcbs]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 4–5)
+
+**Quyết định của mình:**

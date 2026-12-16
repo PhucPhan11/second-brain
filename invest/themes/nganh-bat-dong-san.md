@@ -100,3 +100,26 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Trung lập (Outlook 2027, dữ liệu đến 2026-11-30)**: thị trường hồi phục chậm, sức cầu chỉ cải thiện từ nửa cuối năm khi lãi vay mua nhà hạ và pháp lý được tháo gỡ. Ưu tiên doanh nghiệp quỹ đất sạch, đòn bẩy thấp. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Động lực 2027 (Cơ sở):**
+  - Lãi vay mua nhà: thả nổi sau ưu đãi 13–15% (có nơi 15–16%), ưu đãi năm đầu 9–11,5% (CBRE Q3) → giả định giảm 1,5–2 điểm % theo chỉ đạo NHNN.
+  - Nguồn cung căn hộ mới Q3 giảm ~một nửa so với cùng kỳ ở HN và TP.HCM, giá sơ cấp neo cao → hồi phục từ nửa cuối năm.
+  - Tồn kho ~39.000 căn; giá thứ cấp giảm Q2 (Bộ Xây dựng).
+  - **~156 nghìn tỷ TPDN BĐS đáo hạn 2027** (S&I Ratings, 10/2026), đỉnh Q2/2027: rủi ro chính.
+- **Định giá:** P/E ngành 15,0x, dưới trung bình 5 năm 18,9x: đã chiết khấu nhưng chưa đủ hấp dẫn khi lợi nhuận đi xuống. LNST 9T/2026 ngành +151,5%, chủ yếu từ VIC, VHM; 2027 khó giữ mức này.
+
+  | Mã | P/B | P/E trượt (cuối T10) | P/E 2027F |
+  |---|---|---|---|
+  | VHM | 2,0x | 6,5x | 8,0x |
+  | KDH | 1,0x | 10,4x | 14,5x |
+  | NLG | 0,9x | 18,0x | 20,3x |
+
+  - EPS 2027F của VHM, KDH, NLG thấp hơn EPS 4 quý gần nhất (dự phóng TCBS).
+- **Ngưỡng:** lãi vay mua nhà NHTM Nhà nước giảm >1,5 điểm % hoặc hấp thụ dự án mới cải thiện 2 quý → Trung lập +; chậm trả TPDN BĐS tăng đột biến Q2/2027 → Thận trọng.
+- **Theo dõi:** bảng giá đất mới, tháo gỡ pháp lý; Long Thành khai thác (24/12/2026), ĐSTĐC; Luật Đất đai, Luật KD BĐS, Luật Nhà ở (sửa đổi) thông qua 21/11/2026.
+- Liên quan: [[invest/tickers/VHM|VHM]] · [[invest/tickers/KDH|KDH]] · [[invest/tickers/NLG|NLG]] · [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.2)
+
+**Quyết định của mình:**

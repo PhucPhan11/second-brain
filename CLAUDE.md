@@ -18,6 +18,7 @@ second-brain/
 │   └── applied/                            # (khi cần) áp dụng thực tế
 └── invest/       # lĩnh vực đầu tư
     ├── daily/YYYY/MM/YYYY-MM-DD.md         # nhật ký thị trường theo ngày
+    ├── outlook/YYYY.md                     # báo cáo triển vọng/chiến lược năm
     ├── tickers/<MÃ>.md                     # mỗi mã một file, ghi dồn
     ├── themes/<chủ-đề>.md                  # chủ đề vĩ mô kéo dài, ghi dồn
     ├── reports/index.md                    # danh sách báo cáo phân tích
@@ -41,6 +42,7 @@ Mục đích từng thư mục:
 - `daily/YYYY/MM/YYYY-MM-DD.md`: nhật ký từng ngày giao dịch, gồm diễn biến thị trường, tin tức, khuyến nghị TCBS, nhận định và quyết định của mình. Đây là nơi ghi đầu tiên; tickers/ và themes/ trỏ ngược về đây.
 - `tickers/<MÃ>.md`: mỗi mã cổ phiếu một file, tên viết hoa (vd `GMD.md`). Theo dõi diễn biến, khuyến nghị và quyết định với mã đó theo thời gian.
 - `themes/<kebab-case>.md`: chủ đề vĩ mô kéo dài nhiều ngày/tuần (vd `us-section-301.md`). Theo dõi diễn biến và tác động lên thị trường/mã.
+- `outlook/YYYY.md`: báo cáo triển vọng/chiến lược cả năm (vd TCBS Outlook 2027), không gắn một ngày giao dịch. Với các báo cáo này, tickers/ và themes/ link về `[[invest/outlook/YYYY|Outlook YYYY]]` thay cho daily, và khuyến nghị ghi dạng `TCBS: <…> (Outlook YYYY, dữ liệu đến YYYY-MM-DD)`.
 - `reports/index.md`: bảng danh sách báo cáo phân tích (ngày, mã, tiêu đề, nguồn, link PDF), mới nhất ở dưới.
 - `data/market-daily.csv`: mỗi ngày giao dịch một dòng theo đúng header `date,vnindex,change_pct,liquidity_bn,foreign_net_bn,usd_vnd`. `date` dạng YYYY-MM-DD; `liquidity_bn` là giá trị **khớp lệnh trên HoSE** (không gồm thoả thuận), tỷ đồng; `foreign_net_bn` là giá trị ròng của khối ngoại trên HoSE, tỷ đồng, **âm khi bán ròng**; `usd_vnd` là **tỷ giá trung tâm do NHNN niêm yết**.
 
@@ -49,7 +51,7 @@ Quy ước:
 - `tickers/` và `themes/` là **file ghi dồn**: chỉ append theo thời gian, mới nhất ở dưới, không sửa hay xoá dòng cũ. Nhận định đổi thì ghi thêm dòng mới.
 - **Mỗi dòng** trong tickers/themes link về daily của ngày đó: `[[invest/daily/YYYY/MM/YYYY-MM-DD|YYYY-MM-DD]]`.
 - Email TCBS thô để ở `inbox/tcbs/`, không commit (`.gitignore`: `inbox/**/*.eml`).
-- Ảnh MBS thô ở `inbox/mbs/` và `inbox/_processed/mbs/` cũng không commit (`.gitignore`: `inbox/**/*.jpg`, `*.jpeg`, `*.png`); chỉ commit kiến thức đã xử lý trong `invest/`.
+- Ảnh MBS thô ở `inbox/mbs/` và `inbox/_processed/mbs/` cũng không commit (`.gitignore`: `inbox/**/*.jpg`, `*.jpeg`, `*.png`); PDF thô trong inbox cũng vậy (`inbox/**/*.pdf`); chỉ commit kiến thức đã xử lý trong `invest/`.
 
 ## graphify
 

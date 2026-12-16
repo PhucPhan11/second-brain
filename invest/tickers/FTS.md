@@ -17,3 +17,11 @@ Công ty chứng khoán. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Chứng khoán Trung lập + (Outlook 2027, dữ liệu đến 2026-11-30).** FTS nằm trong bảng định giá 9 CTCK. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- P/B 1,4x; P/E trượt 15,6x; P/E 2027F 12,6x (8/12/2026).
+- Chi tiết ngành: [[invest/themes/nganh-chung-khoan|nganh-chung-khoan]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.4)
+
+**Quyết định của mình:**

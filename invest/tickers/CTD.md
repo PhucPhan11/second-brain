@@ -16,3 +16,11 @@ Tổng thầu xây dựng dân dụng và công nghiệp. Niên độ tài chín
 - Nguồn: [Báo cáo TCBS CTD Q1 niên độ 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_CTD_Bao_cao_cap_nhat_KQKD_Q1_2027.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Xây dựng và đầu tư công Tích cực (Outlook 2027, dữ liệu đến 2026-11-30).** CTD là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- P/B 0,8x; hưởng lợi khi xây dựng công nghiệp và dân dụng hồi phục. P/E trượt 9,6x, P/E 2027F 6,7x (30/10/2026).
+- Chi tiết ngành: [[invest/themes/nganh-xay-dung-dau-tu-cong|nganh-xay-dung-dau-tu-cong]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.6)
+
+**Quyết định của mình:**

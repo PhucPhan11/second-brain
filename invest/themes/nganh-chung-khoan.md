@@ -55,3 +55,27 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Trung lập + (Outlook 2027, dữ liệu đến 2026-11-30)**: thanh khoản dự kiến hồi phục từ ~15 lên ~20 nghìn tỷ/phiên nhờ FTSE, CCP và kỳ đánh giá MSCI (6/2027). Ưu tiên công ty vốn lớn, mạnh khách hàng tổ chức. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Hiện tại:** GTGD HoSE từ ~34,8 nghìn tỷ/phiên (T1) xuống ~15,2 nghìn tỷ (T11). Dư nợ margin ~457,5 nghìn tỷ cuối Q3 (kỷ lục). Tiền gửi NĐT tại CTCK ~72 nghìn tỷ, thấp nhất từ Q2/2023. LNST 9T/2026 của 81 CTCK −11,1% (Q3 −43,1%) do nền tự doanh 2025 cao, thanh khoản giảm.
+- **Định giá:** P/E ngành 14,4x (30/10), dưới TB 5 năm 17,5x. P/E trượt, P/B ngày 8/12/2026; cổ phiếu TCBS không được đưa vào.
+
+  | Mã | P/B | P/E trượt | P/E 2027F |
+  |---|---|---|---|
+  | VCK | 1,9x | 14,3x | 14,0x |
+  | SSI | 1,4x | 12,2x | 10,6x |
+  | HCM | 2,1x | 26,0x | 21,0x (đã điều chỉnh pha loãng) |
+  | VIX | 0,9x | 17,5x | 14,4x |
+  | VCI | 1,2x | 14,3x | 14,1x |
+  | VND | 0,9x | 9,4x | 10,0x |
+  | MBS | 1,3x | 11,9x | 9,0x |
+  | SHS | 0,8x | 14,5x | 14,9x |
+  | FTS | 1,4x | 15,6x | 12,6x |
+
+- **Ngưỡng:** GTGD bình quân 4 tuần HoSE >22 nghìn tỷ → Tích cực, <13 nghìn tỷ → Trung lập; margin/GTGD >20 phiên → cảnh báo (hiện ~30); MSCI đưa vào danh sách theo dõi (6/2027) → Tích cực.
+- **Theo dõi:** FTSE đợt 2–4 (22/3, 21/6, 20/9/2027); CCP trên KRX vận hành muộn nhất Q1/2027; Luật Chứng khoán sửa đổi hiệu lực 1/3/2027; HNX sang HoSE từ 28/12; dự thảo sửa Thông tư 121 giữ trần ký quỹ 200% VCSH.
+- Liên quan: [[invest/tickers/SSI|SSI]] · [[invest/tickers/VND|VND]] · [[invest/tickers/FTS|FTS]] · VCK, HCM, VIX, VCI, MBS, SHS (chưa có file ticker)
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.4)
+
+**Quyết định của mình:**

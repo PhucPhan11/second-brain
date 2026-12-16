@@ -30,3 +30,22 @@ Theo dõi tác động của sàn TMĐT (Shopee, TikTok Shop, Lazada, Tiki) lên
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/10/23102026_Thuong_mai_dien_tu_mo_rong_nhanh_chuoi_ban_le_niem_yet_co_bi_anh_huong.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Tích cực (Outlook 2027, dữ liệu đến 2026-11-30)**: bán lẻ dự kiến tăng thực 7–8% nhờ lạm phát ~4% và thu nhập tăng; doanh nghiệp đầu ngành tiếp tục mở rộng thị phần dù lợi nhuận về nhịp bình thường sau nền cao. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Hiện tại:** tổng mức bán lẻ 11 tháng 7.343,0 nghìn tỷ (+13,9%; loại trừ giá +8,4%). Giảm 2% VAT đến 31/12/2026, chưa có quyết định gia hạn (3/12); Thủ tướng yêu cầu Bộ Tài chính đề xuất phương án (2/12). LNST 9T: MWG 9.111 tỷ (+83,5%), MSN 8.042 tỷ (gấp 3,1 lần); ngành bán lẻ +83,1% (Q3 +80,0%).
+- **Định giá (30/10/2026):** P/E ngành 11,7x, chưa bằng 40% TB 5 năm (29,6x).
+
+  | Mã | P/B | P/E trượt | P/E 2027F | Ghi chú |
+  |---|---|---|---|---|
+  | MWG | 3,1x | 11,3x | 8,7x | LNST 9T +83,5%, ~99% kế hoạch năm |
+  | MSN | 2,5x | 11,3x | 8,4x | LNST 9T gấp 3,1 lần; hệ sinh thái tiêu dùng – bán lẻ |
+  | FRT | 5,5x | 23,4x | 14,1x | Chuỗi dược tăng trưởng cao |
+
+  - EPS 2027F của MWG, MSN cao hơn EPS 4 quý gần nhất 30–35% (dự phóng TCBS).
+- **Ngưỡng:** bán lẻ thực <5% trong 2 quý hoặc CPI >5,5% → Trung lập +; gia hạn giảm VAT → củng cố Tích cực.
+- **Theo dõi:** chính sách VAT và giá xăng sau 31/12/2026; kế hoạch IPO các mảng con của doanh nghiệp bán lẻ đầu ngành.
+- Liên quan: [[invest/tickers/MWG|MWG]] · [[invest/tickers/MSN|MSN]] · FRT (chưa có file ticker)
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.9)
+
+**Quyết định của mình:**

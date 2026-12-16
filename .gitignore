@@ -2,6 +2,7 @@ inbox/**/*.eml
 inbox/**/*.jpg
 inbox/**/*.jpeg
 inbox/**/*.png
+inbox/**/*.pdf
 inbox/_cache/
 graphify-out/cache/
 graphify-out/.graphify_*

@@ -24,3 +24,11 @@ Xây lắp điện, năng lượng, khai khoáng. File ghi dồn, mới nhất �
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Điện và năng lượng Tích cực (Outlook 2027, dữ liệu đến 2026-11-30).** PC1 là cổ phiếu đại diện; nửa đầu 2027 TCBS ưu tiên nhiệt điện và xây lắp điện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- Doanh nghiệp xây lắp điện, hưởng lợi từ đầu tư lưới truyền tải. P/B 1,2x; P/E trượt 6,8x; P/E 2027F 8,7x; EPS 2027F thấp hơn EPS 4 quý gần nhất do nền 2026 cao.
+- Chi tiết ngành: [[invest/themes/nganh-dien|nganh-dien]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.8)
+
+**Quyết định của mình:**

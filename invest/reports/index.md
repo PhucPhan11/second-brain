@@ -302,3 +302,4 @@ Danh sách báo cáo phân tích, mới nhất ở dưới. Cột Ngày link v�
 | [[invest/daily/2026/12/2026-12-11\|2026-12-11]] | 1-click | SHB | Báo cáo 1-click SHB | [PDF](https://static.tcbs.com.vn/oneclick/SHB.pdf) | (chưa fetch) |
 | [[invest/daily/2026/12/2026-12-11\|2026-12-11]] | 1-click | TCB | Báo cáo 1-click TCB | [PDF](https://static.tcbs.com.vn/oneclick/TCB.pdf) | (chưa fetch) |
 | [[invest/daily/2026/12/2026-12-11\|2026-12-11]] | 1-click | DGC | Báo cáo 1-click DGC | [PDF](https://static.tcbs.com.vn/oneclick/DGC.pdf) | (chưa fetch) |
+| [[invest/outlook/2027\|Outlook 2027]] | Chiến lược | Chủ đề | TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư «Vững danh mục, bền tăng trưởng» (dữ liệu đến 30/11/2026) | (PDF trong inbox, không có link) | [[invest/outlook/2027\|outlook/2027]] |

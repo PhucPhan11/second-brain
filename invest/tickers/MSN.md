@@ -26,3 +26,11 @@ Tập đoàn tiêu dùng – bán lẻ (hàng tiêu dùng, bán lẻ, thịt ch�
 - Nguồn: [1-click MSN](https://static.tcbs.com.vn/oneclick/MSN.pdf) · bản tin TCBS 26/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành Bán lẻ và tiêu dùng Tích cực (Outlook 2027, dữ liệu đến 2026-11-30).** MSN là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- LNST 9T/2026 8.042 tỷ (gấp 3,1 lần cùng kỳ); hệ sinh thái tiêu dùng – bán lẻ. P/B 2,5x; P/E trượt 11,3x; P/E 2027F 8,4x. EPS 2027F cao hơn EPS 4 quý gần nhất 30–35%.
+- Chi tiết ngành: [[invest/themes/thuong-mai-dien-tu-ban-le|thuong-mai-dien-tu-ban-le]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.9)
+
+**Quyết định của mình:**

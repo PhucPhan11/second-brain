@@ -104,3 +104,14 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: bản tin TCBS 11/12/2026 · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Section 301 trong kịch bản 2027 của TCBS
+- **Diễn biến 2026 (TCBS tổng hợp):** IEEPA bị bác (20/2) → Section 122 10% → Section 301 12,5% (24/7) → USTR đề xuất tổng mức tới 35% (25/11), cao hơn ASEAN 18% và Trung Quốc 20%. VN-Index −3,4% phiên 26/11.
+- Mức 35% mới là đề xuất, có cơ chế giảm về 20% nếu ký hiệp định; hàng chịu Section 232 được loại trừ.
+- **Giả định theo kịch bản (Outlook 2027, dữ liệu đến 2026-11-30):** Cơ sở ~20% (ký hiệp định), Tích cực <18%, Tiêu cực 35%.
+- **Lịch:** hạn góp ý 5/1, điều trần từ 25/1, hạn điều tra SHTT 28/2, kết luận chậm nhất 11/3/2027. Nếu áp 35% có hiệu lực, TCBS xử lý như tín hiệu sự kiện ngay, không chờ đủ 2 tháng.
+- **Tác động ngành:** KCN (35% → hạ xuống Trung lập; hiệp định với thuế không cao hơn khu vực → củng cố Tích cực); Xuất khẩu dệt may, thuỷ sản (≤18% → Trung lập; 35% → giảm tỷ trọng tối đa; dệt may không được miễn trừ).
+- Liên quan: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]] · [[invest/themes/nganh-det-may|nganh-det-may]] · [[invest/themes/trien-vong-2027-tcbs|trien-vong-2027-tcbs]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.1, 2.1, 6.3, 6.10)
+
+**Quyết định của mình:**

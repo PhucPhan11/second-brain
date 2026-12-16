@@ -46,3 +46,21 @@ Chủ đề ngành: thượng nguồn – dịch vụ dầu khí (PVS, PVD, PVT)
 - Nguồn: bản tin TCBS 10/12 và 11/12/2026 · [Báo cáo TCBS 11/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261211_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Thận trọng (Outlook 2027, dữ liệu đến 2026-11-30)**: Brent về ~86 USD (30/11 ~95 USD) kéo lợi nhuận lọc dầu xuống từ nền rất cao 2026. Ưu tiên mảng khí và thượng nguồn có dự án dài hạn (Lô B – Ô Môn). Trong kế hoạch danh mục, dầu khí thượng nguồn là nhóm phòng vệ ưu tiên nếu kịch bản Tiêu cực xảy ra. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Hiện tại:** Brent bình quân T10 124 USD (EIA); LNST ngành Q3 11,6 nghìn tỷ, gấp 4,5 lần cùng kỳ (9 tháng cũng gấp 4,5 lần). GAS LNST 9T +33,1% (Q3 +79,5%). Lô B – Ô Môn: dòng khí đầu tiên dự kiến ~8/2027.
+- **Định giá (30/10/2026):** P/E ngành 8,4x (TB 5 năm 15,8x), nhưng mức thấp phản ánh lợi nhuận 2026 ở đỉnh chu kỳ.
+
+  | Mã | P/B | P/E trượt | P/E 2027F | Ghi chú |
+  |---|---|---|---|---|
+  | GAS | 2,8x | 15,0x | 12,3x | Cổ tức ~3,6%, ít biến động hơn lọc dầu |
+  | PVS | 1,3x | 9,3x | 11,5x | EPC chính chuỗi Lô B; LNST 9T +24,8%, Q3 −2,7% |
+  | BSR | 1,9x | 7,3x | 4,9x | Lợi nhuận 2026 đỉnh; TCBS dự phóng LNST 2027 −12,1% |
+  | PVD | 1,0x | 15,4x | 17,0x | |
+- **Ngưỡng:** Brent >95 USD trong 4 tuần → Trung lập (thượng nguồn, khí), <75 USD → bỏ ưu tiên; crack spread về TB 5 năm → giảm tỷ trọng lọc dầu; Lô B trễ sau 12/2027 → giảm tỷ trọng PVS.
+- **Theo dõi:** EIA STEO hằng tháng; đàm phán Mỹ – Iran, Hormuz, Biển Đỏ; OPEC+ quyết định hạn ngạch 2027 (6/6/2027); giá xăng điều hành khi hết giảm VAT (31/12/2026) và TTĐB 0% (31/3/2027). PVT khác chiều lọc dầu: cước tàu còn cao, rủi ro 2027 ở kỳ tái ký và tàu mới.
+- Liên quan: [[invest/tickers/GAS|GAS]] · [[invest/tickers/PVS|PVS]] · [[invest/tickers/BSR|BSR]] · [[invest/tickers/PVD|PVD]] · [[invest/tickers/PVT|PVT]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
+
+**Quyết định của mình:**

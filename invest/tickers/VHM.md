@@ -57,3 +57,13 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Cổ phiếu đại diện ngành trong TCBS Outlook 2027
+- **TCBS: ngành BĐS dân cư Trung lập (Outlook 2027, dữ liệu đến 2026-11-30).** VHM là cổ phiếu đại diện. Báo cáo chiến lược, không đưa khuyến nghị mua/bán hay giá mục tiêu cho mã này.
+- LNST 9T/2026 71.381 tỷ (Q3 23.146 tỷ, gấp 5,5 lần cùng kỳ). VIC + VHM đóng góp 40,7% phần lợi nhuận tăng thêm của toàn thị trường 9 tháng.
+- Định giá (cuối T10): P/B 2,0x; P/E trượt 6,5x; P/E 2027F 8,0x. EPS 2027F thấp hơn EPS 4 quý gần nhất (dự phóng TCBS).
+- TPDN VHM kỳ hạn 2 năm phát hành T9 lãi suất 12%/năm, mốc cao nhất thang lợi suất TCBS.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.2, 3.1, 6.2)
+
+**Quyết định của mình:**

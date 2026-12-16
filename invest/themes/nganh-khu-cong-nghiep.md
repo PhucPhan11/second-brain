@@ -32,3 +32,22 @@ Chủ đề bất động sản khu công nghiệp (KCN): FDI, nhu cầu thuê �
 - Nguồn: bản tin sáng MBS 11/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/outlook/2027|Outlook 2027]]: Quan điểm ngành 2027 (TCBS)
+- **TCBS: Tích cực (Outlook 2027, dữ liệu đến 2026-11-30)**: FDI giải ngân dự kiến +8–10%, lấp đầy vùng trọng điểm >86%, quỹ đất mới hạn chế giữ giá thuê cao. Kết quả đàm phán thương mại với Mỹ là yếu tố chính cần theo dõi. Quan điểm cấp ngành, không phải khuyến nghị từng mã.
+- **Hiện tại:** FDI 11 tháng đăng ký 58,11 tỷ USD (+72,5%), giải ngân 26,8 tỷ USD (+13,6%, cao nhất 5 năm). Lấp đầy HN, Hải Phòng >86%, Hưng Yên >92%, phía Nam ~92%. Section 301 12,5%, đề xuất tối đa 35% (đã gồm 12,5%), 20% nếu ký hiệp định. Chi phí bồi thường, GPMB tăng làm giảm biên dự án mới.
+- **Định giá (30/10/2026):** P/E ngành BĐS 15,0x (TB 5 năm 18,9x).
+
+  | Mã | P/B | P/E trượt | P/E 2027F | Ghi chú |
+  |---|---|---|---|---|
+  | KBC | 1,0x | 14,5x | 6,6x | LNST Q3 937 tỷ (+200%) nhờ bàn giao đất; quỹ đất lớn miền Bắc; EPS 2027F gấp đôi EPS 4 quý |
+  | IDC | 2,2x | 6,9x | 7,6x | ROE 35%, cổ tức ~9%, dòng tiền ổn định |
+  | SZC | 1,2x | 22,2x | 37,5x | Quỹ đất phía Nam gần Long Thành, Cái Mép; rủi ro nếu thuế 35% |
+
+  - KBC, VGC, LHG ghi nhận doanh thu một lần khi bàn giao đất: lợi nhuận quý dao động mạnh.
+- **Ngưỡng:** FDI đăng ký luỹ kế giảm 2 quý → Trung lập +; Section 301 áp 35% → Trung lập; hiệp định ký, thuế không cao hơn khu vực → củng cố Tích cực.
+- **Theo dõi:** điều trần Section 301 từ 25/1, kết luận chậm nhất 11/3/2027; quy tắc xuất xứ, chống chuyển tải với khách thuê FDI Trung Quốc; phê duyệt KCN mới.
+- Liên quan: [[invest/tickers/IDC|IDC]] · [[invest/tickers/VGC|VGC]] · KBC, SZC, LHG (chưa có file ticker) · [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.3)
+
+**Quyết định của mình:**
