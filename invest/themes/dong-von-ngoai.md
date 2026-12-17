@@ -129,3 +129,25 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Khối ngoại (bản tin sáng MBS)
+- Phiên 14/12 theo MBS: mua 1.462,2 tỷ, bán 1.862,7 tỷ, **bán ròng 400,5 tỷ**. CSV ghi −399,2 tỷ (giữ số CSV).
+- Tự doanh: mua ròng 846,36 tỷ (khớp lệnh −33,46, thoả thuận +879,81).
+- Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB. → [[invest/tickers/GEE|GEE]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Khối ngoại (bản tin sáng MBS)
+- Phiên 15/12 theo MBS: mua 1.665,0 tỷ, bán 1.536,4 tỷ, **mua ròng 128,6 tỷ**. CSV ghi +122,9 tỷ (giữ số CSV).
+- Tự doanh: bán ròng 201,86 tỷ (khớp lệnh −5,35, thoả thuận −196,51).
+- Nguồn: bản tin sáng MBS 16/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Khối ngoại (bản tin sáng MBS)
+- Phiên 16/12 theo MBS: mua 1.099,3 tỷ, bán 1.687,6 tỷ, **bán ròng 588,3 tỷ**. CSV ghi −590 tỷ (giữ số CSV).
+- Tự doanh: bán ròng 156,28 tỷ (khớp lệnh −5,35, thoả thuận −31,48).
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

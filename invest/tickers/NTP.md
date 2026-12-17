@@ -19,3 +19,9 @@
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Vợ Chủ tịch đăng ký mua 1,5 triệu cp
+- **Tin (bản tin sáng MBS):** NTP: Vợ Chủ tịch Nhựa Tiền Phong muốn mua thêm 1,5 triệu cổ phiếu NTP.
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**

@@ -179,3 +179,28 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Vĩ mô (bản tin sáng MBS)
+- Tuần 07-11/12: NHNN tiếp tục rút ròng hơn 25.100 tỷ, lãi suất liên ngân hàng kỳ hạn dài tăng.
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Vĩ mô (bản tin sáng MBS)
+- BLS (công bố tối 15/12 giờ Việt Nam): PPI Mỹ tháng 11/2026 +5,7% so với cùng kỳ, thấp hơn dự báo 5,9% và giảm đáng kể so với 6,3% của tháng 10.
+- Vietcap dự báo kinh tế Việt Nam tăng trưởng 10% trong hai năm liên tiếp.
+- Việt Nam - Hoa Kỳ thúc đẩy sửa đổi Hiệp định tránh đánh thuế hai lần.
+- Bộ Công Thương đề xuất chấm dứt quỹ bình ổn giá xăng dầu.
+- Nguồn: bản tin sáng MBS 16/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Vĩ mô (bản tin sáng MBS)
+- Fed để ngỏ khả năng tiếp tục tăng lãi suất do sức ép lạm phát từ AI.
+- Đồng USD lập đỉnh 21 tháng, các đồng tiền lớn chao đảo.
+- Đến giữa tháng 12, giải ngân đầu tư công đạt gần 87%.
+- Xuất khẩu nông, lâm, thủy sản năm 2026 vượt mục tiêu, đạt 75 tỷ USD.
+- Thủ tướng giao ngành nông nghiệp tăng trưởng từ 4%, xuất khẩu 78-80 tỷ USD trong năm 2027.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

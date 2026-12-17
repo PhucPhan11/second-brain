@@ -41,3 +41,16 @@ Theo dõi phát hành, lãi suất, đáo hạn trái phiếu doanh nghiệp và
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 3.1–3.2)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Thanh khoản trái phiếu chính phủ trên thị trường thứ cấp tăng trở lại.
+- VHM: Vinhomes lên kế hoạch phát hành 9.000 tỷ đồng trái phiếu để cơ cấu nợ. → [[invest/tickers/VHM|VHM]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Đức Long Gia Lai khất nợ hơn 270 tỷ đồng gốc trái phiếu sau gần 7 năm quá hạn.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

@@ -131,3 +131,15 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Bản tin sáng MBS (bản tin sáng MBS)
+- VHM: Vinhomes lên kế hoạch phát hành 9.000 tỷ đồng trái phiếu để cơ cấu nợ. → [[invest/tickers/VHM|VHM]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Bản tin sáng MBS (bản tin sáng MBS)
+- LSG chào bán 165 triệu cp giá 10.000 đồng/cp cho dự án Dragon Riverside City, HDS cam kết mua hết phần "ế".
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

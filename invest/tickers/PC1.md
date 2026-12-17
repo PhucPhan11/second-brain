@@ -32,3 +32,10 @@ Xây lắp điện, năng lượng, khai khoáng. File ghi dồn, mới nhất �
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.8)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: CII mua 1,45 triệu cp PC1
+- **Tin (bản tin sáng MBS):** Đối Tác Công Tư CII vừa mua 1,45 triệu cp PC1, nâng sở hữu lên 0,67% vốn doanh nghiệp này.
+- Liên quan: [[invest/tickers/CII|CII]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**

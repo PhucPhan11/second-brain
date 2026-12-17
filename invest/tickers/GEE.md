@@ -16,3 +16,10 @@ Thiết bị điện, dây cáp điện (CADIVI…), thuộc hệ GELEX. File gh
 - Nguồn: [Báo cáo TCBS GEE Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_GEE_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Tự doanh gom 750 tỷ đồng GEE
+- **Tin (bản tin sáng MBS):** Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB.
+- Liên quan: HDB (chưa có file ticker) · [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]] · [[invest/themes/dong-von-ngoai|dong-von-ngoai]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**

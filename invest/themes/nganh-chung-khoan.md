@@ -87,3 +87,24 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: bản tin TCBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Lãi suất hạ nhiệt, thanh khoản chứng khoán vẫn "bốc hơi" hơn 60% so với đỉnh.
+- Gần 300 cổ phiếu HNX sẽ giao dịch với biên độ 7%.
+- SGI Capital: nhu cầu tiền mặt khiến nhà đầu tư chấp nhận bán chứng khoán để trang trải.
+- HoSE chia 412 cổ phiếu thành hai bảng, công bố danh sách 131 cp dự kiến lọt Prime Board.
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Dragon Capital duyệt chi 300 tỷ đồng tham gia IPO Chứng khoán HD.
+- Nguồn: bản tin sáng MBS 16/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Bản tin sáng MBS (bản tin sáng MBS)
+- SSI thu xếp thành công thương vụ vay vốn quốc tế 15 triệu USD giữa Camimex Group và Proparco. → [[invest/tickers/SSI|SSI]]
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

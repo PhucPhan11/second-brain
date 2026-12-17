@@ -25,3 +25,10 @@ Chủ đề ngành: nhà thầu xây dựng, hạ tầng và giải ngân đầu
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.6)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Đến giữa tháng 12, giải ngân đầu tư công đạt gần 87%.
+- WB cho Việt Nam vay hơn 511 triệu USD phát triển 2 dự án hạ tầng giao thông.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

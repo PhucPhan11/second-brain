@@ -151,3 +151,9 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: [Báo cáo TCBS 15/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261215_Viet_Nam_va_Hoa_Ky_ket_thuc_dam_phan_Hiep_dinh_Thuong_mai_doi_ung.pdf) · bản tin TCBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Thương mại Việt – Mỹ (bản tin sáng MBS)
+- Chủ tịch Vinatex: Hiệp định ART tạo "hành lang vững vàng" cho ngành dệt may.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

@@ -16,3 +16,9 @@ Doanh nghiệp xuất khẩu cá tra lớn nhất Việt Nam. File ghi dồn, m�
 - Nguồn: [1-click VHC](https://static.tcbs.com.vn/oneclick/VHC.pdf) · bản tin TCBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Doanh thu tháng 11 tăng gần 50% nhờ hai thị trường lớn
+- **Tin (bản tin sáng MBS):** VHC: Hai thị trường lớn giúp Vĩnh Hoàn tăng doanh thu gần 50% trong tháng 11.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

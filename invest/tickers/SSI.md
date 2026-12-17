@@ -35,3 +35,10 @@ Công ty chứng khoán lớn. File ghi dồn, mới nhất ở dưới.
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.4)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Thu xếp khoản vay quốc tế 15 triệu USD cho Camimex
+- **Tin (bản tin sáng MBS):** SSI thu xếp thành công thương vụ vay vốn quốc tế 15 triệu USD giữa Camimex Group và Proparco.
+- Liên quan: [[invest/themes/nganh-chung-khoan|nganh-chung-khoan]]
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

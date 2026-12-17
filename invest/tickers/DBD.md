@@ -16,3 +16,9 @@ Sản xuất dược phẩm, bán chủ yếu qua kênh đấu thầu bệnh vi�
 - Nguồn: [Báo cáo TCBS DBD Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261201_DBD_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Lãi hơn 300 tỷ, về đích sớm, dồn vốn nhà máy Nhơn Hội
+- **Tin (bản tin sáng MBS):** DBD: Lãi hơn 300 tỷ, Bidiphar về đích sớm, dồn vốn cho nhà máy Nhơn Hội.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

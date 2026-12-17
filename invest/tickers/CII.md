@@ -26,3 +26,10 @@ Hạ tầng giao thông thu phí BOT (Trung Lương – Mỹ Thuận, Quốc l�
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: CII mua 1,45 triệu cp PC1
+- **Tin (bản tin sáng MBS):** Đối Tác Công Tư CII vừa mua 1,45 triệu cp PC1, nâng sở hữu lên 0,67% vốn doanh nghiệp này.
+- Liên quan: [[invest/tickers/PC1|PC1]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**

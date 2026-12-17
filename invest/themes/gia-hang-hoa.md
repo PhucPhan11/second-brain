@@ -72,3 +72,29 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: [Báo cáo TCBS Bản đồ vàng thế giới](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261214_Hang_hoa_Bao_cao_chuyen_de_Ban_do_vang_the_gioi_va_luu_y_cho_nha_dau_tu_Viet_Nam.pdf) · bản tin TCBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Giá hàng hoá (bản tin sáng MBS)
+- WTI 76,72 USD/thùng (+0,07%); vàng 3.662,69 USD/oz (−2,01%); DXY 105,51 (−0,16%).
+- Hàn Quốc cảnh báo nguy cơ giá thực phẩm tăng mạnh do hiện tượng El Niño.
+- Giá dầu thô phục hồi nhẹ khi rủi ro hàng hải hạn chế đà lao dốc.
+- MXV-Index giảm hơn 3%, đánh mất vùng 2.500 điểm.
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Giá hàng hoá (bản tin sáng MBS)
+- WTI 76,72 USD/thùng (+0,07%); vàng 3.705,83 USD/oz (+1,11%); DXY 105,81 (−0,11%).
+- Dự trữ vàng của Trung Quốc vượt 2.455 tấn, tiến sát vị trí thứ ba toàn cầu.
+- Nga tạm thời cấm các doanh nghiệp thương mại xuất khẩu LPG.
+- Giá đồng giảm xuống mức thấp nhất trong một năm.
+- Nguồn: bản tin sáng MBS 16/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Giá hàng hoá (bản tin sáng MBS)
+- WTI 78,36 USD/thùng (+2,13%); vàng 3.661,91 USD/oz (−1,19%); DXY 106,57 (+0,81%).
+- Các hãng hàng không Mỹ đề nghị tăng trợ cấp khi chi phí nhiên liệu tăng cao.
+- Tướng Iran cảnh báo Tehran có thể sớm tấn công phủ đầu các tàu Mỹ tại eo biển Hormuz nếu Washington tiếp tục phong tỏa hàng hải.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

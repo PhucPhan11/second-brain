@@ -33,3 +33,9 @@ Bất động sản. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Chưa giải ngân gần 939 tỷ từ đợt phát hành 1.800 tỷ
+- **Tin (bản tin sáng MBS):** DIG: DIC Group chưa giải ngân gần 939 tỷ đồng từ đợt phát hành cổ phiếu 1.800 tỷ đồng.
+- Nguồn: bản tin sáng MBS 16/12/2026
+
+**Quyết định của mình:**

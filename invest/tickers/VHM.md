@@ -75,3 +75,10 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: bản tin TCBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Kế hoạch phát hành 9.000 tỷ trái phiếu cơ cấu nợ
+- **Tin (bản tin sáng MBS):** VHM: Vinhomes lên kế hoạch phát hành 9.000 tỷ đồng trái phiếu để cơ cấu nợ.
+- Liên quan: [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]] · [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**

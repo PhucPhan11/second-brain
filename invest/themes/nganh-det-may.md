@@ -64,3 +64,15 @@ Chủ đề ngành: 9 doanh nghiệp dệt may niêm yết TCBS theo dõi (VGT, 
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.10)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Bản tin sáng MBS (bản tin sáng MBS)
+- VGT: Lãi tăng mạnh, Vinatex sắp chi 250 tỷ đồng để tạm ứng cổ tức.
+- Nguồn: bản tin sáng MBS 16/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Bản tin sáng MBS (bản tin sáng MBS)
+- Chủ tịch Vinatex: Hiệp định ART tạo "hành lang vững vàng" cho ngành dệt may.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**

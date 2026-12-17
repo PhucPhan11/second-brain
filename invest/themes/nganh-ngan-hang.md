@@ -119,3 +119,25 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Lãi suất và tin ngân hàng (bản tin sáng MBS)
+- CASA sụt giảm, ngân hàng thêm áp lực chi phí vốn.
+- Tuần 07-11/12: NHNN tiếp tục rút ròng hơn 25.100 tỷ, lãi suất liên ngân hàng kỳ hạn dài tăng.
+- Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB. → [[invest/tickers/GEE|GEE]]
+- Nguồn: bản tin sáng MBS 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Lãi suất và tin ngân hàng (bản tin sáng MBS)
+- Nợ cần chú ý tăng 18,1% tại ngân hàng năm 2026.
+- Nam A Bank và Norfund hợp tác hỗ trợ doanh nghiệp vừa và nhỏ, dự án xanh tại Việt Nam.
+- Nguồn: bản tin sáng MBS 16/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Lãi suất và tin ngân hàng (bản tin sáng MBS)
+- Ngân hàng Nhà nước tiếp tục hoán đổi ngoại tệ phiên 16/12, mở rộng đối tượng tham gia.
+- NVB: 32 nhà đầu tư đăng ký mua cổ phiếu trong đợt tăng vốn lịch sử của NCB.
+- Nguồn: bản tin sáng MBS 17/12/2026
+
+**Quyết định của mình:**
