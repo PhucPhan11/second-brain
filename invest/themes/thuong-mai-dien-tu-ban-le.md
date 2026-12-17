@@ -49,3 +49,11 @@ Theo dõi tác động của sàn TMĐT (Shopee, TikTok Shop, Lazada, Tiki) lên
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.9)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: DMX vượt kế hoạch doanh thu năm sau 11 tháng
+- Doanh thu 11T/2026 123.785 tỷ (+27% YoY), vượt kế hoạch 122.500 tỷ; cửa hàng hiện hữu +28%, trả chậm 39% doanh thu; máy lạnh +50%, Apple +45%. EraBlue 5.914 tỷ (+83%), 404 cửa hàng.
+- **TCBS: Chờ mua DMX (2026-12-16).** → [[invest/tickers/DMX|DMX]]
+- Liên quan: [[invest/tickers/MWG|MWG]]
+- Nguồn: bản tin TCBS 16/12/2026
+
+**Quyết định của mình:**

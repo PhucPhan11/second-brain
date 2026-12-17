@@ -120,3 +120,12 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.3, 2.3)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Khối ngoại 14–16/12 (TCBS)
+- 14/12: bán ròng **−399,2 tỷ**, phiên thứ ba liên tiếp; bán HDB (thoả thuận), STB, MCH; mua VHM, FPT, HPG. Luỹ kế −138.561,2 tỷ.
+- 15/12 ([[invest/daily/2026/12/2026-12-15|2026-12-15]]): mua ròng **+122,9 tỷ** sau ba phiên bán; mua FPT, HPG, CTG; bán MSB, VHM, VIC. Luỹ kế −138.438,9 tỷ.
+- 16/12 ([[invest/daily/2026/12/2026-12-16|2026-12-16]]): bán ròng **gần −590 tỷ**; bán mạnh VCB (~74 tỷ), FPT (~62 tỷ), tiếp theo ACB, MSN, VHM, VNM.
+- Liên quan: [[invest/tickers/FPT|FPT]] · [[invest/tickers/VHM|VHM]] · [[invest/tickers/VCB|VCB]]
+- Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
+
+**Quyết định của mình:**

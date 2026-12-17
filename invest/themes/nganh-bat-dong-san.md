@@ -123,3 +123,11 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.2)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: VHM nâng vốn Hạ Long Xanh; giá nhà giảm 5–20%
+- 14/12: Vinhomes nâng tổng mức đầu tư Hạ Long Xanh lên 528.480 tỷ (từ 515.513 tỷ). → [[invest/tickers/VHM|VHM]]
+- 16/12 ([[invest/daily/2026/12/2026-12-16|2026-12-16]]): Thứ trưởng Bộ Xây dựng: từ đầu năm 2026, giá chung cư thương mại, nhà riêng lẻ, đất nền tại một số địa phương giảm khoảng 5–20%; giá nhà đô thị lớn vẫn cao, khả năng chi trả còn là vấn đề.
+- 15/12: phần lớn cổ phiếu BĐS và hệ sinh thái Vingroup kéo giảm chỉ số.
+- Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
+
+**Quyết định của mình:**

@@ -50,3 +50,25 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Dầu Brent (TCBS)
+- Brent tháng 2/2027 −6,0% còn 84,77 USD/thùng (11/12), thấp nhất từ tháng 8; ~85,5 lúc 16h 14/12. Tàu chở dầu rời Hormuz bị tấn công ngoài khơi Oman sáng 14/12.
+- 15/12 ([[invest/daily/2026/12/2026-12-15|2026-12-15]]): 84,78 USD (14/12) dù Saudi Arabia cắt hơn 10% sản lượng tháng 11; ~84,3 lúc 16h 15/12.
+- Nguồn: bản tin TCBS 14/12, 15/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Báo cáo chuyên đề "Bản đồ vàng thế giới" (TCBS, dữ liệu đến 14/12)
+**Bối cảnh:** LBMA 3.721,75 USD/oz (11/12), −32% từ đỉnh 5.501,7 (29/1/2026), tiếp tục chịu áp lực sau khi Fed tăng lãi suất 9/12. Chỉ số giá vàng trong nước T11 thấp hơn đỉnh T3 ~25%.
+
+**Phát hiện chính:**
+- Đã khai thác ~224.200 tấn, gấp 3,4 lần trữ lượng còn lại (66.000 tấn); sản lượng mỏ ~1,6%/năm nên ít tác động giá ngắn hạn. Giá phụ thuộc quyết định của người nắm giữ.
+- NHTW mua ít khi giá đỉnh (Q1/2026: 57 tấn), nhiều khi giảm (Q2: 296, Q3: 321 tấn); 9T mua ròng 675 tấn. Hạn chế mức giảm nhưng khó tự đẩy giá lên đỉnh mới.
+- Vàng miếng trong nước cao hơn thế giới quy đổi ~12–16% (SJC bán 136,0 vs 117,7 triệu/lượng); chênh lệch có thể co nhanh như 6/2024.
+- 10 năm vàng trong nước +13,9%/năm nhưng mua đỉnh 9/2011 mất gần 9 năm hoà vốn; gần như độc lập với VN-Index.
+- **TCBS: giữ vàng tỷ trọng vừa phải để đa dạng hoá, nắm giữ dài hạn; hạn chế mua vàng miếng khi giá trong nước cao hơn thế giới trên 10%; theo dõi hạn mức nhập khẩu vàng NHNN trước khi mua thêm (2026-12-15).** Gợi ý ghi rõ không phải khuyến nghị mua/bán.
+- Theo dõi: mua/bán của NHTW và ETF vàng; số liệu WGC; hạn mức nhập khẩu vàng NHNN cấp trước 15/12 hằng năm.
+- Liên quan: [[invest/tickers/PNJ|PNJ]]
+- Nguồn: [Báo cáo TCBS Bản đồ vàng thế giới](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261214_Hang_hoa_Bao_cao_chuyen_de_Ban_do_vang_the_gioi_va_luu_y_cho_nha_dau_tu_Viet_Nam.pdf) · bản tin TCBS 15/12/2026
+
+**Quyết định của mình:**

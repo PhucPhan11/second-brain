@@ -34,3 +34,16 @@ Ngân hàng thương mại tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Khuyến nghị trong bản tin
+- **TCBS: Nắm giữ SHB (2026-12-14).** "Nhà đầu tư có thể tiếp tục nắm giữ cổ phiếu."
+- NHNN chấp thuận nâng vốn điều lệ 45.942 → 53.228 tỷ, ghi nhận đủ ba đợt phát hành 2026: chào bán 459,3 triệu cp cho cổ đông hiện hữu (giá 12.500 đ), 200 triệu cp riêng lẻ (16.850 đ) và ESOP. Hai đợt chào bán mang về hơn 9.100 tỷ vốn mới.
+- **Luận điểm:**
+  - Gỡ lo ngại về gần 460 triệu cp chào bán từ tháng 4 chưa được giao dịch; SHB đang làm thủ tục niêm yết bổ sung.
+  - Lượng này ~10% số cp đang giao dịch, nhưng thị giá ~10.200 đ thấp hơn giá mua 12.500 đ nên áp lực chốt lời không lớn.
+  - Bước tiếp: cổ tức 2025 16% (6% tiền, 10% cp) sau khi được chấp thuận, vốn điều lệ lên hơn 58.000 tỷ.
+- **1-click (lấy ngày 16/12):** giá 10,3 nghìn đ; vốn hoá 54.820 tỷ; GTGD 712,7 tỷ/ngày; P/E 4,0; P/B 0,7; TCRating 3,3/5.
+- Chi tiết ngành: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [1-click SHB](https://static.tcbs.com.vn/oneclick/SHB.pdf) · bản tin TCBS 14/12/2026
+
+**Quyết định của mình:**

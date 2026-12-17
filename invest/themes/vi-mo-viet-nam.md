@@ -171,3 +171,11 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.4–1.6)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Tỷ giá tuần 14–16/12 (TCBS)
+- Tỷ giá trung tâm: 25.704 (14/12, +15 đ) → 25.701 (15/12, −3 đ) → 25.707 (16/12, +6 đ).
+- USD Vietcombank: 25.800–26.180 (14/12, 16h20) → 25.840–26.220 (15/12, 16h11).
+- Thương mại với Mỹ: ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng (rạng sáng 15/12). → [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
+
+**Quyết định của mình:**

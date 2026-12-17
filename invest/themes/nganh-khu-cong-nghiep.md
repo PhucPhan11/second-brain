@@ -51,3 +51,9 @@ Chủ đề bất động sản khu công nghiệp (KCN): FDI, nhu cầu thuê �
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.3)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: BCM góp vốn VSIP Đô thị Xanh
+- Becamex (BCM) HĐQT 15/12 thông qua góp 436,55 tỷ vào Công ty TNHH Phát triển Công nghiệp Đô thị Xanh VSIP (30% vốn điều lệ 1.455,17 tỷ), có thể chia nhiều đợt, dự kiến hoàn tất Q4/2026. (BCM chưa có file ticker)
+- Nguồn: bản tin TCBS 15/12/2026
+
+**Quyết định của mình:**

@@ -87,3 +87,21 @@ Chủ đề ngành, gồm hai nhóm: (1) vận tải biển (tàu dầu PVT, PVP
 - Nguồn: [Báo cáo sự kiện TCBS 27/11/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_TCBS_Bao_Cao_Su_Kien_Thue_Quan_My_Cang_Bien_2026_VN.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Sản lượng container tháng 10/2026 (TCBS, đề ngày 15/12)
+**Số liệu (VPA):**
+- Cả nước 2,70 triệu TEU, cao nhất từ đầu năm, +8,4% YoY, +7,6% MoM; 10T/2026 hơn 24,4 triệu TEU (+9,2%). 5/6 khu vực tăng; Nam Trung Bộ −7,1%.
+- Miền Bắc 871,0 nghìn TEU (+9,7%); TP.HCM – Đồng Nai 978,3 nghìn (+9,8%, tháng 9 +2,4%); Cái Mép – Thị Vải 749,4 nghìn (+6,8%, tháng 9 +21,5%).
+- Cái Mép – Thị Vải và Lạch Huyện 1,09 triệu TEU (~40% cả nước), đóng góp ~3/4 mức tăng tháng 10 (10T: 39% sản lượng, gần 69% mức tăng).
+
+**Nhận định TCBS:**
+- Thay đổi về cơ cấu: hãng tàu ưu tiên tuyến đi thẳng bằng tàu lớn; tiếp diễn 2027 khi Gemalink GĐ2 vận hành từ Q3/2027, cảng thượng nguồn chịu áp lực cạnh tranh.
+- Kết thúc đàm phán Hiệp định là tích cực với GMD, SGP, MVN, PHP (lợi ích tại Cái Mép – Thị Vải, Lạch Huyện). Tuyến mới ngoài Mỹ tại Gemalink và HTIT giúp GMD, PHP giảm phụ thuộc hàng đi Mỹ (Gemalink: hàng đi Mỹ < 1/3 sản lượng, số liệu 2025).
+- **TCBS: theo dõi mức thuế chính thức và sản lượng tháng 11–12/2026 trước khi giải ngân vào nhóm cảng biển (2026-12-15).** Báo cáo ghi chỉ để tham khảo, không phải khuyến nghị đầu tư.
+- XK T11/2026 65,32 tỷ USD (+1,0% MoM), NK 61,08 tỷ USD (+6,5%).
+
+**Tin liên quan:** CTG đăng ký bán toàn bộ 19,3 triệu cp SGP (8,93%) từ 21/12/2026 đến 19/01/2027; đợt trước chưa bán được. (SGP chưa có file ticker)
+- Liên quan: [[invest/tickers/GMD|GMD]] · [[invest/tickers/VSC|VSC]] · [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: [Báo cáo TCBS Cảng biển 15/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261215_TCBS_Nganh_Cang_Bien_San_Luong_Thang_10_2026_VN.pdf) · bản tin TCBS 15/12/2026
+
+**Quyết định của mình:**

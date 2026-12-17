@@ -115,3 +115,39 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.1, 2.1, 6.3, 6.10)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Báo cáo kịch bản thuế quan Mỹ (TCBS, đề ngày 14/12)
+**Diễn biến:**
+- 09/12: Thủ tướng thông báo đàm phán Hiệp định đã hoàn tất (7 phiên chính thức từ 2025). 13/12 (giờ Mỹ): trao văn kiện, hợp đồng thương mại; Sun PhuQuoc Airways mua tối đa 20 Boeing 777X (19,5 tỷ USD), Vietnam Airlines thuê 19 Boeing 737-8 (~3,3 tỷ USD).
+- Mỹ đề nghị: ưu đãi tiếp cận thị trường cho gần như toàn bộ hàng công nghiệp, nông sản Mỹ; xử lý hàng rào phi thuế; cam kết lao động, SHTT, thương mại số, xuất xứ, dư thừa công suất.
+- Hiện hành: Mục 301 về lao động cưỡng bức 12,5% (từ 24/7/2026, cộng thêm MFN). XK sang Mỹ 11T/2026 179,0 tỷ USD (31,7% tổng XK).
+
+**Ba kịch bản (TCBS không định lượng xác suất):**
+
+| Kịch bản | Điều kiện | Thuế Mục 301 |
+|---|---|---|
+| 1 | Hiệp định ký và USTR ghi nhận đáp ứng điều tra dư thừa công suất | 20% (+7,5 điểm % so với 12,5%; +2 điểm % so với nhóm 18%) |
+| 2 | Ký nhưng thủ tục/đánh giá chưa xong trước 11/03/2027 | 20–35%, hoặc lùi thời điểm thực thi |
+| 3 | Không ký hoặc USTR đánh giá chưa đáp ứng | 35% (+17 điểm % so với nhóm 18%) |
+
+- **TCBS:** Kịch bản 1 có khả năng cao nhất; chênh 2 điểm % không đủ làm mất lợi thế cạnh tranh của phần lớn hàng Việt Nam (2026-12-14). Báo cáo không đưa khuyến nghị mua/bán.
+- Bốn nước đã ký hiệp định (nhóm 18%: Bangladesh, Campuchia, Indonesia, Malaysia, Thái Lan) còn được hạn ngạch thuế quan cho dệt may.
+- **Ngành chịu ảnh hưởng:** xuất khẩu dệt may, giày dép, thuỷ sản, đồ gỗ ngoài Mục 232 (máy tính, điện thoại, bán dẫn được miễn trừ); nhập khẩu ô tô, chăn nuôi, dược, thiết bị y tế do cạnh tranh từ hàng Mỹ.
+- **Chưa công bố:** mức thuế theo Hiệp định, cách tính với 12,5%, danh mục 0%, cơ chế dệt may. Mốc: Thượng đỉnh G20 14–15/12; Mục 232 tủ bếp/tủ phòng tắm lên 50% từ 01/01/2027; hạn góp ý 05/01, điều trần 25/01, kết luận SHTT 28/02, quyết định dư thừa công suất 11/03/2027.
+- Liên quan: [[invest/themes/nganh-det-may|nganh-det-may]] · [[invest/themes/nganh-cang-bien|nganh-cang-bien]] · [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Nguồn: [Báo cáo TCBS Thuế quan Hoa Kỳ 14/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261214_Kich_ban_thue_quan_Hoa_Ky_va_cam_ket_cua_Viet_Nam.pdf) · bản tin TCBS 14/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng
+**Sự kiện:**
+- Chiều 14/12 (giờ Mỹ), tức rạng sáng 15/12, tại Thượng đỉnh G20 (Florida), Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Trump ký Tuyên bố chung kết thúc đàm phán nội dung Hiệp định. Hai bên làm thủ tục trong nước để ký và thực thi.
+- Bộ Công Thương: phạm vi toàn diện (thuế quan, phi thuế quan, thương mại số, an ninh kinh tế, cơ hội thương mại, thực thi). Nhà Trắng: Việt Nam xoá thuế với gần như toàn bộ hàng công nghiệp và nông sản Mỹ. Hợp đồng doanh nghiệp đã ký gần 140 tỷ USD, trong đó máy bay Boeing gần 100 tỷ USD.
+- Thủ tướng Lê Minh Hưng: hiệp định sẽ ký sớm nhất, thuế đối ứng với Việt Nam "thấp hơn rất nhiều" mức Mỹ công bố. Mức cụ thể chưa công bố.
+- **TCBS:** Tuyên bố chung ký đúng lịch cho thấy cách tiếp cận chủ động, nhất quán; Kịch bản 1 (thuế 20%) tiếp tục có khả năng cao nhất (2026-12-15).
+- **Cảng biển:** kết thúc đàm phán là thông tin tích cực với GMD, SGP, MVN, PHP; chờ mức thuế chính thức trước khi giải ngân. → [[invest/themes/nganh-cang-bien|nganh-cang-bien]]
+- **Thuỷ sản:** cá tra sang Mỹ T11 +33% sau sáu tháng giảm; mức thuế với thuỷ sản chưa công bố. → [[invest/tickers/VHC|VHC]]
+- Liên quan: [[invest/tickers/GMD|GMD]] · [[invest/tickers/PTB|PTB]]
+- Nguồn: [Báo cáo TCBS 15/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261215_Viet_Nam_va_Hoa_Ky_ket_thuc_dam_phan_Hiep_dinh_Thuong_mai_doi_ung.pdf) · bản tin TCBS 15/12/2026
+
+**Quyết định của mình:**

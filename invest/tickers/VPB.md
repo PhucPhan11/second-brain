@@ -13,3 +13,11 @@ Ngân hàng tư nhân, tăng trưởng tín dụng cao. File ghi dồn, mới nh
 - Nguồn: bản tin TCBS 23/10/2026 · [1-click VPB](https://static.tcbs.com.vn/oneclick/VPB.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Lập ngân hàng con tại VIFC
+- HĐQT trình cổ đông (lấy ý kiến bằng văn bản) thành lập ngân hàng thương mại TNHH MTV do VPBank sở hữu 100%, trụ sở tại Trung tâm Tài chính quốc tế Việt Nam ở TP.HCM (VIFC).
+- Vốn điều lệ 3.000 tỷ, góp toàn bộ bằng tiền mặt; thời hạn hoạt động 99 năm từ ngày cấp phép.
+- Chi tiết ngành: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: bản tin TCBS 15/12/2026
+
+**Quyết định của mình:**

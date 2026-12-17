@@ -24,3 +24,11 @@ Chủ đề ngành: thép (HRC, thép xây dựng, tôn mạ). Mã đại diện
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.5)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: NKG sáp nhập Tôn Nam Kim Phú Mỹ
+- ĐHĐCĐ bất thường NKG (12/12) thông qua sáp nhập công ty con 100% vốn Tôn Nam Kim Phú Mỹ vào công ty mẹ (2027 và/hoặc 2028), không phát hành thêm cp.
+- Góp thêm tối đa 1.500 tỷ, nâng vốn công ty con 2.700 → tối đa 4.200 tỷ, cho Nhà máy Thép tấm lợp Nam Kim Phú Mỹ và vốn lưu động. (NKG chưa có file ticker)
+- Phiên 14/12 phần lớn cổ phiếu Thép giảm; 15/12 mã đầu ngành Thép tăng, nâng đỡ chỉ số.
+- Nguồn: bản tin TCBS 14/12/2026
+
+**Quyết định của mình:**

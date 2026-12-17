@@ -111,3 +111,11 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.1)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Tin ngân hàng 14–16/12 (TCBS)
+- 14/12: NHNN chấp thuận SHB nâng vốn lên 53.228 tỷ; **TCBS: Nắm giữ SHB (2026-12-14).** → [[invest/tickers/SHB|SHB]]
+- 15/12 ([[invest/daily/2026/12/2026-12-15|2026-12-15]]): VPBank trình lập ngân hàng con 100% vốn tại VIFC, vốn 3.000 tỷ (cùng hướng HDBank Global 11/12). Thoả thuận 8.752,2 tỷ, chủ yếu cổ phiếu Ngân hàng. → [[invest/tickers/VPB|VPB]]
+- 16/12 ([[invest/daily/2026/12/2026-12-16|2026-12-16]]): BIDV phát hành 1,397 tỷ cp trả cổ tức (100:17,9636), vốn 77.782 → hơn 91.754 tỷ. (BID chưa có file ticker)
+- Nguồn: bản tin TCBS 14/12, 15/12, 16/12/2026
+
+**Quyết định của mình:**

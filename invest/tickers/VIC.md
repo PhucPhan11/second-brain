@@ -23,3 +23,10 @@ Tập đoàn đa ngành (BĐS, ô tô, bán lẻ, du lịch); chi phối VN-Inde
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.1–1.2, 3.3)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-16|2026-12-16]]: Bảo đảm khoản vay hợp vốn của Vinmec
+- HĐQT thông qua dùng tài sản thuộc sở hữu tập đoàn để bảo đảm nghĩa vụ của CTCP Bệnh viện Đa khoa Quốc tế Vinmec trong khoản vay hợp vốn với ADB và các bên cho vay khác.
+- Khối ngoại bán ròng VIC phiên 15/12.
+- Nguồn: bản tin TCBS 16/12/2026
+
+**Quyết định của mình:**

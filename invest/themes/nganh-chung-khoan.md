@@ -79,3 +79,11 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.4)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: HoSE ban hành Quy chế phân loại cổ phiếu (Prime/Standard Board)
+- **Bảng Chính (Prime Board):** vốn điều lệ đã góp ≥1.000 tỷ; FOL và free-float cùng ≥50% hoặc vốn điều lệ điều chỉnh theo từng tỷ lệ ≥500 tỷ; không thuộc diện cảnh báo, kiểm soát, hạn chế hay tạm ngừng giao dịch. Còn lại vào **Bảng Tiêu chuẩn**.
+- Kết quả lần đầu (gồm mã chuyển từ HNX) hiệu lực **28/12/2026**, cùng ngày mã HNX bắt đầu giao dịch tại HoSE và vào VN-Index; VNXAllshare dừng tính từ 22/12.
+- Sau đó phân loại hằng năm theo số liệu ngày giao dịch cuối tháng 6.
+- Nguồn: bản tin TCBS 14/12/2026
+
+**Quyết định của mình:**

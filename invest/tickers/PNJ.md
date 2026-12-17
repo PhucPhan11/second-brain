@@ -47,3 +47,12 @@ Bán lẻ trang sức, vàng bạc đá quý. File ghi dồn, mới nhất ở d
 - Nguồn: bản tin TCBS 01/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-15|2026-12-15]]: Thoái An Tín; báo cáo chuyên đề vàng nhắc PNJ
+- Hoàn tất chuyển nhượng toàn bộ 3,25 triệu cp (65% vốn) CTCP Giải pháp Tài sản An Tín (cầm đồ); An Tín không còn là công ty con từ 14/12. Giá trị không công bố (phương án HĐQT thông qua 06/11).
+- **Báo cáo "Bản đồ vàng thế giới" (TCBS, dữ liệu đến 14/12):** PNJ là cổ phiếu liên quan. Cổ phiếu **−83% từ đầu năm** trong khi chỉ số giá vàng trong nước −11%. Theo TCBS, nguyên nhân chủ yếu là sự cố riêng ở mảng kim cương (mua lại hàng đã bán, trích lập dự phòng lớn, lỗ ròng Q2 và Q3/2026), không phải giá vàng.
+- Báo cáo không đưa khuyến nghị mua/bán PNJ.
+- Chi tiết: [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: [Báo cáo TCBS Bản đồ vàng thế giới](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261214_Hang_hoa_Bao_cao_chuyen_de_Ban_do_vang_the_gioi_va_luu_y_cho_nha_dau_tu_Viet_Nam.pdf) · bản tin TCBS 15/12/2026
+
+**Quyết định của mình:**

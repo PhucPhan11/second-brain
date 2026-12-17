@@ -67,3 +67,11 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 1.2, 3.1, 6.2)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-14|2026-12-14]]: Nâng tổng mức đầu tư Hạ Long Xanh
+- HĐQT (11/12) điều chỉnh tổng mức đầu tư dự kiến Khu đô thị phức hợp Hạ Long Xanh (Quảng Ninh) từ 515.513 lên **528.480 tỷ**, trong đó tiền đất và GPMB 82.438 tỷ. Lý do: ghi nhận giá trị phù hợp thực tế đầu tư, xây dựng, kinh doanh.
+- Cùng phiên khối ngoại mua ròng VHM (đứng đầu); phiên 15/12 và 16/12 lại nằm trong nhóm bị bán ròng.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: bản tin TCBS 14/12/2026
+
+**Quyết định của mình:**
