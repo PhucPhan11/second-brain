@@ -22,3 +22,13 @@ Sản xuất dược phẩm, bán chủ yếu qua kênh đấu thầu bệnh vi�
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Luật và thông tư mới với ngành dược (TCBS)
+- **TCBS đánh giá tác động: Trung tính (2026-12-18).** Ít hưởng lợi từ danh mục 279 thuốc chỉ thầu hàng trong nước vì chưa có dây chuyền EU-GMP (mục tiêu ba dây chuyền đến 2030).
+- Bệnh viện chiếm 64,6% doanh thu hai kênh; số ngày phải thu 100,5; biên gộp 45,7%.
+- Giá bán giảm 1% → LNTT −5,0%; giảm 3% → −15,1% (giả định minh hoạ).
+- P/E 4 quý 12,4x (17/12).
+- Chi tiết ngành: [[invest/themes/nganh-duoc|nganh-duoc]]
+- Nguồn: [Báo cáo TCBS ngành dược](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_Bao_cao_danh_gia_tac_dong_cac_luat_sua_doi_va_thong_tu_moi_den_nganh_duoc.pdf)
+
+**Quyết định của mình:**

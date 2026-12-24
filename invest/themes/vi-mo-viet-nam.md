@@ -204,3 +204,52 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: APEC 2027; tỷ giá trung tâm cao nhất từ trước đến nay
+- Tỷ giá trung tâm 25.717 đ/USD (17/12), cao nhất từ trước đến nay.
+- **TCBS: APEC 2027 là cú hích cho Phú Quốc, chưa phải cho toàn nền kinh tế (2026-12-17).** Không phải khuyến nghị đầu tư.
+  - Tuần lễ Cấp cao dự kiến 5–11/11/2027. 21 dự án hơn 186.000 tỷ, hạn 30/6/2027; đầu tư công ~19.880 tỷ (~11%), bốn dự án Sun Group ~149.000 tỷ.
+  - Khách quốc tế đến Phú Quốc 11T/2026 2,4 triệu (+51,5%); 10.000–11.000 phòng cao cấp gia nhập 2027–2028.
+- Liên quan: [[invest/tickers/CTD|CTD]] · [[invest/tickers/VPL|VPL]]
+- Nguồn: [Báo cáo TCBS APEC 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261217_Vi_mo_Bao_cao_chuyen_de_APEC_2027_tac_dong_kinh_te_va_co_phieu_huong_loi.pdf) · bản tin TCBS 17/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Lương tối thiểu vùng +7,8% từ 01/01/2027; ECB, BOJ nâng lãi suất
+- NĐ 399/2026: bình quân +7,8%, thêm 310.000–390.000 đ/tháng (vùng I 5,70 triệu, vùng IV 4,04 triệu); lần thứ hai trong 12 tháng, mức tăng cao nhất giai đoạn 2019–2027.
+- **TCBS đánh giá (2026-12-18), không khuyến nghị từng mã:**
+
+  | Nhóm | Tác động | Chi phí tăng thêm/năm (% LNTT 4 quý) |
+  |---|---|---|
+  | May gia công (TNG, MSH) | Tiêu cực | TNG 20–60 tỷ (3–10%); MSH 11–33 tỷ (1–4%) |
+  | Dệt may chuỗi (TCM) | Tiêu cực | 5–17 tỷ (2–7%) |
+  | Thuỷ sản (VHC, ANV, FMC) | Trung tính | 5–20 tỷ/DN (dưới 2,5%) |
+  | Bán lẻ (MWG, FRT) | Trung tính | MWG ≤80 tỷ (0,6%); FRT ≤27 tỷ (1,3%) |
+  | Hàng tiêu dùng (MSN) | Tích cực | ≤45 tỷ (0,3%) |
+
+- ECB nâng lãi suất tiền gửi lên 2,75% (17/12); BOJ lên 1,5% (18/12), cao nhất từ 1995. Tỷ giá trung tâm 25.725 đ (18/12).
+- Liên quan: [[invest/tickers/VHC|VHC]] · [[invest/tickers/FMC|FMC]] · [[invest/tickers/MWG|MWG]] · [[invest/tickers/MSN|MSN]] · [[invest/themes/nganh-det-may|nganh-det-may]]
+- Nguồn: [Báo cáo TCBS lương tối thiểu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_LTTV_Bao_cao_su_kien_tang_luong_toi_thieu_vung_2027.pdf) · bản tin TCBS 18/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Cán cân thương mại 11T/2026: nhập siêu 7,79 tỷ USD (TCBS)
+- Xuất khẩu 564,70 tỷ USD (+31,0%; FDI 81,5%), nhập khẩu 572,49 tỷ USD (+39,5%; FDI 74,4%). Cùng kỳ 2025 xuất siêu 20,63 tỷ.
+- Riêng điện tử, linh kiện nhập siêu 65,15 tỷ USD (cùng kỳ 39,43 tỷ); các nhóm còn lại xuất siêu 57,36 tỷ.
+- Nhập siêu luỹ kế đạt đỉnh 20,46 tỷ cuối tháng 8; tháng 9–11 xuất siêu 1,30; 7,31; 4,25 tỷ. Xuất khẩu tháng 11 65,33 tỷ (+66,2%).
+- Bộ Công Thương ước cả năm 2026: xuất khẩu 623–625 tỷ, nhập khẩu 630–632 tỷ, nhập siêu ~7 tỷ USD (bản tin 21/12, [[invest/daily/2026/12/2026-12-21|2026-12-21]]).
+- **TCBS (2026-12-22):** nhập siêu phản ánh FDI mở rộng sản xuất điện tử, không phải xuất khẩu suy yếu. Hấp dẫn: cảng biển (GMD), KCN phía Bắc (KBC). Chưa hấp dẫn: dệt may, giày dép, gỗ.
+- WB phê duyệt hai khoản vay 683,5 triệu USD (thông cáo 21/12).
+- Liên quan: [[invest/tickers/GMD|GMD]] · [[invest/themes/nganh-cang-bien|nganh-cang-bien]] · [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]] · [[invest/themes/us-section-301|us-section-301]]
+- Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf) · bản tin TCBS 21/12 và 22/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Tín dụng +15,5% đến 21/12; dự thảo áp lại VAT xăng dầu
+- Dư nợ ~21,49 triệu tỷ đến 21/12 (+15,5% so với cuối 2025; định hướng cả năm ~15%). NHNN hoán đổi 1 tỷ USD kỳ hạn 14 ngày, cung ứng ~24.434 tỷ.
+- Dự thảo VAT 10% với xăng dầu từ đầu 2027 có thể làm xăng tăng ~1.900 đ/lít, diesel ~2.400 đ/lít. → [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- VAT 8% hết hiệu lực sau 31/12/2026; đến 20/12 chưa có văn bản gia hạn (báo cáo bán lẻ 21/12).
+- Tỷ giá trung tâm 25.720 (21/12) → 25.722 (22/12) → 25.719 (23/12).
+- Nguồn: bản tin TCBS 21/12, 22/12, 23/12/2026 · [Báo cáo TCBS ngành Bán lẻ](https://www.tcbs.com.vn/wp-content/uploads/2026/12/21122026_Bao-cao-nganh-Ban-le-Truoc-them-KQKD-Q4_2026.pdf)
+
+**Quyết định của mình:**

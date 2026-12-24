@@ -98,3 +98,29 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Giá thức ăn chăn nuôi 2026 và triển vọng 2027 (TCBS)
+- 2026: ~8 đợt tăng, 1 đợt giảm; tăng ròng ~1.500 đ/kg (11–12%). Bình quân 11T: khô đậu tương +15,4%, lúa mì +21,0%, Brent +39,2%, ngô +5,8%.
+- Heo hơi 81.000 → ~51.000 đ/kg (19/12), dưới giá thành bình quân ngành 55.000–58.000 đ/kg.
+- **TCBS (2026-12-21): kỳ vọng giá thức ăn giảm khoảng 2–4% nửa đầu 2027.** HPA hấp dẫn nhất nhóm; DBC hấp dẫn về định giá nhưng chưa có điểm kích hoạt; BAF chưa hấp dẫn; MML ít chịu tác động về biên gộp. (chưa có file ticker)
+
+  | Mã | Giá 21/12 | P/B | Biên gộp 9T/2026 (cùng kỳ) | LNTT khi giá vốn +1% |
+  |---|---|---|---|---|
+  | HPA | 23.350 | 1,6 | 26,1% (27,0%) | −3,5% |
+  | DBC | 14.700 | 0,7 | 14,3% (18,7%) | −12,0% |
+  | MML | 21.000 | 1,3 | 28,4% (27,5%) | −12,1% |
+  | BAF | 30.600 | 2,5 | 19,2% (23,9%) | −13,5% |
+
+- **Luận điểm sai nếu:** khô đậu tương vượt 450 USD/tấn và Brent trên 110 USD nửa đầu 2027; hoặc giá heo nhanh chóng trên 60.000 đ/kg.
+- Nguồn: [Báo cáo TCBS thức ăn chăn nuôi](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261221_Bao_cao_gia_thuc_an_chan_nuoi_nam_2026_va_trien_vong_2027.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Dầu và vàng 17–23/12 (TCBS)
+- **Brent (USD/thùng):** 89,66 (17/12, +4,04%) → 90,02 (18/12) → 90,61 (21/12) → 93,90 (22/12, +3,63%), do tấn công tàu dầu tại Vùng Vịnh. WTI 81,51 (17/12) → 81,25 (18/12).
+- **Vàng COMEX tháng 2/2027:** 3.635,9 (21/12, −1,1%) → 3.607,3 USD/oz (22/12, −0,8%).
+- **SJC (triệu đ/lượng):** 132–136 (18/12) → 131,5–135,5 (21/12) → 130,5–134,5 (22/12 và 23/12).
+- Liên quan: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: bản tin TCBS 18/12, 21/12, 22/12, 23/12/2026
+
+**Quyết định của mình:**

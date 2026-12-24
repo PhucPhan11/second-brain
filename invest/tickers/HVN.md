@@ -21,3 +21,12 @@ Hãng hàng không quốc gia. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Cao điểm Tết 2027 (TCBS)
+- **TCBS đánh giá sự kiện: Trung tính (2026-12-22).** Lợi ích chính từ nhiên liệu thấp hơn; chuyến Tết đóng góp nhỏ, gánh chi phí thuê 2 tàu. Báo cáo ghi không phải khuyến nghị đầu tư.
+- Mỗi 10% giá nhiên liệu ≈ 1.150 tỷ/quý. ~2.100 chuyến đêm (~415 nghìn ghế) vẫn còn chỗ.
+- Giá 21.350 đ (22/12), −3,0% từ 4/12; P/E dự phóng 16,6x. Theo dõi: giá nhiên liệu, tỷ lệ lấp đầy chuyến bổ sung.
+- Chi tiết ngành: [[invest/themes/nganh-hang-khong|nganh-hang-khong]]
+- Nguồn: [Báo cáo TCBS Tết 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_HangKhong_Bao_cao_su_kien_cao_diem_Tet_2027.pdf)
+
+**Quyết định của mình:**

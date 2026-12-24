@@ -54,3 +54,11 @@ Theo dõi phát hành, lãi suất, đáo hạn trái phiếu doanh nghiệp và
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: VHM phát hành 9.000 tỷ; HDB gia hạn trái phiếu chuyển đổi
+- VHML12621 (VHM): 9.000 tỷ, 24 tháng, 11,5%/năm, có tài sản bảo đảm; xong 16/12. → [[invest/tickers/VHM|VHM]]
+- 23/12 ([[invest/daily/2026/12/2026-12-23|2026-12-23]]): HDB gia hạn tối đa 5 tháng lô chuyển đổi quốc tế 165 triệu USD (2021), dự kiến phát hành ~376,9 triệu cp để chuyển đổi. (HDB chưa có file ticker)
+- Đáo hạn TPDN: ~71 nghìn tỷ Q4/2026 (đã trả 41 nghìn tỷ), ~90 nghìn tỷ Q2/2027 (báo cáo BĐS TCBS, [[invest/daily/2026/12/2026-12-17|2026-12-17]]). → [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: bản tin TCBS 22/12 và 23/12/2026 · [Báo cáo TCBS chu kỳ BĐS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261216_BDS_Bao_cao_chuyen_de_chu_ky_BDS_Viet_Nam_tam_thoi_hay_cau_truc.pdf)
+
+**Quyết định của mình:**

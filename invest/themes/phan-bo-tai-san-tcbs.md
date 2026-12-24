@@ -103,3 +103,23 @@ Các bản 23/10 và 30/10 chưa fetch (xem [[invest/reports/index|reports/index
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 4–5)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: 70–80% cổ phiếu / 20–30% tiền mặt
+- **TCBS: duy trì tỷ trọng cổ phiếu 70–80% (2026-12-18);** "không nên hoảng loạn bán tháo". Báo cáo ghi chỉ để tham khảo, không phải khuyến nghị mua/bán cụ thể.
+- VN-Index 1.643,33 (−1,01% tuần), RSI(14) 38,4. Khớp lệnh tuần ~8.000 tỷ/phiên, thấp nhất từ tháng 4/2023.
+- **Ủng hộ:** Tuyên bố chung thương mại Việt – Mỹ; lãi suất huy động nhích giảm (MBV, VIB, ABBANK); chứng khoán Mỹ, Nhật hồi phục.
+- **Cảnh báo:** thanh khoản thấp; ECB, BOJ nâng lãi suất, UST 10 năm 4,99%, Fed có thể tăng tiếp cuối tháng 1; Brent bật tăng, tỷ giá cao mới.
+- **Kịch bản 1–3 tuần:**
+
+  | Kịch bản | Xác suất | VN-Index |
+  |---|---|---|
+  | Tăng | 30% | 1.665–1.700 |
+  | Đi ngang | 45% | 1.620–1.665 |
+  | Giảm | 25% | 1.580–1.620 |
+
+- **Nhóm ngành nên nắm giữ:** Ngân hàng (CTG, VPB, MBB), Xây dựng & vật liệu (HPG, DPG, CTD), Bán lẻ (MWG, MSN, FRT). → [[invest/tickers/CTG|CTG]] · [[invest/tickers/VPB|VPB]] · [[invest/tickers/HPG|HPG]] · [[invest/tickers/CTD|CTD]] · [[invest/tickers/MWG|MWG]] · [[invest/tickers/MSN|MSN]]
+- **Nên tránh:** BĐS vay nợ lớn (PDR, NVL), Phân bón (DPM, DCM). So với 11/12: BĐS vay nợ lớn thay Lọc dầu – xăng dầu. → [[invest/tickers/DPM|DPM]] · [[invest/tickers/DCM|DCM]] · [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]] · [[invest/themes/nganh-hoa-chat|nganh-hoa-chat]]
+- **Diễn biến sau báo cáo:** VN-Index đóng cửa 1.618,66 ngày 21/12 và 1.605,59 ngày 23/12, tức đã vào vùng kịch bản Giảm. → [[invest/daily/2026/12/2026-12-23|2026-12-23]]
+- Nguồn: [Báo cáo TCBS 18/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

@@ -31,3 +31,12 @@ Khai thác hệ thống cảng hàng không, chủ đầu tư Cảng HKQT Long T
 - Nguồn: [Báo cáo sự kiện TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261203_LongThanh_Bao_cao_su_kien_lui_thoi_diem_khai_thac.pdf) · bản tin TCBS 03/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Cao điểm Tết 2027 (TCBS)
+- **TCBS đánh giá sự kiện: Tích cực (2026-12-22),** cơ hội rõ nhất từ sự kiện; doanh thu gắn với số khách, không chịu chi phí nhiên liệu hay thuê tàu. Báo cáo ghi không phải khuyến nghị đầu tư.
+- Khách qua cảng 11T/2026 121,6 triệu lượt (+10,8%). P/E dự phóng 11,1x, thấp nhất ba mã.
+- Giá 33.700 đ (22/12), −5,6% từ 4/12. Theo dõi: số khách 21/1–20/2/2027, doanh thu mỗi khách.
+- Chi tiết ngành: [[invest/themes/nganh-hang-khong|nganh-hang-khong]]
+- Nguồn: [Báo cáo TCBS Tết 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_HangKhong_Bao_cao_su_kien_cao_diem_Tet_2027.pdf)
+
+**Quyết định của mình:**

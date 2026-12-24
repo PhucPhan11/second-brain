@@ -21,3 +21,13 @@ Ngân hàng tư nhân, tăng trưởng tín dụng cao. File ghi dồn, mới nh
 - Nguồn: bản tin TCBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Triển vọng ngành Ngân hàng 2027 (TCBS)
+- **TCBS: VPB là một trong năm cổ phiếu đáng chú ý; ngành Trung lập+ (2026-12-23).** LNTT dự kiến tăng nhanh nhất nhóm tư nhân lớn.
+- **Dự phóng TCBS:** LNTT 2026E 41,0 nghìn tỷ (+33,8%), 2027F 52,7 nghìn tỷ (+28,5%); ROE 2027F 17,8%; tín dụng +28%; nợ xấu cuối 2027F 2,95%.
+- P/B 1,02x (trung vị 5 năm 1,24x), 2027F 0,76x; P/E 2027F 4,7x.
+- **Rủi ro:** bao phủ nợ xấu 54% (cuối Q3/2026), có thể phải trích lập thêm; chi phí hoán đổi ngoại tệ.
+- Chi tiết ngành: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
+
+**Quyết định của mình:**

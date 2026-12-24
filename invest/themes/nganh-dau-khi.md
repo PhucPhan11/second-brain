@@ -64,3 +64,32 @@ Chủ đề ngành: thượng nguồn – dịch vụ dầu khí (PVS, PVD, PVT)
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Cước tàu dầu phân hoá theo tuyến (TCBS, cập nhật đến 17/12)
+- **TCBS: theo dõi dầu qua Hormuz, lọc dầu Nga và giá tái ký định hạn Q1/2027 trước khi giải ngân vào nhóm vận tải dầu khí (2026-12-18).**
+- **Trung Đông:** ít nhất 8 tàu dầu bị tấn công trong 24 giờ đến 17/12 (IMO: 171 sự cố, 03/12 là 151). VLCC Trung Đông – Trung Quốc −30,9% trong bốn phiên, còn 715.771 USD/ngày (16/12).
+- **Nga:** chế biến ~3,3 triệu thùng/ngày nửa đầu tháng 12, ~một nửa công suất. MR Vịnh Mỹ – Bắc Âu 98.926 USD/ngày (16/12), gấp 2,2 lần ngày 26/11.
+- **Định hạn 1 năm:** Aframax 77.500–93.250 USD/ngày, gấp 2,3–2,8 lần bình quân 2025; MR châu Á khoảng một nửa Đại Tây Dương.
+
+  | Mã | Giá 17/12 | So với 11/12 | P/E | P/B |
+  |---|---|---|---|---|
+  | PVT | 18.250 | +4,3% | 6,1 | 1,0 |
+  | PVP | 15.850 | +1,9% | 5,1 | 0,8 |
+  | VTO | 10.150 | −0,5% | 4,8 | 0,7 |
+  | PDV | 7.290 | +0,8% | 9,8 | 0,9 |
+  | VIP | 9.610 | +1,2% | 9,6 | 0,5 |
+
+- Giá xăng dầu trong nước giảm từ 15h 17/12 ([[invest/daily/2026/12/2026-12-17|2026-12-17]]): E10RON95-III 18.044 đ/lít, diesel 22.188 đ/lít.
+- **Số lệch:** báo cáo ghi Brent 17/12 87,84 USD; bản tin 18/12 ghi 89,66 USD (giá đóng cửa hợp đồng giao sau). Có thể do khác thời điểm lấy giá.
+- Liên quan: [[invest/tickers/PVT|PVT]] · [[invest/tickers/GAS|GAS]] · [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: [Báo cáo TCBS vận tải dầu khí](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_TCBS_Bao_Cao_Nhanh_Nganh_Van_Tai_Dau_Khi_VN.pdf) · bản tin TCBS 17/12 và 18/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Dự thảo áp lại VAT 10% với xăng dầu từ 2027
+- Bộ Tài chính lấy ý kiến: VAT 10% trở lại từ đầu 2027 (chính sách không thu hết hạn 31/12/2026); thuế nhập khẩu ưu đãi 0% và thuế BVMT 0 đồng kéo dài đến 31/3/2027. Xăng có thể +1.900 đ/lít, diesel +2.400 đ/lít; tháo gỡ khấu trừ thuế đầu vào cho doanh nghiệp.
+- Brent +3,63% lên 93,90 USD (22/12), cao nhất gần ba tuần.
+- PVT ước LNTT 2026 3.000 tỷ (+81%); **TCBS: Nắm giữ PVT (2026-12-21).** → [[invest/tickers/PVT|PVT]]
+- Nguồn: bản tin TCBS 21/12 và 23/12/2026
+
+**Quyết định của mình:**

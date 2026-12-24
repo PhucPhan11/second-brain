@@ -30,3 +30,9 @@ Phát triển và môi giới bất động sản. File ghi dồn, mới nhất 
 - Nguồn: [Báo cáo TCBS Vay nợ BĐS nhà ở Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/Bao_cao_Vay_no_Bat_dong_san_Q3_2026.pdf) · bản tin TCBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Ông Lương Trí Thìn đăng ký mua 20 triệu cp
+- Từ 25/12/2026 đến 23/01/2027, khớp lệnh hoặc thoả thuận; sở hữu từ 197,2 triệu cp (15,53%) lên 217,2 triệu cp (17,11%) nếu hoàn tất. Bản tin gọi doanh nghiệp là CTCP Bluemarq Group.
+- Nguồn: bản tin TCBS 23/12/2026
+
+**Quyết định của mình:**

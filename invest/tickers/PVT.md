@@ -20,3 +20,24 @@ Vận tải dầu thô, sản phẩm dầu, LPG. File ghi dồn, mới nhất �
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Cước tàu dầu phân hoá theo tuyến (TCBS, cập nhật đến 17/12)
+- **TCBS: tiếp tục theo dõi dầu qua Hormuz, lọc dầu Nga và giá tái ký định hạn Q1/2027 trước khi giải ngân vào nhóm vận tải dầu khí (2026-12-18).**
+- Cước định hạn 1 năm tàu Aframax 77.500–93.250 USD/ngày, gấp 2,3–2,8 lần bình quân 2025, hỗ trợ giá tái ký của PVT và PVP; mức hưởng lợi tuỳ giá chốt thực tế.
+- **Hạn chế:** cước MR tại châu Á chỉ khoảng một nửa Đại Tây Dương; đội tàu chủ yếu cho thuê định hạn nên tác động lợi nhuận là gián tiếp.
+- Giá 18.250 đ (17/12; +4,3% so với 11/12, −4,5% so với 27/11); vốn hoá 9.434 tỷ; P/E 6,1; P/B 1,0.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo TCBS vận tải dầu khí](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_TCBS_Bao_Cao_Nhanh_Nganh_Van_Tai_Dau_Khi_VN.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Khuyến nghị trong bản tin (ước KQKD 2026)
+- **TCBS: Nắm giữ (2026-12-21).**
+- **Ước KQKD 2026 (doanh nghiệp công bố):** doanh thu 21.000 tỷ (+28% YoY, 127% kế hoạch); LNTT 3.000 tỷ (+81%, gấp đôi kế hoạch), cao nhất gần 25 năm. LNTT Q4 ước 1.020 tỷ (+133% YoY, +66% QoQ), do không còn chi phí sửa chữa định kỳ lớn như Q3.
+- **Luận điểm:** đội tàu 69 chiếc (hơn 2,1 triệu DWT), kế hoạch ~100 chiếc; tái ký hợp đồng định hạn ở mặt bằng cước cao trong 2027.
+- **Rủi ro:** cước phụ thuộc đáng kể vào địa chính trị (Hormuz).
+- P/E forward 2026 ~5,4x (ngành 10,8x); P/B 1,0x.
+- **1-click (lấy ngày 23/12):** giá 18,4 nghìn đ; vốn hoá 9.511 tỷ; P/E 6,2; P/B 1,0; cổ tức 2,7%; TCRating 3,0/5.
+- Nguồn: [1-click PVT](https://static.tcbs.com.vn/oneclick/PVT.pdf) · bản tin TCBS 21/12/2026
+
+**Quyết định của mình:**

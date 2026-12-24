@@ -33,3 +33,17 @@ Phát triển và cho thuê đất khu công nghiệp, kèm mảng điện, BOT.
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.3)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Chuyển sàn từ HNX sang HOSE (TCBS, 17/12)
+- **TCBS đánh giá sự kiện: Trung tính (2026-12-17).** Phiên cuối tại HNX 23/12, tạm ngừng 24–25/12, giao dịch tại HOSE từ 28/12; biên độ ±7%.
+- IDC: khớp lệnh bình quân 1 tháng 36,7 tỷ/phiên (thanh khoản cao trong nhóm chuyển sàn); sơ bộ đáp ứng Prime Board; vốn hoá 14.861 tỷ (16/12).
+- Chi tiết: [[invest/themes/nganh-chung-khoan|nganh-chung-khoan]]
+- Nguồn: [Báo cáo TCBS chuyển sàn](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261217_TCBS_Bao_Cao_Su_Kien_Thi_Truong_Chuyen_San_HNX_Sang_HOSE_VN.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Tạm ứng cổ tức đợt 1/2026
+- Bằng tiền 20% (2.000 đ/cp); chốt 06/01/2027, trả 29/01/2027.
+- Nguồn: bản tin TCBS 18/12/2026
+
+**Quyết định của mình:**

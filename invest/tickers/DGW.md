@@ -22,3 +22,13 @@ Phân phối thiết bị công nghệ (điện thoại, máy tính, thiết b�
 - Nguồn: [Báo cáo TCBS DGW Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261125_DGW_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Báo cáo Bán lẻ trước thềm KQKD Q4/2026 (TCBS)
+- **TCBS: "có định giá thấp nhưng cần chờ doanh thu hồi phục"; nhóm cần theo dõi thêm (2026-12-21).** Báo cáo ghi không phải khuyến nghị đầu tư.
+- **KQKD:** doanh thu 11T hơn 31.600 tỷ (+33%), 100% kế hoạch; LNST 9T 786 tỷ, 119% kế hoạch. Doanh thu tháng 10–11 ~4.804 tỷ (~−5% YoY), mới 43,6% dự phóng Q4.
+- **Dự phóng TCBS Q4:** doanh thu 11.021 tỷ (+37,9%), LNST 259 tỷ (+62,9%); cần tháng 12 đạt 6.217 tỷ, gấp 2,8 lần tháng 11.
+- Giá 37.500 đ (18/12); P/E 8,9x (trung vị 20 quý 16,3x); P/B 2,5x; nợ ròng 2.301 tỷ.
+- Chi tiết ngành: [[invest/themes/thuong-mai-dien-tu-ban-le|thuong-mai-dien-tu-ban-le]]
+- Nguồn: [Báo cáo TCBS ngành Bán lẻ](https://www.tcbs.com.vn/wp-content/uploads/2026/12/21122026_Bao-cao-nganh-Ban-le-Truoc-them-KQKD-Q4_2026.pdf)
+
+**Quyết định của mình:**

@@ -20,3 +20,9 @@ Công ty chứng khoán. File ghi dồn, mới nhất ở dưới.
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.4)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: I.P.A chuyển 60 triệu cp sang công ty con
+- Tập đoàn I.P.A góp 60 triệu cp VND vào IPA Living (25/12/2026–20/01/2027). Nắm giữ trực tiếp giảm từ 393,3 triệu cp (25,84%) xuống 333,3 triệu cp (21,90%) nếu hoàn tất.
+- Nguồn: bản tin TCBS 22/12/2026
+
+**Quyết định của mình:**

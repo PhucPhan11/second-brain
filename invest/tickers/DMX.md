@@ -17,3 +17,17 @@ Chuỗi bán lẻ điện máy, điện thoại (Điện Máy Xanh, Thế Giới
 - Nguồn: [1-click DMX](https://static.tcbs.com.vn/oneclick/DMX.pdf) · bản tin TCBS 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: EraBlue bán tối đa 10% cho CDH Investments
+- EraBlue (Indonesia, liên doanh với Erajaya Digital) ký thoả thuận để CDH Investments mua tối đa 10% cổ phần phát hành mới, dự kiến xong Q1/2027; 404 cửa hàng cuối tháng 11.
+- Nguồn: bản tin TCBS 17/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Báo cáo Bán lẻ trước thềm KQKD Q4/2026 (TCBS)
+- Báo cáo không đánh giá riêng DMX (đã hợp nhất vào MWG). Doanh thu 11T 123.785 tỷ (+27%), 101% kế hoạch; kênh trực tuyến 18.436 tỷ (+50%), 15% doanh thu.
+- DMX sở hữu 45% EraBlue; có thể giảm còn 40,5% sau giao dịch CDH. Mục tiêu hơn 1.000 cửa hàng vào 2030.
+- Chi tiết ngành: [[invest/themes/thuong-mai-dien-tu-ban-le|thuong-mai-dien-tu-ban-le]]
+- Nguồn: [Báo cáo TCBS ngành Bán lẻ](https://www.tcbs.com.vn/wp-content/uploads/2026/12/21122026_Bao-cao-nganh-Ban-le-Truoc-them-KQKD-Q4_2026.pdf)
+
+**Quyết định của mình:**

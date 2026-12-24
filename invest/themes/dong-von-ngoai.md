@@ -151,3 +151,15 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Khối ngoại 17–23/12 (TCBS)
+- 17/12 ([[invest/daily/2026/12/2026-12-17|2026-12-17]]): bán ròng gần 720 tỷ trên **toàn thị trường**; HoSE không nêu riêng (ước ~−747 tỷ từ số luỹ kế). Bán TCB, VIC, ACB, VCB.
+- 18/12 ([[invest/daily/2026/12/2026-12-18|2026-12-18]]): mua ròng **+107,9 tỷ**; mua ACB, VHM, HPG; bán VIC, MBB, TCB. Luỹ kế −139.668,0 tỷ.
+- 21/12 ([[invest/daily/2026/12/2026-12-21|2026-12-21]]): bán ròng **−765,1 tỷ**; bán VJC, HDB, TCB; mua FPT, VNM, SSI. Luỹ kế −140.433,5 tỷ.
+- 22/12 ([[invest/daily/2026/12/2026-12-22|2026-12-22]]): mua ròng **+360,0 tỷ**; mua FPT, VPB, ACB, SSI; bán VIC, CTG, BSR. Luỹ kế −140.073,5 tỷ.
+- 23/12 ([[invest/daily/2026/12/2026-12-23|2026-12-23]]): bán ròng **−229,7 tỷ**; bán HDB, VCB, BSR, TCX; mua MBB, SHB, VRE, NVL. Luỹ kế −140.303,2 tỷ.
+- Từ đầu năm đến 11/12, khối ngoại bán ròng cổ phiếu ngân hàng ~49 nghìn tỷ, 36% giá trị bán ròng trên HOSE (báo cáo ngân hàng 23/12).
+- Liên quan: [[invest/tickers/VIC|VIC]] · [[invest/tickers/VCB|VCB]] · [[invest/tickers/FPT|FPT]] · [[invest/tickers/SSI|SSI]] · [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: bản tin TCBS 17–23/12/2026 · [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
+
+**Quyết định của mình:**

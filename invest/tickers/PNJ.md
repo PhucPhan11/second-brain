@@ -56,3 +56,14 @@ Bán lẻ trang sức, vàng bạc đá quý. File ghi dồn, mới nhất ở d
 - Nguồn: [Báo cáo TCBS Bản đồ vàng thế giới](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261214_Hang_hoa_Bao_cao_chuyen_de_Ban_do_vang_the_gioi_va_luu_y_cho_nha_dau_tu_Viet_Nam.pdf) · bản tin TCBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Báo cáo Bán lẻ trước thềm KQKD Q4/2026 (TCBS)
+- **TCBS: nhóm cần thận trọng; "chưa thể kết luận PNJ rẻ" (2026-12-21).** Báo cáo ghi không phải khuyến nghị đầu tư.
+- **Nghĩa vụ thu đổi:** hàng đã bán thuộc phạm vi thu đổi gần 26.000 tỷ (30/11; ~21.000 tỷ trong BCTC Q3), vượt vốn chủ 13.199 tỷ (30/9); tồn kho dùng để chuyển đổi được ~8.300 tỷ.
+- **Dự phóng TCBS Q4:** lỗ 6.564 tỷ, dựa trên dự phòng 7.071 tỷ; khoản lỗ có thể lớn hơn. Hoạt động thường xuyên đang lỗ ~120–150 tỷ/tháng (PNJ Blog 02/12).
+- Phương án huy động ~8.000 tỷ chưa có nhà đầu tư cam kết tại ngày 21/10; có thể phát hành tối đa 550 triệu cp (pha loãng).
+- Từ 01/12 thu đổi kim cương mua mới theo giá thị trường; chương trình chuyển đổi cho hoá đơn cũ 08/12/2026–08/02/2027.
+- Giá 14.300 đ (18/12), thấp hơn ~83% đỉnh 52 tuần; P/E 4,3x, P/B 0,6x chưa tính dự phòng và pha loãng.
+- Nguồn: [Báo cáo TCBS ngành Bán lẻ](https://www.tcbs.com.vn/wp-content/uploads/2026/12/21122026_Bao-cao-nganh-Ban-le-Truoc-them-KQKD-Q4_2026.pdf)
+
+**Quyết định của mình:**

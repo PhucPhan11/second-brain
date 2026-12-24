@@ -11,3 +11,9 @@ Công nghệ thông tin, viễn thông, giáo dục; mở rộng sang bán dẫn
 - Nguồn: bản tin TCBS 04/11/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: SBI Holdings muốn hợp tác bán dẫn, trung tâm dữ liệu, tài sản mã hoá
+- Tại buổi gặp Bộ trưởng Tài chính (22/12), SBI Holdings cho biết hướng tới phối hợp cùng FPT về đóng gói, kiểm thử bán dẫn và vận hành trung tâm dữ liệu; mong muốn cùng xây dựng sàn giao dịch tài sản mã hoá. Mới là định hướng, chưa có giá trị hợp đồng.
+- Nguồn: bản tin TCBS 22/12/2026
+
+**Quyết định của mình:**

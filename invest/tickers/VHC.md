@@ -22,3 +22,10 @@ Doanh nghiệp xuất khẩu cá tra lớn nhất Việt Nam. File ghi dồn, m�
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Lương tối thiểu vùng 2027 (TCBS)
+- **TCBS đánh giá tác động: Trung tính (2026-12-18).** Chi phí tăng thêm 6–20 tỷ/năm (0,4–1,3% LNTT 4 quý); nhân công ~7% doanh thu. Giá bán và thuế Mỹ tác động lớn hơn nhiều.
+- Giá 47.350 đ; P/E 8,1; P/B 1,0 (theo báo cáo 18/12).
+- Nguồn: [Báo cáo TCBS lương tối thiểu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_LTTV_Bao_cao_su_kien_tang_luong_toi_thieu_vung_2027.pdf)
+
+**Quyết định của mình:**

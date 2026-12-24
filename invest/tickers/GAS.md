@@ -20,3 +20,9 @@ Thu gom, phân phối khí khô, LPG. File ghi dồn, mới nhất ở dưới.
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Phụ lục hợp đồng khí Thiên Nga – Hải Âu
+- HĐQT thông qua phụ lục hợp đồng mua bán khí với các chủ đầu tư nhà máy điện, theo phương án phân bổ khí Đông Nam Bộ của Petrovietnam. Hộ ngoài điện chỉ được cấp khi nhà máy điện không dùng hết.
+- Nguồn: bản tin TCBS 18/12/2026
+
+**Quyết định của mình:**

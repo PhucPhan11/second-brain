@@ -157,3 +157,12 @@ Chủ đề: USTR điều tra theo Mục 301 (Đạo luật Thương mại 1974)
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Các mốc còn lại (báo cáo cán cân thương mại TCBS)
+- Điều trần Mục 301 về dư thừa công suất bắt đầu 25/01/2027; hạn quyết định 11/03/2027. Thuế đề xuất tối đa 35%, có thể còn 20% nếu đạt Hiệp định; chưa có hiệu lực.
+- Mỹ chưa công bố mức thuế theo Hiệp định, kể cả cách tính cùng mức 12,5% hiện hành và cơ chế riêng cho dệt may.
+- Đồ gỗ: thuế Mục 232 với đồ gỗ bọc nệm và tủ bếp, tủ lavabo tăng từ 25% lên lần lượt 30% và 50% từ 01/01/2027. → [[invest/tickers/PTB|PTB]]
+- 11T/2026 xuất sang Mỹ: dệt may +3,8%, giày dép +6,2%, gỗ −1,9%.
+- Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf)
+
+**Quyết định của mình:**

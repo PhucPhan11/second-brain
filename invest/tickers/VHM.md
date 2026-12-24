@@ -82,3 +82,10 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: bản tin sáng MBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Phát hành xong 9.000 tỷ trái phiếu
+- VHML12621: phát hành riêng lẻ xong 16/12, kỳ hạn 24 tháng, lãi suất 11,5%/năm, có tài sản bảo đảm, để cơ cấu lại nợ.
+- Chi tiết: [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]]
+- Nguồn: bản tin TCBS 22/12/2026
+
+**Quyết định của mình:**

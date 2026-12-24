@@ -29,3 +29,21 @@ Ngân hàng thương mại nhà nước lớn nhất theo vốn hoá; cổ đôn
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.1)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Hồ sơ chào bán riêng lẻ
+- UBCKNN đã nhận đầy đủ hồ sơ (công văn nhận 18/12). Phương án: ~357,7 triệu cp, 49.815 đ/cp, huy động ~17.800 tỷ.
+- Nguồn: bản tin TCBS 21/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Cổ tức cổ phiếu 20.540 tỷ; triển vọng ngành 2027 (TCBS)
+- **TCBS: VCB là một trong năm cổ phiếu đáng chú ý; ngành Trung lập+ (2026-12-23).** Phòng thủ nhờ chi phí vốn thấp và bao phủ nợ xấu 243%.
+- **Dự phóng TCBS:** LNTT 2026E 54,8 nghìn tỷ (+24,5%), 2027F 66,0 nghìn tỷ (+20,4%); ROE 2027F 17,2%; tín dụng +13%; nợ xấu cuối 2027F 0,65%.
+- P/B 1,50x (trung vị 5 năm 2,81x), 2027F 1,14x; P/E 2027F 7,1x.
+- **Luận điểm:** chi phí dự phòng 2027 giảm gần 48% vì khoản trích lớn cho TPDN năm 2026 khó lặp lại.
+- **Rủi ro:** NIM thu hẹp nếu lãi suất cho vay giảm nhanh hơn chi phí vốn; phụ thuộc tăng trưởng tiền gửi.
+- **Tin:** HĐQT dành ~20.540 tỷ chia cổ tức cổ phiếu (8.611 tỷ từ 2024, 11.929 tỷ từ 2025), chờ phê duyệt.
+- Chi tiết ngành: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf) · bản tin TCBS 23/12/2026
+
+**Quyết định của mình:**

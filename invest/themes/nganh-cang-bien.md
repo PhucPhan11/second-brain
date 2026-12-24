@@ -105,3 +105,11 @@ Chủ đề ngành, gồm hai nhóm: (1) vận tải biển (tàu dầu PVT, PVP
 - Nguồn: [Báo cáo TCBS Cảng biển 15/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261215_TCBS_Nganh_Cang_Bien_San_Luong_Thang_10_2026_VN.pdf) · bản tin TCBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: TCBS: cảng biển hấp dẫn nhờ xuất nhập khẩu (chuyên đề cán cân thương mại)
+- **TCBS: cơ hội đầu tư hấp dẫn ở cảng biển (GMD) (2026-12-22).** Tổng kim ngạch 11T 1.137,19 tỷ USD (+35,2%); container cả năm 2026 ước 36,9 triệu TEU (+9,2%).
+- Khác với báo cáo 15/12 (theo dõi mức thuế và sản lượng trước khi giải ngân); mức thuế chính thức vẫn chưa công bố.
+- Liên quan: [[invest/tickers/GMD|GMD]] · [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf)
+
+**Quyết định của mình:**

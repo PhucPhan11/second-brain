@@ -90,3 +90,11 @@ Chủ đề ngành: nhóm phát điện niêm yết (nhiệt điện than, khí;
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.8)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: EVN: điện thương phẩm 2026 +10,53%, kế hoạch 2027
+- 2026: 317,79 tỷ kWh (+10,53%). 2027: 346–350 tỷ kWh (+9,1–10,2%); vốn đầu tư hợp nhất 146.630 tỷ (~+6,5%).
+- Phó Thủ tướng Thường trực Phạm Gia Túc yêu cầu không để thiếu điện và phấn đấu giảm giá điện.
+- 22/12 ([[invest/daily/2026/12/2026-12-22|2026-12-22]]): WB cho vay 183,5 triệu USD cho đường dây 500 kV Krông Buk – Tây Ninh 1. **TCBS: Chờ mua REE (2026-12-22).** → [[invest/tickers/REE|REE]]
+- Nguồn: bản tin TCBS 21/12 và 22/12/2026
+
+**Quyết định của mình:**

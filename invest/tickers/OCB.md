@@ -17,3 +17,10 @@ Ngân hàng tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Dự phóng trong báo cáo ngành Ngân hàng 2027 (TCBS)
+- **TCBS: không có khuyến nghị riêng cho OCB trong báo cáo này (2026-12-23).**
+- LNTT 2026E 5,7 nghìn tỷ (+13,1%), 2027F 6,6 nghìn tỷ (+15,6%); ROE 2027F 12,8%; nợ xấu cuối 2027F 3,70%; P/B 0,83x (trung vị 5 năm 0,96x).
+- Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
+
+**Quyết định của mình:**

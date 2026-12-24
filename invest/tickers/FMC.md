@@ -23,3 +23,9 @@ Chế biến, xuất khẩu tôm; có vùng nuôi tôm tự chủ. File ghi dồ
 - Nguồn: [1-click FMC](https://static.tcbs.com.vn/oneclick/FMC.pdf) · bản tin TCBS 04/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Lương tối thiểu vùng 2027 (TCBS)
+- **TCBS đánh giá tác động: Trung tính (2026-12-18).** Chi phí tăng thêm 5–15 tỷ/năm (0,8–2,4% LNTT 4 quý); nhân công ~9% doanh thu.
+- Nguồn: [Báo cáo TCBS lương tối thiểu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_LTTV_Bao_cao_su_kien_tang_luong_toi_thieu_vung_2027.pdf)
+
+**Quyết định của mình:**

@@ -63,3 +63,13 @@ Khai thác cảng (chuỗi 8 cảng Bắc–Nam, nổi bật là cảng nước 
 - Nguồn: [1-click GMD](https://static.tcbs.com.vn/oneclick/GMD.pdf) · bản tin TCBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Chuyên đề cán cân thương mại 11T/2026 (TCBS)
+- **TCBS: cơ hội đầu tư hấp dẫn ở nhóm cảng biển (GMD) (2026-12-22).** Sản lượng container được hỗ trợ bởi đà tăng xuất nhập khẩu.
+- Sản lượng 9T 3,99 triệu TEU (+8,8%): phía Nam +16,6%, miền Bắc ~−9%. Gemalink là động lực chính.
+- LNTT 9T 2.997 tỷ, trong đó hoạt động kinh doanh chính 2.369 tỷ (+34%); P/E được hỗ trợ một phần bởi lợi nhuận ngoài cốt lõi.
+- **Rủi ro:** cạnh tranh tại Hải Phòng.
+- Giá 47.000 đ (22/12); vốn hoá 30.519 tỷ; P/E 11,2; P/B 2,15.
+- Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf)
+
+**Quyết định của mình:**

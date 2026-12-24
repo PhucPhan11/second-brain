@@ -57,3 +57,22 @@ Theo dõi tác động của sàn TMĐT (Shopee, TikTok Shop, Lazada, Tiki) lên
 - Nguồn: bản tin TCBS 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Ngành Bán lẻ trước thềm KQKD Q4/2026 (TCBS)
+- **TCBS: "có thể cân nhắc MWG và FRT; DGW có định giá thấp nhưng cần chờ doanh thu hồi phục" (2026-12-21).** Không có giá mục tiêu; báo cáo ghi không phải khuyến nghị đầu tư.
+- Bán lẻ tháng 11 +16,7%; 11T +13,9% (loại trừ giá +8,4%). LNST Q3 của 5 mã 3.622 tỷ (+31,4%; không tính PNJ +71,6%).
+
+  | Mã | Giá 18/12 | P/E | P/B | LNST 2026F | Nhóm TCBS xếp |
+  |---|---|---|---|---|---|
+  | MWG | 69.300 | 9,2 | 2,2 | +65,8% | Hấp dẫn hơn phần còn lại |
+  | FRT | 152.100 | 20,0 | 5,2 | +101,3% | Hấp dẫn hơn phần còn lại |
+  | DGW | 37.500 | 8,9 | 2,5 | +90,9% | Cần theo dõi thêm |
+  | PET | 52.000 | 28,8 | 3,1 | +15,8% | Cần theo dõi thêm |
+  | PNJ | 14.300 | 4,3 | 0,6 | lãi → lỗ | Cần thận trọng |
+
+- **Theo dõi:** VAT 8% hết hiệu lực sau 31/12/2026 (về 10% thì giá có thể +1,9%); doanh thu DGW tháng 12; dự phòng 7.071 tỷ của PNJ.
+- 17/12 ([[invest/daily/2026/12/2026-12-17|2026-12-17]]): CDH Investments mua tối đa 10% EraBlue. → [[invest/tickers/DMX|DMX]]
+- Liên quan: [[invest/tickers/MWG|MWG]] · [[invest/tickers/DMX|DMX]] · [[invest/tickers/DGW|DGW]] · [[invest/tickers/PNJ|PNJ]] · FRT, PET (chưa có file ticker)
+- Nguồn: [Báo cáo TCBS ngành Bán lẻ](https://www.tcbs.com.vn/wp-content/uploads/2026/12/21122026_Bao-cao-nganh-Ban-le-Truoc-them-KQKD-Q4_2026.pdf)
+
+**Quyết định của mình:**

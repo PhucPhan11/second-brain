@@ -24,3 +24,12 @@ Tổng thầu xây dựng dân dụng và công nghiệp. Niên độ tài chín
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.6)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Báo cáo chuyên đề APEC 2027 (TCBS)
+- **TCBS: không có khuyến nghị (2026-12-17);** báo cáo chỉ mô tả kênh hưởng lợi. CTD là mã niêm yết liên kết trực tiếp nhất.
+- Tổng thầu nhà ga T2 sân bay Phú Quốc và Trung tâm Hội nghị APEC, trên 5.000 tỷ, ~7% backlog ~70.000 tỷ.
+- **Rủi ro:** phải thu trên 16.000 tỷ; dòng tiền kinh doanh Q1 niên độ 2027 âm 774 tỷ; biên ngành thấp.
+- Từ 19/5/2025 đến 15/12/2026 giá −7,8% (VN-Index +28,0%). Theo dõi: ghi nhận doanh thu gói Phú Quốc.
+- Nguồn: [Báo cáo TCBS APEC 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261217_Vi_mo_Bao_cao_chuyen_de_APEC_2027_tac_dong_kinh_te_va_co_phieu_huong_loi.pdf)
+
+**Quyết định của mình:**

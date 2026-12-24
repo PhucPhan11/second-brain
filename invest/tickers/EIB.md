@@ -30,3 +30,10 @@ Ngân hàng tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 10/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Dự phóng trong báo cáo ngành Ngân hàng 2027 (TCBS)
+- **TCBS: không có khuyến nghị riêng cho EIB trong báo cáo này (2026-12-23).**
+- LNTT 2026E 0,8 nghìn tỷ (−46,8%), 2027F 1,1 nghìn tỷ (+42,0%); ROE 2027F 3,3%; nợ xấu cuối 2027F 2,10%; P/B 1,04x (trung vị 5 năm 1,49x).
+- Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
+
+**Quyết định của mình:**

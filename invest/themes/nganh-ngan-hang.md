@@ -141,3 +141,39 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Dự thảo cho vay tiêu dùng; CTG tăng vốn
+- NHNN lấy ý kiến nâng tổng dư nợ cho vay tiêu dùng một khách hàng tại một tổ chức tín dụng phi ngân hàng từ 100 lên tối đa 400 triệu đồng (thay TT 43/2016, 18/2019).
+- CTG: cổ tức cổ phiếu ~14.119 tỷ (~18,2%), vốn → ~91.790 tỷ; **TCBS: Nắm giữ CTG (2026-12-18).** → [[invest/tickers/CTG|CTG]]
+- 21/12 ([[invest/daily/2026/12/2026-12-21|2026-12-21]]): VCB đủ hồ sơ chào bán riêng lẻ ~17.800 tỷ; SHB chốt cổ tức tiền mặt 6%. → [[invest/tickers/VCB|VCB]] · [[invest/tickers/SHB|SHB]]
+- Nguồn: bản tin TCBS 17/12, 18/12, 21/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Triển vọng ngành Ngân hàng 2027: định giá thấp, triển vọng phân hoá (TCBS)
+**Quan điểm:**
+- **TCBS: Trung lập+ (2026-12-23).** Ưu tiên ngân hàng có ROE cao, bộ đệm dự phòng lớn hoặc dư địa tín dụng cao.
+- Dự báo 2027 (26 ngân hàng): LNTT 494,8 nghìn tỷ (+16,4%; 2026E +19,8%); tín dụng hệ thống +15–16% trong hạn mức (17–18% nếu tính dự án ngoài hạn mức); NIM 3,08% (2026E 3,06%); ROE 17,0%; chi phí tín dụng 1,10%.
+- P/B gộp ~1,2x (22/12), thấp hơn 25% bình quân 5 năm (1,59x), thấp nhất từ cuối 2014 theo chuỗi cuối tháng; 2027F 0,95x; P/E 2027F 6,1x.
+
+**Cổ phiếu đáng chú ý:**
+
+| Mã | P/B | P/B 2027F | P/E 2027F | ROE 2027F | LNTT 2027F | Điểm chính |
+|---|---|---|---|---|---|---|
+| VCB | 1,50x | 1,14x | 7,1x | 17,2% | +20,4% | Phòng thủ, bao phủ nợ xấu 243% |
+| CTG | 1,08x | 0,83x | 4,3x | 20,9% | +14,5% | ROE cao nhất nhóm quốc doanh |
+| MBB | 1,12x | 0,84x | 4,4x | 20,9% | +21,7% | Hạn mức cao, CASA 32,8% |
+| VPB | 1,02x | 0,76x | 4,7x | 17,8% | +28,5% | Tăng nhanh nhất nhóm tư nhân lớn |
+| TCB | 1,10x | 0,89x | 6,1x | 15,5% | +15,9% | Tín dụng hạ tầng, xây dựng |
+
+**Rủi ro và điều cần theo dõi:**
+- Nợ xấu Q3/2026 2,11%, nợ nhóm 2 tăng ba quý liên tiếp, bao phủ còn 75%.
+- Tiền gửi (+15%) chậm hơn cho vay (+16,6%); lãi suất tiền gửi 6–12 tháng (cận trên) 5,5% → 8,0% trong một năm. TCBS cho rằng lãi suất khó giảm thêm trước cuối 2027.
+- Tái định giá cần chất lượng tài sản cải thiện trước, rồi mới đến chi phí vốn và NIM.
+- Ghi chú khi ingest (không có trong phần tóm tắt báo cáo): TCBS là công ty con của Techcombank, nên đọc nhận định về TCB với lưu ý này.
+
+**Tin 23/12:** tín dụng đến 21/12 +15,5%; VCB cổ tức cổ phiếu ~20.540 tỷ; HDB gia hạn tối đa 5 tháng trái phiếu chuyển đổi 165 triệu USD.
+- Liên quan: [[invest/tickers/VCB|VCB]] · [[invest/tickers/CTG|CTG]] · [[invest/tickers/VPB|VPB]] · [[invest/tickers/SHB|SHB]] · [[invest/tickers/OCB|OCB]] · [[invest/tickers/EIB|EIB]]
+- Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf) · bản tin TCBS 23/12/2026
+
+**Quyết định của mình:**

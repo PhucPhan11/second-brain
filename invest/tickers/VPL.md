@@ -17,3 +17,12 @@ Khách sạn, nghỉ dưỡng, vui chơi giải trí và BĐS nghỉ dưỡng; t
 - Nguồn: [Báo cáo TCBS VPL Q3/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/11/20261127_VPL_Bao_cao_cap_nhat_KQKD_Q3_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Báo cáo chuyên đề APEC 2027 (TCBS)
+- **TCBS: không có khuyến nghị (2026-12-17);** VPL hưởng lợi gián tiếp qua lượng khách và hạ tầng Phú Quốc.
+- Doanh thu tại Phú Quốc 2025 +26%. 9T/2026 doanh thu +18,6% (Q3 +25,5%); LNST 9T có ~1.706 tỷ lợi nhuận khác, chủ yếu ở Q1.
+- **Rủi ro:** cạnh tranh từ ~17.400 phòng Sun Group công bố tại Phú Quốc.
+- Từ 19/5/2025 đến 15/12/2026 giá +1,8% (VN-Index +28,0%).
+- Nguồn: [Báo cáo TCBS APEC 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261217_Vi_mo_Bao_cao_chuyen_de_APEC_2027_tac_dong_kinh_te_va_co_phieu_huong_loi.pdf)
+
+**Quyết định của mình:**

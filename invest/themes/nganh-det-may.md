@@ -76,3 +76,11 @@ Chủ đề ngành: 9 doanh nghiệp dệt may niêm yết TCBS theo dõi (VGT, 
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: TCBS: dệt may chưa hấp dẫn; lương tối thiểu tăng chi phí
+- **TCBS: nhóm xuất khẩu truyền thống (dệt may, giày dép, gỗ) chưa hấp dẫn (2026-12-22):** xuất khẩu chỉ tăng 2–7%, dệt may sang Mỹ +3,8%, mức thuế chưa xác định.
+- Lương tối thiểu +7,8% từ 01/01/2027 (18/12, [[invest/daily/2026/12/2026-12-18|2026-12-18]]): Tiêu cực. TNG 20–60 tỷ/năm (3–10% LNTT), MSH 11–33 tỷ (1–4%), TCM 5–17 tỷ (2–7%). (chưa có file ticker)
+- Theo dõi: đơn giá gia công mùa Xuân Hè 2027. → [[invest/themes/us-section-301|us-section-301]] · [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf) · [Báo cáo TCBS lương tối thiểu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_LTTV_Bao_cao_su_kien_tang_luong_toi_thieu_vung_2027.pdf)
+
+**Quyết định của mình:**

@@ -108,3 +108,34 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: 299 cổ phiếu HNX chuyển sang HOSE từ 28/12/2026 (TCBS)
+- **TCBS: Trung tính (2026-12-17).** Chuyển sàn không đổi giá trị doanh nghiệp; nên theo dõi kỳ xét chỉ số tháng 1/2027 trước khi giải ngân.
+- **Mốc:** phiên cuối HNX 23/12; tạm ngừng 24–25/12; 28/12 giao dịch tại HOSE (chỉ khớp lệnh lô chẵn); từ 29/12 thêm thoả thuận, lô lẻ.
+- **Thay đổi:** biên độ ±7% (từ ±10%); bước giá 10/50/100 đ; tính vào VN-Index từ 28/12. Quyền cổ đông, dư nợ ký quỹ giữ nguyên.
+- Nhóm chuyển sàn: 5,0% vốn hoá, 4,1% giá trị giao dịch. HNX-Index −10,0% từ 12/11 đến 16/12 (VN-Index −4,4%).
+- **Prime Board (bốn tiêu chí):** vốn góp từ 1.000 tỷ; room ngoại từ 50% hoặc tương đương 500 tỷ; free-float từ 50% hoặc tương đương 500 tỷ; không bị cảnh báo. HOSE dự kiến 131/412 mã đang niêm yết đạt.
+
+  | Mã | Vốn hoá 16/12 (tỷ) | Khớp lệnh BQ 1 tháng (tỷ/phiên) | Prime Board (sơ bộ) |
+  |---|---|---|---|
+  | SHS | 10.973 | 85,1 | Đáp ứng |
+  | PVS | 16.570 | 77,3 | Đáp ứng |
+  | IDC | 14.861 | 36,7 | Đáp ứng |
+  | MBS | 14.714 | 33,5 | Đáp ứng |
+  | HUT | 13.033 | 28,6 | Đáp ứng |
+  | NVB | 49.719 | 27,8 | Chưa (bị cảnh báo) |
+  | NTP | 11.288 | 7,4 | Đáp ứng (sát ngưỡng) |
+  | KSF | 60.376 | 4,8 | Đáp ứng |
+
+- Liên quan: [[invest/tickers/PVS|PVS]] · [[invest/tickers/IDC|IDC]] · [[invest/tickers/NTP|NTP]]
+- Nguồn: [Báo cáo TCBS chuyển sàn](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261217_TCBS_Bao_Cao_Su_Kien_Thi_Truong_Chuyen_San_HNX_Sang_HOSE_VN.pdf) · bản tin TCBS 18/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Chứng khoán HD được chấp thuận niêm yết; thanh khoản thấp nhất 2026
+- HoSE chấp thuận niêm yết 1.217.854.758 cp Chứng khoán HD (HDBank giữ 75,02%). (HDB chưa có file ticker)
+- Khớp lệnh HoSE 23/12 6.692,0 tỷ, thấp nhất từ đầu năm 2026; bình quân tuần 14–18/12 ~8.000 tỷ/phiên, thấp nhất từ tháng 4/2023 (báo cáo phân bổ 18/12).
+- I.P.A chuyển 60 triệu cp VND sang công ty con. → [[invest/tickers/VND|VND]]
+- Nguồn: bản tin TCBS 22/12 và 23/12/2026 · [Báo cáo phân bổ 18/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

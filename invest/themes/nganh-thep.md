@@ -32,3 +32,10 @@ Chủ đề ngành: thép (HRC, thép xây dựng, tôn mạ). Mã đại diện
 - Nguồn: bản tin TCBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: HPG: HRC cho POSCO Việt Nam, nhà máy ray Dung Quất
+- **TCBS: Nắm giữ HPG (2026-12-17).** Ghi nhớ 660.000 tấn HRC 2027–2029; nhà máy ray ~70% tiến độ. → [[invest/tickers/HPG|HPG]]
+- 22/12 ([[invest/daily/2026/12/2026-12-22|2026-12-22]]): TVN tạm ứng cổ tức tiền mặt 5%, chốt 31/12/2026. (TVN chưa có file ticker) Cổ phiếu Thép phần lớn giảm phiên 22/12 và 23/12.
+- Nguồn: bản tin TCBS 17/12, 22/12, 23/12/2026
+
+**Quyết định của mình:**

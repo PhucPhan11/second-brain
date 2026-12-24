@@ -57,3 +57,11 @@ Chủ đề bất động sản khu công nghiệp (KCN): FDI, nhu cầu thuê �
 - Nguồn: bản tin TCBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: TCBS: KCN phía Bắc hấp dẫn (KBC); BCM trả cổ tức cổ phiếu
+- **TCBS: cơ hội đầu tư hấp dẫn ở KCN phía Bắc (KBC) (2026-12-22),** nhờ nhu cầu thuê đất của FDI điện tử tại Bắc Ninh, Hải Phòng. KBC 25.700 đ, P/E 13,8, P/B 0,93. (KBC chưa có file ticker)
+- 21/12 ([[invest/daily/2026/12/2026-12-21|2026-12-21]]): BCM cổ tức cổ phiếu 100:14, chốt 31/12/2026. (BCM chưa có file ticker)
+- 18/12 ([[invest/daily/2026/12/2026-12-18|2026-12-18]]): IDC tạm ứng cổ tức 20% bằng tiền. → [[invest/tickers/IDC|IDC]]
+- Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf) · bản tin TCBS 18/12 và 21/12/2026
+
+**Quyết định của mình:**

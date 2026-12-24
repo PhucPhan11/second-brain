@@ -47,3 +47,16 @@ Ngân hàng thương mại tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [1-click SHB](https://static.tcbs.com.vn/oneclick/SHB.pdf) · bản tin TCBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-21|2026-12-21]]: Chốt cổ tức tiền mặt 2025
+- 6% bằng tiền (600 đ/cp), gần 3.200 tỷ; chốt 30/12/2026, trả 06/01/2027.
+- Nguồn: bản tin TCBS 21/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-23|2026-12-23]]: Dự phóng trong báo cáo ngành Ngân hàng 2027 (TCBS)
+- **TCBS: không có khuyến nghị riêng cho SHB trong báo cáo này (2026-12-23).**
+- LNTT 2026E 19,0 nghìn tỷ (+26,2%), 2027F 20,7 nghìn tỷ (+9,4%); ROE 2027F 18,4%; nợ xấu cuối 2027F 2,00%; P/B 0,62x (trung vị 5 năm 0,84x).
+- Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
+
+**Quyết định của mình:**

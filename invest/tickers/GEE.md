@@ -23,3 +23,9 @@ Thiết bị điện, dây cáp điện (CADIVI…), thuộc hệ GELEX. File gh
 - Nguồn: bản tin sáng MBS 15/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-18|2026-12-18]]: Tạm ứng cổ tức đợt 3/2026
+- Bằng tiền 5% (500 đ/cp), ~320 tỷ; chốt 30/12/2026, dự kiến trả 21/01/2027.
+- Nguồn: bản tin TCBS 18/12/2026
+
+**Quyết định của mình:**

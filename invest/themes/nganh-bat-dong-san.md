@@ -143,3 +143,23 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-17|2026-12-17]]: Chuyên đề "BĐS Việt Nam trầm lắng: tạm thời hay cấu trúc?" (TCBS, đề ngày 16/12)
+- **TCBS (2026-12-17): nguyên nhân trực tiếp mang tính chu kỳ (lãi suất); khối lượng giao dịch nhiều khả năng phục hồi chậm và phân hoá hơn 2024–2025.** Không có khuyến nghị cho mã nào.
+- **Hiện trạng:** giao dịch 9T/2026 −22,5%; căn hộ Hà Nội bán được Q3 −66% YoY; lãi vay mua nhà thả nổi 13–16%; tồn kho 32.894 → 51.950 sản phẩm trong ba quý; rổ cổ phiếu BĐS −46% từ đỉnh 8/2025.
+- **Khác các chu kỳ trước:** giá nhà Hà Nội 37,7 lần thu nhập hộ (Numbeo); nguồn cung nghiêng về trung, cao cấp; dư nợ BĐS 25,4% tổng dư nợ (2011–2013 ~10%); thu từ đất ~21,7% ngân sách.
+- **So với Trung Quốc 2021:** 1/11 tín hiệu cấu trúc rõ (giá/thu nhập), 5 một phần, 5 chưa xuất hiện.
+- **Lãi suất khó giảm:** tín dụng cao hơn tiền gửi ~2,7 triệu tỷ.
+- **Đổi nhận định nếu:** dư nợ người mua nhà giảm tuyệt đối dù lãi suất đã hạ; giá thứ cấp giảm quá bốn quý liên tiếp; thu ngân sách từ đất giảm mạnh.
+- Trái phiếu đáo hạn: ~71 nghìn tỷ Q4/2026 (đã trả 41 nghìn tỷ), ~90 nghìn tỷ Q2/2027. → [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]]
+- Nguồn: [Báo cáo TCBS chu kỳ BĐS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261216_BDS_Bao_cao_chuyen_de_chu_ky_BDS_Viet_Nam_tam_thoi_hay_cau_truc.pdf)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Dự thảo nghị định hướng dẫn Luật Đất đai 2026
+- 268 điều, đang lấy ý kiến địa phương; trình Chính phủ tháng 4/2027, ban hành đầu tháng 5/2027, hiệu lực cùng Luật từ 1/7/2027. Luật mới 112 điều (Luật 2024: 260 điều).
+- 18/12 ([[invest/daily/2026/12/2026-12-18|2026-12-18]]): báo cáo phân bổ xếp BĐS vay nợ lớn (PDR, NVL) vào nhóm nên tránh. (chưa có file ticker) → [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]]
+- 23/12 ([[invest/daily/2026/12/2026-12-23|2026-12-23]]): ông Lương Trí Thìn đăng ký mua 20 triệu cp DXG; HPG dự kiến khởi công Mandarin Garden 3. → [[invest/tickers/DXG|DXG]] · [[invest/tickers/HPG|HPG]]
+- Nguồn: bản tin TCBS 22/12 và 23/12/2026
+
+**Quyết định của mình:**

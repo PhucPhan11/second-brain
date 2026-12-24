@@ -35,3 +35,11 @@ Hãng hàng không giá rẻ, có mảng thương mại tàu bay (bán và thuê
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-22|2026-12-22]]: Cao điểm Tết 2027 (TCBS)
+- **TCBS đánh giá sự kiện: Trung tính (2026-12-22).** Tết chưa đủ cải thiện lợi nhuận; chuyến đêm và chiều ngược tăng nhiều nhưng giá thấp, cung dư. Báo cáo ghi không phải khuyến nghị đầu tư.
+- Giá 135.400 đ (22/12), +2,4% từ 4/12; P/E dự phóng 50,6x. Theo dõi: tỷ lệ lấp đầy chuyến đêm, chiều ngược, điều kiện để mảng bay bớt lỗ gộp.
+- Chi tiết ngành: [[invest/themes/nganh-hang-khong|nganh-hang-khong]]
+- Nguồn: [Báo cáo TCBS Tết 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_HangKhong_Bao_cao_su_kien_cao_diem_Tet_2027.pdf)
+
+**Quyết định của mình:**
