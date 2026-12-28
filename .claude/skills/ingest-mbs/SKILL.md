@@ -68,8 +68,11 @@ $PY "$ROOT/.claude/skills/ingest-tcbs/scripts/check.py" "$ROOT" --fix
 ```
 Confirm `inbox/mbs/` has no images left. Fix everything until it prints `all checks passed`.
 
-### Step 7: Report
-A few lines: daily note, tickers and themes written, items you corrected or skipped, any `DIFF`/`FAIL` checks. Do not commit. `inbox/` is in `.graphifyignore`, so the images never reach the graph. The Stop hook will still ask for `/graphify . --update` for the changed notes; run it as CLAUDE.md says.
+### Step 7: Notify investary
+Once `check.py` prints `all checks passed`, open or comment on the investary issue as described in CLAUDE.md, "Báo investary sau mỗi lần cập nhật". List only the files this run wrote.
+
+### Step 8: Report
+A few lines: daily note, tickers and themes written, items you corrected or skipped, any `DIFF`/`FAIL` checks, the investary issue link. Do not commit. `inbox/` is in `.graphifyignore`, so the images never reach the graph. The Stop hook will still ask for `/graphify . --update` for the changed notes; run it as CLAUDE.md says.
 
 ## Fallback (no Tesseract, or OCR unusable)
 - View the images with the Read tool (about 400–500 tokens each).

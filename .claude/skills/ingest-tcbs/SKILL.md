@@ -95,11 +95,15 @@ It checks:
 
 `--fix` also normalizes mixed CRLF/LF line endings in modified files and cleans up `bash.exe.stackdump` crash dumps from Git Bash. Fix every reported problem, then rerun until it prints `all checks passed`.
 
-### Step 12: Report
+### Step 12: Notify investary
+Once `check.py` prints `all checks passed`, open or comment on the investary issue as described in CLAUDE.md, "Báo investary sau mỗi lần cập nhật". List only the files this run wrote.
+
+### Step 13: Report
 Reply with a few lines:
 - the daily notes, tickers (new and updated), themes and CSV rows written
 - the PDFs read, failed and skipped
 - data caveats: reports with no recommendation, sessions with no email, numbers that disagree between sources
+- the investary issue link
 
 Do not commit.
 

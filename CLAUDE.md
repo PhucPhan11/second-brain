@@ -64,6 +64,19 @@ Note trong `invest/` là nguồn dữ liệu cho dự án [investary](https://gi
 - Cập nhật sang investary (chạy trong repo investary): `node scripts/import-notes.mjs <đường dẫn second-brain>/invest` để xem trước, thêm `--yes` để copy, rồi bấm **Sync notes** trên trang Notes. File bị xoá ở đây cũng bị xoá bên đó.
 - Chi tiết: `docs/phase-6-milestone-3.md` trong repo investary.
 
+#### Báo investary sau mỗi lần cập nhật
+
+Mỗi khi thêm hoặc sửa note trong `invest/daily/`, `invest/tickers/` hay `invest/themes/` (qua skill ingest hoặc sửa tay), sau khi kiểm tra xong thì tạo issue trên `PhucPhan11/investary`. Người dùng đã duyệt sẵn việc này (2026-12-28), không cần hỏi lại.
+
+- Mỗi lần cập nhật chỉ báo **một lần**, không báo theo từng file. Nếu chỉ `outlook/`, `reports/` hay `data/` thay đổi thì không tạo issue, vì investary không import các thư mục đó.
+- Tìm issue đang mở:
+  `gh issue list -R PhucPhan11/investary --state open --limit 100 --json number,title,url --jq '.[] | select(.title | startswith("Knowledge update from second-brain"))'`
+  - Có: `gh issue comment <số> -R PhucPhan11/investary --body-file <file>`.
+  - Không có: `gh issue create -R PhucPhan11/investary --title "Knowledge update from second-brain (YYYY-MM-DD)" --body-file <file>`.
+- Nội dung (tiếng Anh, file tạm UTF-8 trong scratchpad): nguồn (TCBS, MBS, sửa tay…), các ngày được cập nhật, danh sách file thêm/sửa/xoá trong lần này, và các bước import ở trên.
+- Repo investary là **public**: chỉ ghi tên file và ngày. Không trích nội dung note, khuyến nghị, `Quyết định của mình` hay đường dẫn trên máy.
+- Báo link issue cho người dùng. Nếu `gh` lỗi thì nói rõ và đưa nội dung issue, không coi như đã tạo.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
