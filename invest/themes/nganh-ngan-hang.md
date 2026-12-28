@@ -177,3 +177,14 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf) · bản tin TCBS 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: Ngân hàng con tại Trung tâm Tài chính quốc tế; LPB đổi Chủ tịch; phát hành riêng lẻ
+- **Trung tâm Tài chính quốc tế TP.HCM:** MBB được cấp phép lập MB Global (24/12), TCB được chấp thuận lập Techcombank International; mỗi ngân hàng con 100% vốn, vốn điều lệ 3.000 tỷ (TCB: dự kiến). VPB đang lấy ý kiến cổ đông lập ngân hàng con tại đây (báo cáo phân bổ 25/12).
+- 24/12 ([[invest/daily/2026/12/2026-12-24|2026-12-24]]): **LPB** bầu bà Dương Hoài Liên làm Chủ tịch HĐQT, ông Hồ Nam Tiến làm Phó Chủ tịch Thường trực; dự kiến lấy ý kiến tăng vốn Q1/2027, chốt danh sách 07/01/2027.
+- 24/12: **SHB** niêm yết bổ sung 528,6 triệu cp, trong đó 434,3 triệu cp giao dịch từ 30/12.
+- **Phát hành riêng lẻ 2026, giá 23/12 so với giá phát hành (báo cáo M&A TCBS):** NVB +59,0%; MBB +16,6%; VCB −9,7%; BID −25,0%; SHB −38,3%. 258,7 triệu BID và 200 triệu SHB dự kiến hết hạn chế chuyển nhượng tháng 3–4/2027.
+- **Định giá (báo cáo phân bổ 25/12):** CTG, VPB ~1 lần sổ sách, MBB ~1,1 lần, vùng thấp 5 năm. **TCBS xếp Ngân hàng vào nhóm nên nắm giữ (2026-12-25).**
+- Liên quan: [[invest/tickers/SHB|SHB]] · [[invest/tickers/VPB|VPB]] · [[invest/tickers/CTG|CTG]] · [[invest/tickers/VCB|VCB]] · [[invest/themes/mua-ban-sap-nhap|mua-ban-sap-nhap]] · [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]] (LPB, MBB, TCB, NVB, BID chưa có file ticker)
+- Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf) · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

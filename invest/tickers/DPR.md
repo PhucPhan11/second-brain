@@ -20,3 +20,12 @@ Trồng và chế biến mủ cao su; có thu nhập từ đất KCN. File ghi d
 - Nguồn: [Báo cáo TCBS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261207_Hang_hoa_Cap_nhat_gia_hang_hoa_thang_11_2026_va_tac_dong_DN_niem_yet.pdf) · bản tin TCBS 07/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Tín chỉ carbon: cơ hội dài hạn (báo cáo TCBS)
+- **TCBS: PHR, DPR, DRI "cơ hội dài hạn, mức độ thấp hơn" (2026-12-24);** không phải khuyến nghị mua/bán.
+- DPR có chứng chỉ rừng VFCS/PEFC, đã kiểm kê khí nhà kính theo ISO 14064-1. Chưa ghi nhận kế hoạch bán tín chỉ cụ thể; lợi ích gần hơn là bán mủ đạt quy định chống phá rừng của EU (EUDR).
+- Chuyển đất cao su sang khu công nghiệp làm giảm diện tích cho dự án carbon.
+- Chi tiết: [[invest/themes/thi-truong-carbon|thi-truong-carbon]]
+- Nguồn: [Báo cáo TCBS thị trường carbon](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_Thi_truong_carbon_Nghi_dinh_412_va_doanh_nghiep_niem_yet.pdf)
+
+**Quyết định của mình:**

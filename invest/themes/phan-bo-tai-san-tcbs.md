@@ -123,3 +123,23 @@ Các bản 23/10 và 30/10 chưa fetch (xem [[invest/reports/index|reports/index
 - Nguồn: [Báo cáo TCBS 18/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: 70–80% cổ phiếu / 20–30% tiền mặt
+- **TCBS: duy trì tỷ trọng cổ phiếu 70–80% (2026-12-25);** "không nên hoảng loạn bán tháo", gia tăng nắm giữ bluechip định giá hấp dẫn. Báo cáo ghi chỉ để tham khảo, không phải khuyến nghị mua/bán cụ thể.
+- VN-Index 1.573,14 (−4,27% tuần), RSI(14) 25,2; thủng đáy cuối tháng 11, thấp nhất khoảng 17 tháng, dưới MA20, MA50, MA200.
+- **Ủng hộ:** tín dụng +15,5% đến 21/12, vượt mục tiêu 15%; tỷ giá trung tâm lùi về 25.701; chứng khoán Mỹ tăng tuần thứ hai (S&P 500 +1,8%).
+- **Cảnh báo:** bán tháo lan rộng, áp lực giải chấp; UST 10 năm 5,03%; giá dầu biến động mạnh.
+- **Kịch bản 1–3 tuần:**
+
+  | Kịch bản | Xác suất | VN-Index |
+  |---|---|---|
+  | Tăng | 30% | 1.600–1.640 |
+  | Đi ngang | 45% | 1.530–1.600 |
+  | Giảm | 25% | 1.480–1.530 |
+
+- So với 18/12: xác suất giữ nguyên, cả ba vùng điểm hạ xuống. VN-Index kết thúc tuần dưới vùng kịch bản Giảm của báo cáo 18/12 (1.580–1.620), trong khi tỷ trọng khuyến nghị không đổi.
+- **Nhóm ngành nên nắm giữ:** Ngân hàng (CTG, VPB, MBB), Xây dựng & vật liệu (HPG, DPG, CTD), Bán lẻ (MWG, MSN, FRT). → [[invest/tickers/CTG|CTG]] · [[invest/tickers/VPB|VPB]] · [[invest/tickers/HPG|HPG]] · [[invest/tickers/CTD|CTD]] · [[invest/tickers/MWG|MWG]] · [[invest/tickers/MSN|MSN]]
+- **Nên tránh:** BĐS vay nợ lớn (PDR, NVL), Phân bón (DPM, DCM); không đổi so với 18/12. → [[invest/tickers/DPM|DPM]] · [[invest/tickers/DCM|DCM]] · [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]] · [[invest/themes/nganh-hoa-chat|nganh-hoa-chat]]
+- Nguồn: [Báo cáo TCBS 25/12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

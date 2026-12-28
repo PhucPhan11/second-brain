@@ -124,3 +124,13 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: bản tin TCBS 18/12, 21/12, 22/12, 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: Dầu và vàng 24–25/12 (TCBS)
+- **Brent (USD/thùng):** 93,90 (22/12) → 90,65 (23/12, −3,46%) → ~88 (24/12, báo cáo phân bổ), khi Mỹ chưa có kế hoạch tấn công Iran.
+- **Vàng COMEX tháng 2/2027:** quanh 3.620 USD/oz (23/12).
+- **SJC (triệu đ/lượng):** 131,5–135,5 (24/12, +1 triệu), đi ngang 25/12.
+- **Urê:** thấp hơn nhiều so với đỉnh tháng 4–5; DPM, DCM giảm hơn 8% trong tuần, thấp nhất từ tháng 4/2025 (báo cáo phân bổ). → [[invest/tickers/DPM|DPM]] · [[invest/tickers/DCM|DCM]]
+- Liên quan: [[invest/themes/nganh-dau-khi|nganh-dau-khi]] · [[invest/themes/nganh-hoa-chat|nganh-hoa-chat]] · [[invest/daily/2026/12/2026-12-24|2026-12-24]]
+- Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

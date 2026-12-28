@@ -21,3 +21,14 @@ Thép (HRC, thép xây dựng, ống thép), có mảng bất động sản. Fil
 - Nguồn: bản tin TCBS 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Phát thải vượt hạn ngạch carbon 2025 (báo cáo TCBS)
+- **TCBS: "bất lợi tiềm tàng" từ thị trường carbon (2026-12-24);** không phải khuyến nghị mua/bán.
+- Hạn ngạch 2025 15,7 triệu tấn, phát thải trực tiếp công bố 22,5 triệu tấn: thiếu 6,82 triệu tấn (~43%). Hạn ngạch 2026 tăng lên 18,3 triệu tấn. Đây là đối chiếu sơ bộ, chưa phải mức chính thức.
+- Mỗi 1 triệu tấn thiếu ≈ 133,6 tỷ đồng, ~0,7% LNTT 2025, vẫn hấp thụ được ở giá hiện tại. Nghĩa vụ nộp trả tính gộp 2025–2026, hạn cuối 2027.
+- **Rủi ro** tăng khi Dung Quất 2 chạy đủ công suất. CBAM chưa đáng kể: xuất sang châu Âu ~6% lượng xuất khẩu.
+- Chủ tịch HPG: hướng tới phát thải dưới hạn ngạch và có thể bán phần dư.
+- Chi tiết: [[invest/themes/thi-truong-carbon|thi-truong-carbon]]
+- Nguồn: [Báo cáo TCBS thị trường carbon](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_Thi_truong_carbon_Nghi_dinh_412_va_doanh_nghiep_niem_yet.pdf)
+
+**Quyết định của mình:**

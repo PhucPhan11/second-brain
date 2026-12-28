@@ -93,3 +93,11 @@ Chủ đề ngành: thượng nguồn – dịch vụ dầu khí (PVS, PVD, PVT)
 - Nguồn: bản tin TCBS 21/12 và 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Giá xăng dầu tăng; BSR gia hạn hợp đồng dầu thô
+- Từ 15h00 24/12: xăng E10 RON 95-III +587 đ lên 18.631 đ/lít; dầu diesel +169 đ lên 22.357 đ/lít.
+- BSR gia hạn hợp đồng nguyên tắc mua dầu thô Tê Giác Trắng với PVOIL cho T1–6/2027, tạm tính 167,5 triệu USD. → [[invest/tickers/BSR|BSR]]
+- Brent −3,46% xuống 90,65 USD/thùng (23/12) khi căng thẳng Mỹ – Iran bớt; ~88 USD ngày 24/12 (báo cáo phân bổ 25/12). → [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: bản tin TCBS 24/12/2026 · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

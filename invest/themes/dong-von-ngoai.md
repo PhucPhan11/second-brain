@@ -163,3 +163,13 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin TCBS 17–23/12/2026 · [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: Khối ngoại 24–25/12 (TCBS)
+- 24/12 ([[invest/daily/2026/12/2026-12-24|2026-12-24]]): mua ròng **+157,6 tỷ**; mua HPG, FPT, MBB, MSN; bán TCX, SHB, VPB, VIB. Luỹ kế −140.145,7 tỷ.
+- 25/12: bán ròng **~−499 tỷ** (email ghi "khoảng"); bán VIC, MBB, MSB; mua FPT, CTG, STB. Email không nêu luỹ kế.
+- **Vốn M&A khác dòng tiền trên sàn (báo cáo M&A TCBS):** 11T/2026 khối ngoại đăng ký góp vốn, mua cổ phần 8,44 tỷ USD (+38,0%), trong khi trên sàn bán ròng hơn 5 tỷ USD đến giữa tháng 12.
+- FTSE đưa Việt Nam vào nhóm mới nổi thứ cấp từ 21/9/2026, theo bốn đợt đến 9/2027; VN-Index −10,8% từ 21/9 đến 23/12.
+- Liên quan: [[invest/tickers/HPG|HPG]] · [[invest/tickers/FPT|FPT]] · [[invest/tickers/MSN|MSN]] · [[invest/tickers/SHB|SHB]] · [[invest/tickers/VPB|VPB]] · [[invest/tickers/VIC|VIC]] · [[invest/tickers/CTG|CTG]] · [[invest/themes/mua-ban-sap-nhap|mua-ban-sap-nhap]]
+- Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf)
+
+**Quyết định của mình:**

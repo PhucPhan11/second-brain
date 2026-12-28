@@ -42,3 +42,12 @@ Công ty chứng khoán lớn. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 17/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Điểm hoà vốn mảng môi giới (báo cáo TCBS)
+- **TCBS: mảng môi giới toàn ngành "Tiêu cực" (2026-12-24);** không có khuyến nghị riêng cho SSI.
+- SSI thuộc nhóm **vẫn có lãi gộp** ở mức giao dịch hiện tại: lãi gộp/doanh thu môi giới 29,4% (12 tháng đến Q3/2026); tỷ trọng doanh thu môi giới trong ngành 11,7%.
+- Mức hoà vốn ước tính 13,3 → 13,5 nghìn tỷ/phiên (+0,2) sau một năm; phí thu trên 10.000 đ khách hàng giao dịch 15,3 → 14,4 đ. Chưa tính chi phí quản lý; TCBS lưu ý không dùng để so sánh giữa các công ty.
+- Chi tiết: [[invest/themes/nganh-chung-khoan|nganh-chung-khoan]]
+- Nguồn: [Báo cáo TCBS điểm hoà vốn môi giới](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Thanh_Khoan_Hoa_Von_Moi_Gioi_Chung_Khoan_VN.pdf)
+
+**Quyết định của mình:**

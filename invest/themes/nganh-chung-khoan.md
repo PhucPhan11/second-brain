@@ -139,3 +139,22 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: bản tin TCBS 22/12 và 23/12/2026 · [Báo cáo phân bổ 18/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261218_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Điểm hoà vốn mảng môi giới ~16,3 nghìn tỷ/phiên (TCBS)
+- **TCBS: đánh giá mảng môi giới "Tiêu cực" (2026-12-24).** Phí chỉ vừa đủ bù chi phí; lợi nhuận ngành dựa vào cho vay ký quỹ và tự doanh. Không có khuyến nghị mua/bán mã cụ thể.
+- **Mức hoà vốn (GTGD ba sàn, gồm thoả thuận):** 8,9 nghìn tỷ/phiên (2023) → 11,3 (2024) → 13,5 (2025) → 16,2 (12 tháng đến Q3/2026); riêng Q3/2026 16,3. Nguyên nhân chính: chi phí cố định 692 → 916 tỷ/quý.
+- **Thực tế:** Q4/2026 đến 23/12 đạt 16,3; 17 phiên tháng 12 chỉ 15,0, thấp hơn ngưỡng. Lãi gộp/doanh thu môi giới Q3/2026 4,5%.
+- **20 công ty có doanh thu môi giới lớn nhất:**
+  - Đang lỗ (10): HCM, VCBS, ACBS, BSI, Maybank, SHS, Mirae Asset, VPX, DSE, LPBank.
+  - Sát ngưỡng (3): MBS, VDS, BVS.
+  - Vẫn có lãi gộp (7): TCX, VIX, KIS, VND, VCI, SSI, VCK.
+- **Kịch bản 2027 (lãi gộp môi giới toàn ngành):** 12 nghìn tỷ/phiên → −237 tỷ/quý; 16 → −10; 20 → +217; 25 → +500.
+- Lãi cho vay ký quỹ và ứng trước 12 tháng 46.883 tỷ, gấp 2,8 lần doanh thu môi giới. TCBS đánh giá cao công ty mạnh về ký quỹ và tư vấn, bảo lãnh phát hành.
+- **Hạn chế:** ước tính bằng hồi quy, chưa gồm chi phí quản lý; TCBS lưu ý không dùng để so sánh giữa các công ty.
+- Ghi chú khi ingest (không có trong báo cáo): TCX là mã của chính TCBS, nên đọc nhận định về TCX với lưu ý này.
+- **HDX:** hơn 1,2 tỷ cp Chứng khoán HD giao dịch phiên đầu trên HoSE 31/12/2026, giá tham chiếu 38.900 đ, vốn hoá ~47.375 tỷ, biên độ ±20%.
+- 25/12 ([[invest/daily/2026/12/2026-12-25|2026-12-25]]): 299 cổ phiếu HNX giao dịch trên HoSE từ 28/12, biên độ ±7%, tính vào VN-Index ngay từ phiên này.
+- Liên quan: [[invest/tickers/SSI|SSI]] · [[invest/tickers/VND|VND]]
+- Nguồn: [Báo cáo TCBS điểm hoà vốn môi giới](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Thanh_Khoan_Hoa_Von_Moi_Gioi_Chung_Khoan_VN.pdf) · bản tin TCBS 24/12 và 25/12/2026
+
+**Quyết định của mình:**

@@ -53,3 +53,13 @@ Tập đoàn tiêu dùng – bán lẻ (hàng tiêu dùng, bán lẻ, thịt ch�
 - Nguồn: [1-click MSN](https://static.tcbs.com.vn/oneclick/MSN.pdf) · bản tin TCBS 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Elmet mua 4,99% MSR, tiền về Masan (báo cáo M&A TCBS)
+- **TCBS: báo cáo M&A không đưa ra khuyến nghị mua/bán (2026-12-24).**
+- Elmet (Mỹ) mua 4,99% Masan High-Tech Materials (MSR), ~3.240 tỷ (125 triệu USD), hoàn tất 10/2026. Tiền thuộc về Masan, MSR không có thêm vốn.
+- Kèm hợp đồng cung ứng ~1.250 tấn WO₃/năm trong hơn 8 năm. MSR 9T/2026 LNST 4.350 tỷ (cùng kỳ lỗ 211 tỷ). Cần theo dõi giá vonfram.
+- MSR chuyển sang giao dịch tại HOSE từ 28/12/2026.
+- Chi tiết: [[invest/themes/mua-ban-sap-nhap|mua-ban-sap-nhap]]
+- Nguồn: [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf)
+
+**Quyết định của mình:**

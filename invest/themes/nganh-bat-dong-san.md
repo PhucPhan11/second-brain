@@ -163,3 +163,15 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: bản tin TCBS 22/12 và 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: NLG gặp gỡ doanh nghiệp; áp lực vốn NVL, PDR
+- **NLG:** bán hàng 2026 chậm, vẫn đạt kế hoạch nhờ backlog và bán 16 ha đất Waterpoint; kỳ vọng 2027 đỡ hơn khi lãi suất vay mua nhà giảm; ưu tiên phân khúc giá vừa phải. Báo cáo ghi không phải khuyến nghị đầu tư (2026-12-25). → [[invest/tickers/NLG|NLG]]
+- **TCBS: nên tránh BĐS vay nợ lớn (PDR, NVL) (2026-12-25):**
+  - NVL: hạn nộp tiền mua hơn 800 triệu cp chào bán thêm là 28/12, thị giá 9.140 đ thấp hơn giá chào bán 10.000 đ.
+  - PDR: dự kiến xong trước 31/12 thương vụ ~3.000 tỷ mua lại chủ dự án Edenia Hồ Tràm, chưa công bố nguồn tiền; giá thấp nhất từ tháng 3/2023. Nợ vay ~13.600 tỷ, gấp 2,5 lần đầu năm (báo cáo M&A).
+- 24/12 ([[invest/daily/2026/12/2026-12-24|2026-12-24]]): VHM dự kiến chào bán thêm tối đa 3.000 tỷ trái phiếu để cơ cấu nợ. → [[invest/tickers/VHM|VHM]]
+- Lãi suất vay BĐS ~12–14%/năm (JLL, trích trong báo cáo M&A TCBS), cản trở các thương vụ BĐS.
+- Liên quan: [[invest/themes/phan-bo-tai-san-tcbs|phan-bo-tai-san-tcbs]] · [[invest/themes/mua-ban-sap-nhap|mua-ban-sap-nhap]] · [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]] (NVL, PDR chưa có file ticker)
+- Nguồn: [Báo cáo TCBS NLG](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_NLG_Cap_nhat_gap_go_doanh_nghiep.pdf) · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf) · [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf) · bản tin TCBS 24/12 và 25/12/2026
+
+**Quyết định của mình:**

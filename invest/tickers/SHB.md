@@ -60,3 +60,16 @@ Ngân hàng thương mại tư nhân. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Niêm yết bổ sung 528,6 triệu cp; SHB trong báo cáo M&A (TCBS)
+- **TCBS: báo cáo M&A không đưa ra khuyến nghị mua/bán (2026-12-24).**
+- **Niêm yết bổ sung 528,6 triệu cp,** tổng hơn 5,32 tỷ cp:
+  - 434,3 triệu cp (chào bán cho cổ đông hiện hữu) giao dịch từ 30/12/2026.
+  - 25,1 triệu cp từ 01/6/2027; 69,2 triệu cp phát hành cho người lao động từ 26/11/2027.
+- **Phát hành riêng lẻ:** các quỹ mua giá 16.850 đ, thị giá 10.400 đ (23/12), lỗ tạm tính 38%. 200 triệu cp dự kiến hết hạn chế chuyển nhượng tháng 3–4/2027 (TCBS ước tính).
+- **Bán 50% còn lại của SHBFinance cho Krungsri:** nhận đủ tiền 15/10/2026, dự kiến ghi lãi Q4. Đây là lãi một lần, nên tách ra khi tính P/E.
+- 9T/2026: LNST 11.447 tỷ (+17,4%). Cổ tức tiền mặt 6%, chốt quyền 30/12/2026.
+- Chi tiết: [[invest/themes/mua-ban-sap-nhap|mua-ban-sap-nhap]] · [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf) · bản tin TCBS 24/12/2026
+
+**Quyết định của mình:**

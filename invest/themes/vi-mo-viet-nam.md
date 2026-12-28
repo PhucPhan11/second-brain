@@ -253,3 +253,12 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin TCBS 21/12, 22/12, 23/12/2026 · [Báo cáo TCBS ngành Bán lẻ](https://www.tcbs.com.vn/wp-content/uploads/2026/12/21122026_Bao-cao-nganh-Ban-le-Truoc-them-KQKD-Q4_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: Tỷ giá hạ nhiệt; xuất nhập khẩu 2026 ước 1.255 tỷ USD
+- **Tỷ giá trung tâm:** 25.713 (24/12, −6 đ) → 25.701 (25/12, −12 đ), thấp hơn 25.725 ngày 18/12. Ngân hàng hạ giá USD 70–100 đ trong tuần.
+- 24/12 ([[invest/daily/2026/12/2026-12-24|2026-12-24]]): xuất nhập khẩu 2026 ước ~1.255 tỷ USD (+34,9%); nếu tăng 15%, 2027 có thể ~1.450 tỷ USD.
+- 24/12: Nghị định 448/2026/NĐ-CP: thuế nhập khẩu 0% cho 38 nhóm linh kiện xe máy điện xuất khẩu, 01/02/2027–31/12/2029.
+- **Mỹ:** PCE lõi tháng 11 +3,4%, cao nhất ba năm; UST 10 năm 5,03% (24/12). TCBS: thị trường kỳ vọng Fed tăng lãi suất thêm ít nhất hai lần trong 2027. Mỹ gia hạn đình chiến thương mại với Trung Quốc đến 10/7/2027.
+- Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
+
+**Quyết định của mình:**

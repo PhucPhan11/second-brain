@@ -31,3 +31,13 @@ Ngân hàng tư nhân, tăng trưởng tín dụng cao. File ghi dồn, mới nh
 - Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Kế hoạch phát hành cho nhà đầu tư nước ngoài (báo cáo M&A TCBS)
+- **TCBS: báo cáo M&A không đưa ra khuyến nghị mua/bán (2026-12-24).**
+- Dự kiến phát hành 624 triệu cp cho một nhà đầu tư nước ngoài, giá chưa thống nhất. Báo chí đưa tin SMBC muốn nâng sở hữu, **chưa được các bên xác nhận**.
+- Nếu đối tác mua trên sàn thay vì mua cổ phiếu phát hành mới, ngân hàng không có thêm vốn.
+- 9T/2026: LNST 23.968 tỷ (+47,6%). Giá −17,8% từ ngày có tin 25/9 đến 23/12.
+- Chi tiết: [[invest/themes/mua-ban-sap-nhap|mua-ban-sap-nhap]] · [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf)
+
+**Quyết định của mình:**

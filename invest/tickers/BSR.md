@@ -29,3 +29,10 @@ Lọc dầu Dung Quất. File ghi dồn, mới nhất ở dưới.
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.7)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Gia hạn hợp đồng mua dầu thô Tê Giác Trắng
+- HĐQT duyệt kết quả đàm phán gia hạn hợp đồng nguyên tắc mua dầu thô Tê Giác Trắng với PVOIL cho T1–6/2027, tạm tính 167,5 triệu USD.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: bản tin TCBS 24/12/2026
+
+**Quyết định của mình:**

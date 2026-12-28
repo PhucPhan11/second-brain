@@ -62,3 +62,9 @@ Theo dõi phát hành, lãi suất, đáo hạn trái phiếu doanh nghiệp và
 - Nguồn: bản tin TCBS 22/12 và 23/12/2026 · [Báo cáo TCBS chu kỳ BĐS](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261216_BDS_Bao_cao_chuyen_de_chu_ky_BDS_Viet_Nam_tam_thoi_hay_cau_truc.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: VHM dự kiến chào bán thêm 3.000 tỷ
+- VHM: chào bán riêng lẻ trong năm 2026 tối đa 3.000 tỷ, kỳ hạn tối đa 36 tháng, không chuyển đổi, có tài sản bảo đảm, lãi suất kết hợp cố định và thả nổi; để cơ cấu lại nợ. Trước đó đã phát hành xong 9.000 tỷ ngày 16/12. → [[invest/tickers/VHM|VHM]]
+- Nguồn: bản tin TCBS 24/12/2026
+
+**Quyết định của mình:**

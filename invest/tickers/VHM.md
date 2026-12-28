@@ -89,3 +89,10 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: bản tin TCBS 22/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Kế hoạch chào bán thêm 3.000 tỷ trái phiếu
+- HĐQT duyệt chào bán riêng lẻ trong năm 2026 tối đa 3.000 tỷ mệnh giá: kỳ hạn tối đa 36 tháng, không chuyển đổi, có tài sản bảo đảm, lãi suất kết hợp cố định và thả nổi; để cơ cấu lại nợ.
+- Chi tiết: [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]]
+- Nguồn: bản tin TCBS 24/12/2026
+
+**Quyết định của mình:**

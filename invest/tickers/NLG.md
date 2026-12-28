@@ -34,3 +34,24 @@ Bất động sản nhà ở. File ghi dồn, mới nhất ở dưới.
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.2)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Chủ tịch và Quyền TGĐ đăng ký mua cổ phiếu
+- Ông Nguyễn Xuân Quang (Chủ tịch HĐQT) đăng ký mua 1 triệu cp từ 29/12/2026 đến 27/01/2027, nâng nắm giữ từ 38,15 triệu cp (7,86%) lên 39,15 triệu cp (8,07%) nếu hoàn tất.
+- Bà Nguyễn Thanh Hương (Quyền Tổng Giám đốc) đăng ký mua 250.000 cp trong cùng thời gian.
+- Nguồn: bản tin TCBS 24/12/2026
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: Báo cáo gặp gỡ doanh nghiệp (TCBS, đề ngày 24/12)
+- **TCBS: báo cáo ghi "không phải khuyến nghị đầu tư" (2026-12-25).**
+- **Bán hàng 2026 chậm lại;** doanh nghiệp kỳ vọng 2027 đỡ hơn khi ngân hàng tài trợ người mua nhà có tín hiệu giảm lãi suất. NLG ưu tiên phát triển trước phân khúc giá vừa phải.
+- **Kế hoạch 2026 vẫn đạt** nhờ backlog và doanh thu một lần từ bán đất trường học tại Waterpoint.
+- **Dự án:**
+  - Mizuki (TP.HCM): Trellia Cove tháp T1, T2 hấp thụ hơn 70%, đang mở bán T3; đã cất nóc, dự kiến bàn giao Q4/2027, là nguồn doanh thu 2027.
+  - Waterpoint (Long An): bán 16 ha đất thương mại cho Nguyễn Hoàng (Q4/2026); đang mở bán Nagomi, Solaria Rise. Giai đoạn 2 (190 ha) đã đóng xong tiền sử dụng đất bổ sung, bán một phần cho đối tác Nhật Bản trong Q4/2027.
+  - Quỹ đất mới 3 ha tại Hạ Long, sẽ sớm công bố.
+- Giá 18.250 đ (24/12); vốn hoá 8.853 tỷ; P/E 18,6; P/B 0,7; BVPS 26.182 đ.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS NLG](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_NLG_Cap_nhat_gap_go_doanh_nghiep.pdf) · bản tin TCBS 25/12/2026
+
+**Quyết định của mình:**

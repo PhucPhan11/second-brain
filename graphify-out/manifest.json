@@ -102,10 +102,10 @@
     "semantic_hash": "11111ad7d765820193d83778a01c2c3f"
   },
   "invest/reports/index.md": {
-    "mtime": 1798094544.0928738,
-    "seen": 1798444223.1831698,
-    "ast_hash": "7fb86622dd706d49b167e02532f3c063",
-    "semantic_hash": "7fb86622dd706d49b167e02532f3c063"
+    "mtime": 1798448354.5499175,
+    "seen": 1798448684.3729653,
+    "ast_hash": "f794c5a47a30ffded6033dbe0ad1130b",
+    "semantic_hash": "f794c5a47a30ffded6033dbe0ad1130b"
   },
   "invest/themes/us-section-301.md": {
     "mtime": 1798094544.0624418,
@@ -126,10 +126,10 @@
     "semantic_hash": "e063d56411f19bff9867aaf2fbd8984c"
   },
   "invest/tickers/MSN.md": {
-    "mtime": 1798094544.0217443,
-    "seen": 1798444223.183403,
-    "ast_hash": "f2975a9af26f65e8bcd13659a90651e9",
-    "semantic_hash": "f2975a9af26f65e8bcd13659a90651e9"
+    "mtime": 1798448353.9979932,
+    "seen": 1798448684.3730202,
+    "ast_hash": "58c4e98a592a2e82c060c1d500eed034",
+    "semantic_hash": "58c4e98a592a2e82c060c1d500eed034"
   },
   "invest/tickers/VNM.md": {
     "mtime": 1797217110.1563573,
@@ -276,10 +276,10 @@
     "semantic_hash": "b375f46a3c798ae3d66e146ba56ad602"
   },
   "invest/themes/nganh-bat-dong-san.md": {
-    "mtime": 1798094544.0640478,
-    "seen": 1798444223.1831903,
-    "ast_hash": "07d8542121f76e47c2dd7fd1aa1c9a1e",
-    "semantic_hash": "07d8542121f76e47c2dd7fd1aa1c9a1e"
+    "mtime": 1798448354.2098088,
+    "seen": 1798448684.3729794,
+    "ast_hash": "4198ac095a355c17704e2be0aa027f10",
+    "semantic_hash": "4198ac095a355c17704e2be0aa027f10"
   },
   "invest/themes/nganh-cang-bien.md": {
     "mtime": 1798094544.0790815,
@@ -288,10 +288,10 @@
     "semantic_hash": "3d1ef3fec5f3ab28afa9272125fd65ba"
   },
   "invest/themes/nganh-chung-khoan.md": {
-    "mtime": 1798094544.065434,
-    "seen": 1798444223.1832047,
-    "ast_hash": "6fc648e72e38504377b9d2d4277367a6",
-    "semantic_hash": "6fc648e72e38504377b9d2d4277367a6"
+    "mtime": 1798448354.108008,
+    "seen": 1798448684.3729825,
+    "ast_hash": "48a5fb70985e5f968d68bc8309988e3a",
+    "semantic_hash": "48a5fb70985e5f968d68bc8309988e3a"
   },
   "invest/themes/nganh-hoa-chat.md": {
     "mtime": 1797219433.4838538,
@@ -300,16 +300,16 @@
     "semantic_hash": "7d3095b5b5c3de680ad8b689f63666cf"
   },
   "invest/themes/phan-bo-tai-san-tcbs.md": {
-    "mtime": 1798094544.0725636,
-    "seen": 1798444223.1832643,
-    "ast_hash": "d63a426538e581f60a0de0b0b9509ff5",
-    "semantic_hash": "d63a426538e581f60a0de0b0b9509ff5"
+    "mtime": 1798448354.3973367,
+    "seen": 1798448684.3729968,
+    "ast_hash": "efea3b996ee797990eaf2af3e2facb5c",
+    "semantic_hash": "efea3b996ee797990eaf2af3e2facb5c"
   },
   "invest/themes/thi-truong-trai-phieu.md": {
-    "mtime": 1798094544.0735588,
-    "seen": 1798444223.1832705,
-    "ast_hash": "dd87ae4d0a3be0430458a25af997cee1",
-    "semantic_hash": "dd87ae4d0a3be0430458a25af997cee1"
+    "mtime": 1798448354.2821338,
+    "seen": 1798448684.3730032,
+    "ast_hash": "b385427ab8b0dd40718daf281b8132e1",
+    "semantic_hash": "b385427ab8b0dd40718daf281b8132e1"
   },
   "invest/themes/thuong-mai-dien-tu-ban-le.md": {
     "mtime": 1798094544.0695028,
@@ -318,16 +318,16 @@
     "semantic_hash": "b3846092f81df643f132827fdcf7184a"
   },
   "invest/themes/vi-mo-viet-nam.md": {
-    "mtime": 1798094544.0624418,
-    "seen": 1798444223.1832907,
-    "ast_hash": "a471b7331ef05e540c2a4d06c710d3ad",
-    "semantic_hash": "a471b7331ef05e540c2a4d06c710d3ad"
+    "mtime": 1798448354.3398356,
+    "seen": 1798448684.3730059,
+    "ast_hash": "e0041e42d1b1873f718a30dbc2f096ba",
+    "semantic_hash": "e0041e42d1b1873f718a30dbc2f096ba"
   },
   "invest/tickers/BSR.md": {
-    "mtime": 1797404908.4781609,
-    "seen": 1797405312.3452647,
-    "ast_hash": "322cd70460bd5e6470e2dd6bd6a4210a",
-    "semantic_hash": "322cd70460bd5e6470e2dd6bd6a4210a"
+    "mtime": 1798448353.9236417,
+    "seen": 1798448684.3730118,
+    "ast_hash": "ef96a5c3223bb038a59a2d87cb4cde5f",
+    "semantic_hash": "ef96a5c3223bb038a59a2d87cb4cde5f"
   },
   "invest/tickers/DDV.md": {
     "mtime": 1796012516.1209495,
@@ -360,10 +360,10 @@
     "semantic_hash": "5916bdae2a8031d06f775cb58d9ff981"
   },
   "invest/tickers/DPR.md": {
-    "mtime": 1796877002.7679658,
-    "seen": 1796877415.7597508,
-    "ast_hash": "b0c1a18a80b1f955d53bae538fb44e5b",
-    "semantic_hash": "b0c1a18a80b1f955d53bae538fb44e5b"
+    "mtime": 1798448353.971355,
+    "seen": 1798448684.3730145,
+    "ast_hash": "b7d691cf3aa5ead69b85957be58fac59",
+    "semantic_hash": "b7d691cf3aa5ead69b85957be58fac59"
   },
   "invest/tickers/EIB.md": {
     "mtime": 1798094544.048483,
@@ -420,10 +420,10 @@
     "semantic_hash": "b5232ce9e4de708820aa7050b18507f5"
   },
   "invest/tickers/NLG.md": {
-    "mtime": 1797404908.4881058,
-    "seen": 1797405312.345304,
-    "ast_hash": "3bf8a2ad40a2077610f909dc2a6a7ebf",
-    "semantic_hash": "3bf8a2ad40a2077610f909dc2a6a7ebf"
+    "mtime": 1798448353.8322387,
+    "seen": 1798448684.3730235,
+    "ast_hash": "b3433399bf818aad6417d1a5120688e6",
+    "semantic_hash": "b3433399bf818aad6417d1a5120688e6"
   },
   "invest/tickers/OCB.md": {
     "mtime": 1798094544.0469644,
@@ -468,16 +468,16 @@
     "semantic_hash": "0bc873e780b908f75295218577491aba"
   },
   "invest/tickers/SHB.md": {
-    "mtime": 1798094544.045937,
-    "seen": 1798444223.1834483,
-    "ast_hash": "ea7cd4f117ebb1bb12cf9d274ce1ac28",
-    "semantic_hash": "ea7cd4f117ebb1bb12cf9d274ce1ac28"
+    "mtime": 1798448353.8930948,
+    "seen": 1798448684.3730295,
+    "ast_hash": "aeb7031290270f827168266a59846327",
+    "semantic_hash": "aeb7031290270f827168266a59846327"
   },
   "invest/tickers/SSI.md": {
-    "mtime": 1797480097.1961682,
-    "seen": 1797480421.4020429,
-    "ast_hash": "10360f64a2e2a0cafc16f5420677a421",
-    "semantic_hash": "10360f64a2e2a0cafc16f5420677a421"
+    "mtime": 1798448354.0528562,
+    "seen": 1798448684.373032,
+    "ast_hash": "96e3cb578cd4e27c26b2861846149a86",
+    "semantic_hash": "96e3cb578cd4e27c26b2861846149a86"
   },
   "invest/tickers/VEA.md": {
     "mtime": 1796953257.8066144,
@@ -486,10 +486,10 @@
     "semantic_hash": "8ee87cadf568c2f1b5474e3e259a450f"
   },
   "invest/tickers/VHM.md": {
-    "mtime": 1798094544.0506232,
-    "seen": 1798444223.1834657,
-    "ast_hash": "4866082d5cbd7e4353d5306552c9b2ab",
-    "semantic_hash": "4866082d5cbd7e4353d5306552c9b2ab"
+    "mtime": 1798448353.8632405,
+    "seen": 1798448684.3730347,
+    "ast_hash": "c6d9c1b6a768de2df94ccb9437376951",
+    "semantic_hash": "c6d9c1b6a768de2df94ccb9437376951"
   },
   "invest/tickers/VIC.md": {
     "mtime": 1797478276.9496448,
@@ -498,16 +498,16 @@
     "semantic_hash": "65fd2eb0cabfc9392dc0b3e21bc1868b"
   },
   "invest/tickers/VND.md": {
-    "mtime": 1798094544.0527425,
-    "seen": 1798444223.1834793,
-    "ast_hash": "50cf87268937c50a9eb860a11597960d",
-    "semantic_hash": "50cf87268937c50a9eb860a11597960d"
+    "mtime": 1798448354.079851,
+    "seen": 1798448684.3730378,
+    "ast_hash": "c58b0cc8a2eda0e618756f694f9613ef",
+    "semantic_hash": "c58b0cc8a2eda0e618756f694f9613ef"
   },
   "invest/tickers/VPB.md": {
-    "mtime": 1798094544.044417,
-    "seen": 1798444223.1834862,
-    "ast_hash": "7947daadc0adba472d5719805d83e37c",
-    "semantic_hash": "7947daadc0adba472d5719805d83e37c"
+    "mtime": 1798448354.0234406,
+    "seen": 1798448684.3730404,
+    "ast_hash": "e7daccb2bfeeb0d54484f8d35a67d0a0",
+    "semantic_hash": "e7daccb2bfeeb0d54484f8d35a67d0a0"
   },
   "invest/tickers/VSC.md": {
     "mtime": 1796953257.8117263,
@@ -546,10 +546,10 @@
     "semantic_hash": "51b2ab42bfad8dd42c0b14227c247a3e"
   },
   "invest/themes/dong-von-ngoai.md": {
-    "mtime": 1798094544.0612004,
-    "seen": 1798444223.1831772,
-    "ast_hash": "6f2e8da99892daabd8580baedf076d6f",
-    "semantic_hash": "6f2e8da99892daabd8580baedf076d6f"
+    "mtime": 1798448354.3077822,
+    "seen": 1798448684.3729692,
+    "ast_hash": "c804f4c3025c8879bcac163090ec4121",
+    "semantic_hash": "c804f4c3025c8879bcac163090ec4121"
   },
   "invest/themes/nganh-det-may.md": {
     "mtime": 1798094544.083729,
@@ -558,16 +558,16 @@
     "semantic_hash": "b91412a5a03045b22ad518c0a2998398"
   },
   "invest/themes/nganh-dien.md": {
-    "mtime": 1798094544.0715566,
-    "seen": 1798444223.1832247,
-    "ast_hash": "75786e02248f4e0b76047e43edac38f8",
-    "semantic_hash": "75786e02248f4e0b76047e43edac38f8"
+    "mtime": 1798448354.1582625,
+    "seen": 1798448684.3729882,
+    "ast_hash": "e069d55d873b1e483760105e465051f5",
+    "semantic_hash": "e069d55d873b1e483760105e465051f5"
   },
   "invest/themes/nganh-ngan-hang.md": {
-    "mtime": 1798094544.0669863,
-    "seen": 1798444223.1832507,
-    "ast_hash": "a11399669aa8a30bcd01427aeedda4e6",
-    "semantic_hash": "a11399669aa8a30bcd01427aeedda4e6"
+    "mtime": 1798448354.1324577,
+    "seen": 1798448684.3729937,
+    "ast_hash": "471544200f451065f44c948aa9720b4f",
+    "semantic_hash": "471544200f451065f44c948aa9720b4f"
   },
   "invest/tickers/BVH.md": {
     "mtime": 1796290425.0420043,
@@ -708,16 +708,16 @@
     "semantic_hash": "6f88e7b5f85fd403f24b579c2ba1b4ec"
   },
   "invest/themes/gia-hang-hoa.md": {
-    "mtime": 1798094544.0684783,
-    "seen": 1798444223.1831837,
-    "ast_hash": "36586227fb537e4a2acd205418817bdb",
-    "semantic_hash": "36586227fb537e4a2acd205418817bdb"
+    "mtime": 1798448354.3675356,
+    "seen": 1798448684.3729725,
+    "ast_hash": "15b0637165842a386abee77e94944b9d",
+    "semantic_hash": "15b0637165842a386abee77e94944b9d"
   },
   "invest/themes/nganh-dau-khi.md": {
-    "mtime": 1798094544.0679529,
-    "seen": 1798444223.1832113,
-    "ast_hash": "4f0e01c158999067fece1bd7af64177e",
-    "semantic_hash": "4f0e01c158999067fece1bd7af64177e"
+    "mtime": 1798448354.2373457,
+    "seen": 1798448684.3729854,
+    "ast_hash": "92e0d1f6b649d751a13a7c8e9cd22a21",
+    "semantic_hash": "92e0d1f6b649d751a13a7c8e9cd22a21"
   },
   "invest/tickers/BMP.md": {
     "mtime": 1796876793.133098,
@@ -798,10 +798,10 @@
     "semantic_hash": "197d159b27c9625350d5de7c905fda66"
   },
   "invest/themes/nganh-khu-cong-nghiep.md": {
-    "mtime": 1798094544.0816326,
-    "seen": 1798444223.183244,
-    "ast_hash": "73ce9cfc655ce6e7255efd07450d1296",
-    "semantic_hash": "73ce9cfc655ce6e7255efd07450d1296"
+    "mtime": 1798448354.187082,
+    "seen": 1798448684.372991,
+    "ast_hash": "a345f2247241c75dcc27a5392a46009c",
+    "semantic_hash": "a345f2247241c75dcc27a5392a46009c"
   },
   "invest/tickers/DCM.md": {
     "mtime": 1797219433.463739,
@@ -912,10 +912,10 @@
     "semantic_hash": "9bc826080c2e763c0a0143fa5004a5f0"
   },
   "invest/tickers/HPG.md": {
-    "mtime": 1798094544.016927,
-    "seen": 1798444223.1833823,
-    "ast_hash": "4d0fd0db56cd23ad58832853bbb81379",
-    "semantic_hash": "4d0fd0db56cd23ad58832853bbb81379"
+    "mtime": 1798448353.9463513,
+    "seen": 1798448684.3730173,
+    "ast_hash": "666027da880a13efc9d463e9948a7993",
+    "semantic_hash": "666027da880a13efc9d463e9948a7993"
   },
   "invest/tickers/REE.md": {
     "mtime": 1798094544.0195024,
@@ -928,5 +928,41 @@
     "seen": 1798445775.0063016,
     "ast_hash": "6233494f86a545a09357a9ee989cca7b",
     "semantic_hash": "6233494f86a545a09357a9ee989cca7b"
+  },
+  "invest/daily/2026/12/2026-12-24.md": {
+    "mtime": 1798448353.721421,
+    "seen": 1798448684.3729548,
+    "ast_hash": "f1d87cfaf3b6c0dfbcfad96e3e8c953e",
+    "semantic_hash": "f1d87cfaf3b6c0dfbcfad96e3e8c953e"
+  },
+  "invest/daily/2026/12/2026-12-25.md": {
+    "mtime": 1798448353.739745,
+    "seen": 1798448684.3729608,
+    "ast_hash": "3aa24087adabd023885d508578578e4c",
+    "semantic_hash": "3aa24087adabd023885d508578578e4c"
+  },
+  "invest/themes/mua-ban-sap-nhap.md": {
+    "mtime": 1798448354.0813632,
+    "seen": 1798448684.3729756,
+    "ast_hash": "848a0b4fca6cfd2264c0ed44e3a9636f",
+    "semantic_hash": "848a0b4fca6cfd2264c0ed44e3a9636f"
+  },
+  "invest/themes/thi-truong-carbon.md": {
+    "mtime": 1798448354.0823798,
+    "seen": 1798448684.3729997,
+    "ast_hash": "66cbad5c8a892440150aaa7dfafcf58e",
+    "semantic_hash": "66cbad5c8a892440150aaa7dfafcf58e"
+  },
+  "invest/tickers/BCM.md": {
+    "mtime": 1798448353.7771814,
+    "seen": 1798448684.3730087,
+    "ast_hash": "4bb864fe1a26e456fc7a80fd3200262c",
+    "semantic_hash": "4bb864fe1a26e456fc7a80fd3200262c"
+  },
+  "invest/tickers/POW.md": {
+    "mtime": 1798448353.774166,
+    "seen": 1798448684.3730266,
+    "ast_hash": "f9aae41983c9b3e6d5bac9d6af1f7d02",
+    "semantic_hash": "f9aae41983c9b3e6d5bac9d6af1f7d02"
   }
 }

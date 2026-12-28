@@ -98,3 +98,11 @@ Chủ đề ngành: nhóm phát điện niêm yết (nhiệt điện than, khí;
 - Nguồn: bản tin TCBS 21/12 và 22/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: 36 công trình lưới điện cấp bách; POW và điện LNG
+- **Lưới điện:** Thủ tướng duyệt 36 công trình cấp bách 2026–2030 (Quyết định 2581/QĐ-TTg, 24/12), tổng vốn sơ bộ hơn 142.800 tỷ; 16 công trình đã giao EVNNPT làm chủ đầu tư.
+- 24/12 ([[invest/daily/2026/12/2026-12-24|2026-12-24]]): **TCBS: Nắm giữ POW (2026-12-24).** Vingroup đề nghị cung cấp ~550 MW từ Nhơn Trạch 3 và 4 theo DPPA; DPPA chưa áp dụng cho điện LNG ở cấp trung ương, chờ nghị định sau khi Luật Điện lực sửa đổi có hiệu lực 01/6/2027. → [[invest/tickers/POW|POW]]
+- **Carbon:** POW và NT2 dư hạn ngạch 2025 lần lượt ~7% và ~17%; hạn ngạch 2026 tăng 9,6%. Về dài hạn chi phí carbon có thể gây áp lực giá điện. → [[invest/themes/thi-truong-carbon|thi-truong-carbon]]
+- Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo TCBS thị trường carbon](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_Thi_truong_carbon_Nghi_dinh_412_va_doanh_nghiep_niem_yet.pdf)
+
+**Quyết định của mình:**

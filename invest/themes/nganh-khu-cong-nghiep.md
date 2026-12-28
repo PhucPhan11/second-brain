@@ -65,3 +65,11 @@ Chủ đề bất động sản khu công nghiệp (KCN): FDI, nhu cầu thuê �
 - Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf) · bản tin TCBS 18/12 và 21/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-25|2026-12-25]]: TCBS: Chờ mua BCM
+- **TCBS: Chờ mua BCM (2026-12-25).** Giá giảm ~24% trong một tháng, P/B 1,27x so với trung bình 3 năm 3,1x; kế hoạch giảm sở hữu Nhà nước từ 95,44% xuống 65% chưa được duyệt.
+- Tháng 12, BCM góp gần 1.600 tỷ vào VSIP, VSIP Khánh Hoà, KCN Vĩnh Lập và cao tốc TP.HCM – Thủ Dầu Một – Chơn Thành.
+- Từ ngày này BCM có file ticker riêng. → [[invest/tickers/BCM|BCM]]
+- Nguồn: bản tin TCBS 25/12/2026
+
+**Quyết định của mình:**
