@@ -53,6 +53,17 @@ Quy ước:
 - Email TCBS thô để ở `inbox/tcbs/`, không commit (`.gitignore`: `inbox/**/*.eml`).
 - Ảnh MBS thô ở `inbox/mbs/` và `inbox/_processed/mbs/` cũng không commit (`.gitignore`: `inbox/**/*.jpg`, `*.jpeg`, `*.png`); PDF thô trong inbox cũng vậy (`inbox/**/*.pdf`); chỉ commit kiến thức đã xử lý trong `invest/`.
 
+### Đầu ra của invest/ là dữ liệu đầu vào cho investary
+
+Note trong `invest/` là nguồn dữ liệu cho dự án [investary](https://github.com/PhucPhan11/investary) (tính năng "Personal notes"; bản local ở `../investary`). Đổi cấu trúc thư mục, tên file hay định dạng heading ở đây có thể làm hỏng việc import bên đó.
+
+- Investary chỉ lấy `daily/**/*.md`, `tickers/*.md`, `themes/*.md`. **Không** lấy `outlook/`, `reports/`, `data/`.
+- Định dạng cần giữ:
+  - `daily/`: tên file `YYYY-MM-DD.md`, frontmatter có `date:`, mỗi mục là một heading `##`.
+  - `tickers/`: tên file là mã cổ phiếu; `tickers/` và `themes/`: mỗi lần ghi là một heading `###` có ngày `YYYY-MM-DD`. Heading không có ngày vẫn được import nhưng mục đó không có ngày.
+- Cập nhật sang investary (chạy trong repo investary): `node scripts/import-notes.mjs <đường dẫn second-brain>/invest` để xem trước, thêm `--yes` để copy, rồi bấm **Sync notes** trên trang Notes. File bị xoá ở đây cũng bị xoá bên đó.
+- Chi tiết: `docs/phase-6-milestone-3.md` trong repo investary.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
