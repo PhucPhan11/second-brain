@@ -173,3 +173,13 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Tuần 21–25/12: khối ngoại bán ròng 913 tỷ, thấp nhất 7 tuần (MBS)
+- **Tuần:** bán ròng 913 tỷ. Cộng số HoSE từng phiên trong market-daily.csv ra khoảng −976 tỷ; hai nguồn có thể khác phạm vi sàn.
+- **Mua ròng:** FPT +315 tỷ, VHM +177, CTG +104. **Bán ròng:** VJC −550, VIC −445, HDB −298.
+- **Luỹ kế 2026:** −137.717 tỷ (~5,3 tỷ USD), đã vượt cả năm 2025 (−135.329 tỷ). TCBS ghi −140.145,7 tỷ đến 24/12 ([[invest/daily/2026/12/2026-12-24|2026-12-24]]); hai nguồn chênh nhau, giữ cả hai.
+- **Tự doanh CTCK:** mua FRT +281 tỷ, TCB +234, MCH +201; bán STB −117, HPG −69, VPB −58.
+- Liên quan: [[invest/tickers/FPT|FPT]] · [[invest/tickers/VHM|VHM]] · [[invest/tickers/CTG|CTG]] · [[invest/tickers/VJC|VJC]] · [[invest/tickers/VIC|VIC]] · [[invest/tickers/TCB|TCB]] · [[invest/tickers/STB|STB]] · [[invest/tickers/HPG|HPG]] · [[invest/tickers/VPB|VPB]] (HDB, FRT, MCH chưa có file ticker)
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

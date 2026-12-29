@@ -17,3 +17,18 @@ Công nghệ thông tin, viễn thông, giáo dục; mở rộng sang bán dẫn
 - Nguồn: bản tin TCBS 22/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Giá mục tiêu 77.000 đ trong danh mục tiêu biểu tháng 12 (MBS)
+- **MBS: giá mục tiêu 77.000 đ (2026-12-28)**, trong "Danh mục cổ phiếu tiêu biểu" tháng 12; báo cáo không ghi xếp hạng Mua/Bán.
+- **Tiềm năng tăng giá:** MBS ghi 72,6%. Giá 25/12 là 47.100 đ, tính lại ~63,5%.
+- **Dự phóng MBS 2026:** lợi nhuận +14,0%; P/E 7,0; P/B 1,7.
+- **Luận điểm:**
+  - Backlog 2026 ước tăng khoảng 17%, hàm ý tăng trưởng chậm lại trong Q4; năm 2027 dự kiến tăng 15–20%.
+  - Hợp đồng ký mới chuyển thành doanh thu 94%, độ trễ chỉ khoảng 1–2 tháng.
+  - 12 tháng tới tập trung chuyển đổi mô hình kinh doanh; nếu thành công, tác động rõ hơn từ 2028.
+  - MBS xem P/E dự phóng 7,0 lần là "rất hấp dẫn".
+- **Diễn biến:** +0,1% tuần, +2,8% tháng, −43,9% từ đầu năm, −50,6% so với đỉnh 52 tuần. Khối ngoại mua ròng 315 tỷ trong tuần, nhiều nhất thị trường.
+- Liên quan: [[invest/themes/dong-von-ngoai|dong-von-ngoai]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

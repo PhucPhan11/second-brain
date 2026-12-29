@@ -96,3 +96,17 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: bản tin TCBS 24/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Giá mục tiêu 70.000 đ trong danh mục tiêu biểu tháng 12 (MBS)
+- **MBS: giá mục tiêu 70.000 đ (2026-12-28)**, trong "Danh mục cổ phiếu tiêu biểu" tháng 12; báo cáo không ghi xếp hạng Mua/Bán.
+- **Tiềm năng tăng giá:** MBS ghi 19,0%. Giá 25/12 là 50.500 đ, tính lại ~38,6%.
+- **Dự phóng MBS 2026:** lợi nhuận +83,0%; P/E 6,3; P/B 1,7.
+- **Luận điểm:**
+  - Doanh thu và lợi nhuận ròng Q3/2026 tăng 420% và 453% so với cùng kỳ, nhờ mở bán Green Paradise (2.870 ha), Global Gate Hạ Long (4.120 ha), Sài Gòn Park (880 ha), Hải Vân Bay (512 ha).
+  - Sau 9 tháng đã vượt 25% kế hoạch lợi nhuận năm; MBS kỳ vọng lợi nhuận ròng 2026 đạt 76,4 nghìn tỷ.
+  - Thuộc 27 cổ phiếu Việt Nam vào rổ FTSE Global All-Cap.
+- **Diễn biến:** −8,8% tuần, −17,9% tháng, −39,5% so với đỉnh 52 tuần. Khối ngoại mua ròng 177 tỷ trong tuần.
+- Liên quan: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

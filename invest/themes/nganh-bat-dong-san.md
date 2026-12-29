@@ -175,3 +175,13 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: [Báo cáo TCBS NLG](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_NLG_Cap_nhat_gap_go_doanh_nghiep.pdf) · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf) · [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf) · bản tin TCBS 24/12 và 25/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: BĐS là nhóm giảm mạnh nhất trong 1 tháng; giá mục tiêu VHM (MBS)
+- **Nhóm BĐS:** −7,3% tuần, −15,9% tháng (kém nhất trong các nhóm), −42,5% từ đầu năm.
+- **So với đỉnh 52 tuần:** CII −62,4%, CEO −61,7%, KDH −60,5%, HDC −59,9%, DIG −58,3%, PDR −57,8%, NVL −53,1%, NLG −49,4%, DXG −44,0%.
+- **MBS: BĐS "sẽ có nhiều cơ hội" nếu VN-Index lấy lại 1.580–1.600 (2026-12-28).** TCBS nêu nên tránh BĐS vay nợ lớn (PDR, NVL) ([[invest/daily/2026/12/2026-12-25|2026-12-25]]).
+- **MBS: giá mục tiêu VHM 70.000 đ (2026-12-28).** → [[invest/tickers/VHM|VHM]]
+- Liên quan: [[invest/tickers/CII|CII]] · [[invest/tickers/KDH|KDH]] · [[invest/tickers/DIG|DIG]] · [[invest/tickers/NLG|NLG]] · [[invest/tickers/DXG|DXG]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

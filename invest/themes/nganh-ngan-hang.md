@@ -188,3 +188,15 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo TCBS M&A 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf) · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Tiền gửi dân cư ~10,2 triệu tỷ; giá mục tiêu VCB, STB, TCB (MBS)
+- **Tiền gửi:** đến 21/12 tổng vốn huy động trên 20,4 triệu tỷ, trong đó dân cư ~10,2 triệu tỷ. MBS đọc đây là tâm lý phòng thủ khi lãi suất huy động neo cao nửa sau 2026.
+- **Đáo hạn 2027:** sổ tiết kiệm lãi suất cao đáo hạn dồn dập từ Q1/2027; MBS kỳ vọng một phần chuyển sang chứng khoán khi phải tái tục với lãi suất thấp hơn.
+- **LDR:** Thông tư 50/2026/TT-NHNN nâng trần lên 95%, hiệu lực từ 1/12.
+- **MBS: giá mục tiêu (2026-12-28):** VCB 74.200 đ, STB 81.000 đ, TCB 30.900 đ. → [[invest/tickers/VCB|VCB]] · [[invest/tickers/STB|STB]] · [[invest/tickers/TCB|TCB]]
+- **Giá cổ phiếu:** nhóm Ngân hàng −5,5% tuần, −8,8% tháng, −17,8% từ đầu năm. Trong tuần: TCB −9,4%, VPB −8,9%, BID −7,4%, VCB −5,9%; SHB đi ngang, HDB −0,5%.
+- So với đỉnh 52 tuần: BID −48,2%, LPB −45,6%, VCB −43,8%; giữ tốt nhất OCB −12,1%, HDB và STB −13,9%.
+- Liên quan: [[invest/tickers/VPB|VPB]] · [[invest/tickers/SHB|SHB]] · [[invest/tickers/OCB|OCB]] · [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

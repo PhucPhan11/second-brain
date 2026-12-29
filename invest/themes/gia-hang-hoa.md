@@ -134,3 +134,12 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Dầu gần đi ngang, vàng giảm tuần thứ ba (MBS, tuần 21–25/12)
+- **Brent:** 90,8 USD/thùng, +0,9% tuần, +48% từ đầu năm (biểu đồ cùng báo cáo ghi +44,6%). TCBS ghi ~88 USD ngày 24/12 ([[invest/daily/2026/12/2026-12-25|2026-12-25]]).
+- **WTI:** 80,93 USD/thùng, −0,4% tuần, +40% từ đầu năm.
+- **Vàng giao ngay:** 3.637,8 USD/oz (24/12), −0,6% tuần; giảm hơn 15% từ đầu năm và 35% so với kỷ lục gần 5.600 USD cuối tháng 1. Nếu giữ mức này, 2026 là năm giảm mạnh nhất kể từ 2013.
+- Liên quan: [[invest/themes/nganh-dau-khi|nganh-dau-khi]] · [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

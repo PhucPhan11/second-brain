@@ -29,3 +29,16 @@ Thiết bị điện, dây cáp điện (CADIVI…), thuộc hệ GELEX. File gh
 - Nguồn: bản tin TCBS 18/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Giá mục tiêu 82.000 đ trong danh mục tiêu biểu tháng 12 (MBS)
+- **MBS: giá mục tiêu 82.000 đ (2026-12-28)**, trong "Danh mục cổ phiếu tiêu biểu" tháng 12; báo cáo không ghi xếp hạng Mua/Bán.
+- **Tiềm năng tăng giá:** MBS ghi 39,0%. Báo cáo không nêu giá hiện tại.
+- **Dự phóng MBS 2026:** lợi nhuận −16,0%; P/E 13,5; P/B 4,2.
+- **Luận điểm:**
+  - Hưởng lợi từ chu kỳ phát triển hạ tầng.
+  - Q3/2026: doanh thu +50%, lợi nhuận gộp +32%.
+  - Lợi nhuận ròng Q3 −55%, chủ yếu do cùng kỳ có khoản bất thường 1.500 tỷ; MBS cho rằng không phản ánh kinh doanh cốt lõi.
+- Liên quan: [[invest/themes/nganh-dien|nganh-dien]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

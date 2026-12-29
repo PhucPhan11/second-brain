@@ -19,3 +19,16 @@ PV Power: phát điện khí (Nhơn Trạch 2, 3, 4), than và thuỷ điện. F
 - Nguồn: [1-click POW](https://static.tcbs.com.vn/oneclick/POW.pdf) · [Báo cáo TCBS thị trường carbon](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_Thi_truong_carbon_Nghi_dinh_412_va_doanh_nghiep_niem_yet.pdf) · bản tin TCBS 24/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Giá mục tiêu 16.700 đ trong danh mục tiêu biểu tháng 12 (MBS)
+- **MBS: giá mục tiêu 16.700 đ (2026-12-28)**, trong "Danh mục cổ phiếu tiêu biểu" tháng 12; báo cáo không ghi xếp hạng Mua/Bán.
+- **Tiềm năng tăng giá:** MBS ghi 26,5%. Báo cáo không nêu giá hiện tại.
+- **Dự phóng MBS 2026:** lợi nhuận +230,0%; P/E 5,2; P/B 0,9.
+- **Luận điểm:**
+  - Sản lượng điện than và khí tháng 10 tăng khoảng 20% so với cùng kỳ; Qc Q4/2026 dự kiến khoảng 6 tỷ kWh, cao hơn Q3/2026 và Q4/2025.
+  - Nhiệt điện hưởng lợi khi nhu cầu tăng và thuỷ điện giảm; có thể kéo dài hết nửa đầu 2027.
+  - P/E trượt 12 tháng 5,8 lần, P/B 0,9 lần, thấp hơn trung bình ngành.
+- Liên quan: [[invest/themes/nganh-dien|nganh-dien]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

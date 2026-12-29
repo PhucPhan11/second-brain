@@ -28,7 +28,7 @@ second-brain/
 Quy ước chung:
 - Mỗi lĩnh vực tự tổ chức thư mục theo mục đích của nó, và cấu trúc được mô tả trong mục riêng của lĩnh vực bên dưới. Không đặt thư mục của lĩnh vực nào ở gốc repo.
 - Wikilink nội bộ dùng đường dẫn đầy đủ tính từ gốc repo (không có `.md`), vì nhiều file trùng tên theo ngày. Ví dụ `[[ai/sources/the-batch/2026-11-27]]`. Muốn hiển thị gọn thì thêm alias: `[[invest/daily/2026/11/2026-11-27|2026-11-27]]`.
-- Mỗi lĩnh vực có skill ingest riêng để chuyển file trong `inbox/<nguồn>/` thành note của lĩnh vực đó. Hiện có `/ingest-tcbs` (`.claude/skills/ingest-tcbs/`) cho `inbox/tcbs/` → `invest/`, và `/ingest-mbs` (`.claude/skills/ingest-mbs/`) cho ảnh bản tin sáng MBS `inbox/mbs/` → `invest/`; các nguồn khác (vd `inbox/the-batch/`) vẫn làm thủ công.
+- Mỗi lĩnh vực có skill ingest riêng để chuyển file trong `inbox/<nguồn>/` thành note của lĩnh vực đó. Hiện có `/ingest-tcbs` (`.claude/skills/ingest-tcbs/`) cho `inbox/tcbs/` → `invest/`, và `/ingest-mbs` (`.claude/skills/ingest-mbs/`) cho ảnh bản tin sáng và email báo cáo chiến lược tuần của MBS `inbox/mbs/` → `invest/`; các nguồn khác (vd `inbox/the-batch/`) vẫn làm thủ công.
 - Skill dream và `tools/capture.py` chỉ làm việc với `notes/`, `log/`, `index.md`, `hot.md` ở gốc, không đụng tới các thư mục lĩnh vực.
 
 ## ai/
@@ -47,7 +47,7 @@ Mục đích từng thư mục:
 - `data/market-daily.csv`: mỗi ngày giao dịch một dòng theo đúng header `date,vnindex,change_pct,liquidity_bn,foreign_net_bn,usd_vnd`. `date` dạng YYYY-MM-DD; `liquidity_bn` là giá trị **khớp lệnh trên HoSE** (không gồm thoả thuận), tỷ đồng; `foreign_net_bn` là giá trị ròng của khối ngoại trên HoSE, tỷ đồng, **âm khi bán ròng**; `usd_vnd` là **tỷ giá trung tâm do NHNN niêm yết**.
 
 Quy ước:
-- **Khuyến nghị luôn ghi rõ nguồn và ngày**, dạng `TCBS: <khuyến nghị> (YYYY-MM-DD)`. Viết **tách khỏi quyết định của mình**: quyết định riêng ghi ở dòng/mục riêng `Quyết định của mình: …`, không trộn chung một câu.
+- **Khuyến nghị luôn ghi rõ nguồn và ngày**, dạng `TCBS: <khuyến nghị> (YYYY-MM-DD)` hoặc `MBS: <khuyến nghị> (YYYY-MM-DD)`. Viết **tách khỏi quyết định của mình**: quyết định riêng ghi ở dòng/mục riêng `Quyết định của mình: …`, không trộn chung một câu.
 - `tickers/` và `themes/` là **file ghi dồn**: chỉ append theo thời gian, mới nhất ở dưới, không sửa hay xoá dòng cũ. Nhận định đổi thì ghi thêm dòng mới.
 - **Mỗi dòng** trong tickers/themes link về daily của ngày đó: `[[invest/daily/YYYY/MM/YYYY-MM-DD|YYYY-MM-DD]]`.
 - Email TCBS thô để ở `inbox/tcbs/`, không commit (`.gitignore`: `inbox/**/*.eml`).

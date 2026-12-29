@@ -432,3 +432,4 @@ Danh sách báo cáo phân tích, mới nhất ở dưới. Cột Ngày link v�
 | [[invest/daily/2026/12/2026-12-25\|2026-12-25]] | 1-click | STB | Báo cáo 1-click STB | [PDF](https://static.tcbs.com.vn/oneclick/STB.pdf) | (chưa fetch) |
 | [[invest/daily/2026/12/2026-12-25\|2026-12-25]] | 1-click | TCB | Báo cáo 1-click TCB | [PDF](https://static.tcbs.com.vn/oneclick/TCB.pdf) | (chưa fetch) |
 | [[invest/daily/2026/12/2026-12-25\|2026-12-25]] | 1-click | LPB | Báo cáo 1-click LPB | [PDF](https://static.tcbs.com.vn/oneclick/LPB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | Phân tích | Chủ đề | MBS - Báo cáo Chiến lược thị trường tuần 28/12/2026 | [PDF](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf) | [[invest/themes/chien-luoc-thi-truong-mbs\|chien-luoc-thi-truong-mbs]] |

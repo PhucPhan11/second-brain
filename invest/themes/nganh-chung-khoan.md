@@ -158,3 +158,13 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: [Báo cáo TCBS điểm hoà vốn môi giới](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Thanh_Khoan_Hoa_Von_Moi_Gioi_Chung_Khoan_VN.pdf) · bản tin TCBS 24/12 và 25/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Thanh khoản tháng 12 thấp nhất năm; MBS kỳ vọng đảo chiều cuối Q1 – đầu Q2/2027
+- **Tháng 12:** ~14.800 tỷ/phiên toàn thị trường, −10% so với tháng 11, −43% so với cùng kỳ, −62% so với đỉnh tháng 1 (38.643 tỷ); tháng giảm thứ 7 liên tiếp.
+- **Từ đầu năm:** 23.400 tỷ/phiên, −19% so với bình quân 2025. Tuần 21–25/12: 14.316 tỷ, khớp lệnh 9.681 tỷ (+9,2%).
+- **MBS (2026-12-28):** thanh khoản có thể đảo chiều cuối Q1 – đầu Q2/2027, khi tiền gửi lãi suất cao đáo hạn. Nhóm Chứng khoán "sẽ có nhiều cơ hội" nếu VN-Index lấy lại 1.580–1.600.
+- **Giá cổ phiếu:** nhóm −8,1% tuần, −13,9% tháng, −29,0% từ đầu năm. Trong tuần: TCX −16,0%, VPX −9,2%, VND −8,5%, VCI −8,2%, SSI −6,6%; ngược dòng BSI +4,6%, CTS +1,7%, VCK +0,8%.
+- Liên quan: [[invest/tickers/SSI|SSI]] · [[invest/tickers/VND|VND]] · [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

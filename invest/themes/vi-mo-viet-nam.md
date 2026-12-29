@@ -262,3 +262,17 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: bản tin TCBS 24/12 và 25/12/2026 · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: NHNN bơm ròng trở lại; lãi suất liên ngân hàng tăng (MBS, tuần 21–25/12)
+- **OMO:** bơm ròng 36.555,5 tỷ sau ba tuần hút ròng: trúng thầu 52,6 nghìn tỷ, đáo hạn 16,0 nghìn tỷ; kỳ hạn 7–91 ngày, lãi suất 4,5%. Lưu hành 188.408,3 tỷ.
+- **Hoán đổi ngoại tệ:** chào thêm 1 tỷ USD kỳ hạn 7 ngày (25/12), sau các đợt 16/12 và 22/12. Kỳ hạn rút từ 63 xuống 14 rồi 7 ngày. Năm đợt từ đầu tháng 11 cung ứng khoảng 7 tỷ USD (hơn 171.000 tỷ).
+- **Từ đầu năm:** gần 480.000 tỷ qua hoán đổi ngoại tệ, hơn 100.000 tỷ tái cấp vốn; các ngân hàng huy động 6 tỷ USD vốn ngoại.
+- **Lãi suất liên ngân hàng cuối tuần:** qua đêm 2,97% (+1,8 điểm %), 1 tuần 7,3% (+5,3 điểm %), 1 tháng 8,4%, 6 tháng 8,2%. Trong tuần, qua đêm có lúc chạm 4,27%, kỳ hạn 1–2 tuần 4,45–8,66%.
+- **Tín dụng:** +15,5% đến 21/12; MBS ước cả năm trên 17%.
+- **Tỷ giá:** trung tâm 25.701 (−24 đ tuần, +2,3% từ đầu năm); liên ngân hàng 25.925 (−0,5% tuần, −1,4% từ đầu năm); tự do 26.270.
+- **Mỹ:** PCE tháng 11 +3,8%, lõi +3,4%. FedWatch: 85% khả năng tăng 25 điểm cơ bản lên 4,50% trong tháng 1/2027, 63% có thêm một đợt vào tháng 3. DXY trên 106.
+- **Sản xuất:** PMI tháng 11 52,1 (tháng 10: 52,3), tháng thứ 17 liên tiếp trên 50; bán lẻ 11T +13,9%.
+- Liên quan: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**

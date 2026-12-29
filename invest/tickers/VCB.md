@@ -47,3 +47,18 @@ Ngân hàng thương mại nhà nước lớn nhất theo vốn hoá; cổ đôn
 - Nguồn: [Báo cáo TCBS ngành Ngân hàng 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261223_Nganh_Ngan_hang_Trien_vong_2027.pdf) · bản tin TCBS 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Giá mục tiêu 74.200 đ trong danh mục tiêu biểu tháng 12 (MBS)
+- **MBS: giá mục tiêu 74.200 đ (2026-12-28)**, trong "Danh mục cổ phiếu tiêu biểu" tháng 12; báo cáo không ghi xếp hạng Mua/Bán.
+- **Tiềm năng tăng giá:** MBS ghi 50,8%. Giá 25/12 là 43.950 đ, tính lại ~68,8%.
+- **Dự phóng MBS 2026:** lợi nhuận +21,0%; P/E 9,0; P/B 1,5.
+- **Luận điểm:**
+  - Lợi nhuận sau thuế 2026/2027 tăng hai chữ số nhờ tín dụng tăng khoảng 13% và NIM cải thiện (lợi thế chi phí vốn, CASA).
+  - Thu nhập ngoài lãi tăng nhờ phí dịch vụ và thu hồi nợ xấu.
+  - Chi phí tín dụng 2026 có thể tăng do trích lập mạnh trong Q1, chất lượng tài sản vẫn dẫn đầu ngành.
+  - P/B mục tiêu 2,1x, gồm kỳ vọng phát hành tăng vốn và quy định mới về tiền gửi Kho bạc trong LDR.
+- **Diễn biến:** −5,9% tuần, −12,6% tháng, −43,8% so với đỉnh 52 tuần; lấy đi 4,7 điểm của VN-Index trong tuần.
+- Liên quan: [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]] · [[invest/themes/chien-luoc-thi-truong-mbs|chien-luoc-thi-truong-mbs]]
+- Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
+
+**Quyết định của mình:**
