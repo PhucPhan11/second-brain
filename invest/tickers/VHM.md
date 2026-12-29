@@ -110,3 +110,12 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/09/2026-09-10|2026-09-10]]: Vào danh mục FTSE GEIS (MBS) (ghi bổ sung 29/12/2026)
+- MBS ước vốn thụ động mua VHM khoảng **204,5 triệu USD** qua bốn giai đoạn đến T9/2027, lớn thứ hai. Giai đoạn 1 (T9/2026): 20,5 triệu USD, tương đương 1,15 phiên giao dịch (email ghi ~21 triệu USD).
+- Các giai đoạn sau: 40,9 (T3/2027), 71,6 (T6/2027), 71,6 triệu USD (T9/2027). Dữ liệu 28/8/2026.
+- Khối ngoại sở hữu 6,8%. Báo cáo không đưa khuyến nghị cho mã này.
+- Chi tiết: [[invest/themes/dong-von-ngoai|dong-von-ngoai]]
+- Nguồn: [Báo cáo MBS Danh mục FTSE GEIS](https://mbs.com.vn/files/uploads/2026/09/BC_CLTT_20260909.pdf) · [trang web MBS](https://www.mbs.com.vn/bao-cao-chien-luoc-thi-truong-danh-muc-ftse-geis-nhung-co-phieu-tam-diem-thu-hut-dong-von-nuoc-ngoai/)
+
+**Quyết định của mình:**

@@ -183,3 +183,47 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/09/2026-09-10|2026-09-10]]: FTSE GEIS: 27 cổ phiếu, ước 1,8 tỷ USD vốn thụ động (MBS, dữ liệu 28/8) (ghi bổ sung 29/12/2026)
+- **Quy mô:** khoảng 1,8 tỷ USD vốn thụ động trong 1 năm. FTSE dự báo vốn chủ động 5–8 tỷ USD.
+- **Bốn giai đoạn:** T9/2026 10% (~180 triệu USD), T3/2027 20% (~360), T6/2027 35% (~630), T9/2027 35% (~630).
+- **Tỷ trọng Việt Nam** trong FTSE Emerging All Cap 0,49% (công bố ngày 8/4/2026: 0,329%).
+- **Phân nhóm:** Large Cap VCB, VIC, VHM; Mid Cap BID, HPG, VPB; 21 mã còn lại Small Cap. MWG, MBB, TCB, REE không được chọn vì room ngoại còn ít.
+
+| Mã | Tổng mua dự kiến (triệu USD) | Giai đoạn 1 (T9/2026) | Số phiên tương đương | Khối ngoại sở hữu |
+|---|---|---|---|---|
+| [[invest/tickers/VIC\|VIC]] | 624,8 | 62,5 | 1,05 | 3,2% |
+| [[invest/tickers/VHM\|VHM]] | 204,5 | 20,5 | 1,15 | 6,8% |
+| [[invest/tickers/HPG\|HPG]] | 103,9 | 10,4 | 0,60 | 21,7% |
+| [[invest/tickers/VPB\|VPB]] | 75,2 | 7,5 | 0,35 | 22,9% |
+| [[invest/tickers/MSN\|MSN]] | 69,9 | 7,0 | 0,51 | 24,1% |
+| [[invest/tickers/FPT\|FPT]] | 69,9 | 7,0 | 0,35 | 27,7% |
+| [[invest/tickers/VCB\|VCB]] | 62,8 | 6,3 | 0,62 | 20,0% |
+| [[invest/tickers/VNM\|VNM]] | 59,2 | 5,9 | 0,72 | 49,8% |
+| [[invest/tickers/SSI\|SSI]] | 51,0 | 5,1 | 0,24 | 30,2% |
+| [[invest/tickers/STB\|STB]] | 48,5 | 4,9 | 0,30 | 10,8% |
+| HDB | 42,7 | 4,3 | 0,20 | 21,6% |
+| MCH | 42,5 | 4,3 | 1,44 | 15,6% |
+| VIX | 41,2 | 4,1 | 0,16 | 7,5% |
+| [[invest/tickers/VJC\|VJC]] | 32,8 | 3,3 | 0,24 | 6,1% |
+| VRE | 27,0 | 2,7 | 0,55 | 11,1% |
+| [[invest/tickers/VPL\|VPL]] | 23,7 | 2,4 | 1,41 | 6,4% |
+| VCI | 22,4 | 2,2 | 0,23 | 17,1% |
+| [[invest/tickers/SHB\|SHB]] | 22,2 | 2,2 | 0,09 | 3,8% |
+| [[invest/tickers/VND\|VND]] | 21,6 | 2,2 | 0,28 | 8,7% |
+| VCK | 21,1 | 2,1 | 0,69 | 3,5% |
+| SSB | 20,2 | 2,0 | 0,68 | 0,3% |
+| GEX | 19,7 | 2,0 | 0,17 | 6,4% |
+| HCM | 19,6 | 2,0 | 0,20 | 34,5% |
+| BID | 19,6 | 2,0 | 0,44 | 17,5% |
+| TCX | 19,3 | 1,9 | 0,65 | 9,0% |
+| NVL | 17,5 | 1,7 | 0,34 | 4,1% |
+| MSB | 17,0 | 1,7 | 0,12 | 7,3% |
+
+- **Số liệu lệch:** phần tóm tắt trong email ghi giai đoạn 1 VIC ~58, VHM ~21, HPG ~7 triệu USD; bảng trên theo PDF.
+- **Kinh nghiệm bốn thị trường (Kuwait, Saudi Arabia, Qatar, UAE):** diễn biến không đồng nhất trong ngắn hạn, sau 1 năm phần lớn giảm; sau 3 năm ba trong bốn thị trường tăng.
+- **Thực tế sau đó:** xem số khối ngoại bán ròng từ 21/9 ở các mục [[invest/daily/2026/12/2026-12-02|2026-12-02]] và [[invest/daily/2026/12/2026-12-25|2026-12-25]] phía trên.
+- Liên quan: [[invest/tickers/VIC|VIC]] · [[invest/tickers/VHM|VHM]] · [[invest/tickers/HPG|HPG]]
+- Nguồn: [Báo cáo MBS Danh mục FTSE GEIS](https://mbs.com.vn/files/uploads/2026/09/BC_CLTT_20260909.pdf) · [trang web MBS](https://www.mbs.com.vn/bao-cao-chien-luoc-thi-truong-danh-muc-ftse-geis-nhung-co-phieu-tam-diem-thu-hut-dong-von-nuoc-ngoai/)
+
+**Quyết định của mình:**

@@ -47,3 +47,14 @@ Phát triển và cho thuê đất khu công nghiệp, kèm mảng điện, BOT.
 - Nguồn: bản tin TCBS 18/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: MBS dự phóng Q4/2026 tăng 45% (ghi bổ sung 29/12/2026)
+- **MBS: dự phóng, không có khuyến nghị hay giá mục tiêu (2026-12-24).**
+- **LN ròng Q4/2026F:** 649 tỷ (+45%); **cả năm 2026F:** 2.023 tỷ (+5%).
+- Q4: doanh thu khoảng 2.600 tỷ (+20%); bàn giao khoảng 40 ha, trong đó khoảng 34 ha cho Zhongce Rubber tại Phú Mỹ 2 mở rộng (doanh thu 1.290 tỷ, lãi gộp 980 tỷ).
+- **Rủi ro:** thời điểm bàn giao dự án này có thể chuyển sang 2027.
+- Đang làm hạ tầng cho 200 ha tại Hải Phòng.
+- Chi tiết ngành: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: [Báo cáo MBS ngành KCN](https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/)
+
+**Quyết định của mình:**

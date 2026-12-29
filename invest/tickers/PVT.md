@@ -41,3 +41,25 @@ Vận tải dầu thô, sản phẩm dầu, LPG. File ghi dồn, mới nhất �
 - Nguồn: [1-click PVT](https://static.tcbs.com.vn/oneclick/PVT.pdf) · bản tin TCBS 21/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/09/2026-09-17|2026-09-17]]: MBS: KHẢ QUAN, giá mục tiêu 30.300 đ (ghi bổ sung 29/12/2026)
+- **MBS: KHẢ QUAN, giá mục tiêu 30.300 đ (2026-09-17)**, nâng từ 22.000 đ; tiềm năng 30,6% trên giá 23.200 đ. **Đã được thay bằng 27.700 đ ngày 03/12** (mục dưới).
+- **6T/2026:** doanh thu 9.754 tỷ (+37,3%), LN ròng 898 tỷ (+76,1%), LNTT 1.366 tỷ. Dự phóng Q3 363 tỷ (+38,0%).
+- **Dự phóng MBS:** LN ròng 2026 1.512 tỷ (+38,2%), 2027 1.544 tỷ (+2,1%); biên gộp 15,4% → 13,4%.
+- **Luận điểm:** đội tàu 68 chiếc (8/2026), 90% chạy quốc tế; 100% thị phần vận tải dầu thô và LPG nội địa; cước cao do đổi tuyến qua Mũi Hảo Vọng.
+- **Vốn 2026:** công ty mẹ đầu tư 3.858 tỷ, vay khoảng 62,5%.
+- **Rủi ro:** Suez mở lại kéo cước giảm; chi phí thuê ngoài và lên đà tăng.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo MBS PVT](https://mbs.com.vn/files/uploads/2026/09/PVT_BCPT_202609.pdf) · [trang web MBS](https://www.mbs.com.vn/pvt-bcpt-tu-nen-ta%cc%89ng-vung-chai-den-chu-ky-tang-truong-moi/)
+
+**Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: MBS: KHẢ QUAN, hạ giá mục tiêu còn 27.700 đ (ghi bổ sung 29/12/2026)
+- **MBS: KHẢ QUAN, giá mục tiêu 27.700 đ (2026-12-03)**, thay mức 30.300 đ ngày [[invest/daily/2026/09/2026-09-17|2026-09-17]]. Giá 2/12 18.600 đ, chênh ~+48,9% (tính khi ingest). Giá 25/12: 17.600 đ (báo cáo tuần MBS 28/12).
+- **Dự phóng MBS:** LN ròng 2026 1.601 tỷ (+46,3%; báo cáo tháng 9: 1.512), 2027 1.544 tỷ (−3,5%).
+- **Luận điểm:** hợp đồng tái ký 2H2026 cao hơn 21–48% so với 2025, phản ánh vào 2027; khoảng 80% đội tàu chạy định hạn hoặc pool.
+- **Rủi ro:** PVT dự báo cước có thể giảm khoảng 30% khi Hormuz thông suốt; đội tàu thế giới tăng nhanh; giá tàu cao làm chậm kế hoạch lên khoảng 100 chiếc.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
+
+**Quyết định của mình:**

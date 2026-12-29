@@ -41,3 +41,13 @@ Khu công nghiệp và vật liệu xây dựng (kính, gương, gạch, sứ). 
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.3)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: MBS dự phóng Q4/2026 giảm 17% (ghi bổ sung 29/12/2026)
+- **MBS: dự phóng, không có khuyến nghị hay giá mục tiêu (2026-12-24).**
+- **LN ròng Q4/2026F:** 457 tỷ (−17%); **cả năm 2026F:** 1.699 tỷ (+21%).
+- Q4 bàn giao khoảng 30 ha (cùng kỳ khoảng 35 ha), chậm lại từ Q3; mảng vật liệu xây dựng có thể giảm tốc.
+- Còn khoảng 160–180 ha tại Bắc Ninh.
+- Chi tiết ngành: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: [Báo cáo MBS ngành KCN](https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/)
+
+**Quyết định của mình:**

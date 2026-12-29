@@ -73,3 +73,27 @@ Chủ đề bất động sản khu công nghiệp (KCN): FDI, nhu cầu thuê �
 - Nguồn: bản tin TCBS 25/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: Dự phóng Q4/2026: nhóm cao su kéo lợi nhuận, KCN thuần giảm (MBS) (ghi bổ sung 29/12/2026)
+- **MBS: báo cáo không đưa khuyến nghị hay giá mục tiêu (2026-12-24).**
+
+| Mã | LN ròng Q4/2026F (tỷ) | So cùng kỳ | LN ròng 2026F (tỷ) | So cùng kỳ |
+|---|---|---|---|---|
+| [[invest/tickers/BCM\|BCM]] | 1.046 | −16% | 1.902 | −45% |
+| [[invest/tickers/KBC\|KBC]] | 315 | −50% | 1.466 | −30% |
+| [[invest/tickers/IDC\|IDC]] | 649 | +45% | 2.023 | +5% |
+| [[invest/tickers/VGC\|VGC]] | 457 | −17% | 1.699 | +21% |
+| SZC | 21 | −80% | 78 | −77% |
+| [[invest/tickers/GVR\|GVR]] | 2.165 | +116% | 10.041 | +89% |
+| [[invest/tickers/PHR\|PHR]] | 478 | +608% | 1.548 | +224% |
+| **Tổng** | 5.131 | +26% | 18.756 | +24% |
+
+- **KCN thuần (BCM, KBC, IDC, VGC, SZC):** tổng LN ròng Q4 −17%; bàn giao đất chậm vì giải phóng mặt bằng, hạ tầng và vốn. Chỉ IDC tăng.
+- **Cao su và KCN (GVR, PHR):** tổng LN ròng Q4 +147%. Giá SVR10 2.600 USD/tấn (+42%); tiền đền bù đất từ VSIP và Thaco khoảng 400 tỷ.
+- **FDI chế biến, chế tạo 11T/2026:** giải ngân +14%, đăng ký mới +64%, tập trung Hải Phòng, Bắc Ninh, Thái Nguyên, TP.HCM, Đồng Nai.
+- **Quỹ đất:** KBC 720 ha Hải Phòng, 80 ha Bắc Ninh, 465 ha Thái Nguyên; BCM khoảng 700 ha TP.HCM; IDC 200 ha Hải Phòng; VGC 160–180 ha Bắc Ninh.
+- Hầu hết giá cổ phiếu trong nhóm đã dưới mức đầu năm, trừ IDC.
+- Liên quan: [[invest/tickers/IDC|IDC]] · [[invest/tickers/BCM|BCM]] · [[invest/tickers/VGC|VGC]] · [[invest/tickers/KBC|KBC]] · [[invest/tickers/GVR|GVR]] · [[invest/tickers/PHR|PHR]] · [[invest/themes/gia-hang-hoa|gia-hang-hoa]] (SZC chưa có file ticker)
+- Nguồn: [Báo cáo MBS ngành KCN](https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/)
+
+**Quyết định của mình:**

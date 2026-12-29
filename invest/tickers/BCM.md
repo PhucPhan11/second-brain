@@ -16,3 +16,14 @@ Phát triển khu công nghiệp, đô thị và hạ tầng tại khu vực Bì
 - Nguồn: [1-click BCM](https://static.tcbs.com.vn/oneclick/BCM.pdf) · bản tin TCBS 25/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-24|2026-12-24]]: MBS dự phóng Q4/2026 giảm 16% (ghi bổ sung 29/12/2026)
+- **MBS: dự phóng, không có khuyến nghị hay giá mục tiêu (2026-12-24).**
+- **LN ròng Q4/2026F:** 1.046 tỷ (−16%); **cả năm 2026F:** 1.902 tỷ (−45%).
+- Q4: doanh thu −19%, riêng BĐS −24% vì nhà ở trầm lắng; KCN mới còn làm hạ tầng.
+- Thu nhập từ liên doanh, liên kết +7% (VSIP, Becamex Bình Phước, IJC); chi phí tài chính +15%.
+- Còn khoảng 700 ha đất tại TP.HCM.
+- Chi tiết ngành: [[invest/themes/nganh-khu-cong-nghiep|nganh-khu-cong-nghiep]]
+- Nguồn: [Báo cáo MBS ngành KCN](https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/)
+
+**Quyết định của mình:**

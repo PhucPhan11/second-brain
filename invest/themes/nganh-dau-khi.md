@@ -101,3 +101,48 @@ Chủ đề ngành: thượng nguồn – dịch vụ dầu khí (PVS, PVD, PVT)
 - Nguồn: bản tin TCBS 24/12/2026 · [Báo cáo phân bổ 25/12](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_BaoCao_Phan_Bo_Tien_Mat_Co_Phieu.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: Triển vọng 2027 của MBS: ưu tiên PVS, PVT, PLX (ghi bổ sung 29/12/2026)
+- **MBS (2026-12-03):** ưu tiên cổ phiếu có lợi nhuận 2027 dựa trên hợp đồng và hạ tầng, không đặt cược vào giá dầu.
+
+| Mã | MBS (2026-12-03) | Giá mục tiêu (đ) | Giá trong báo cáo (2/12) | Chênh lệch (tính khi ingest) | LN ròng 2026F (tỷ) | LN ròng 2027F (tỷ) | P/E 2027F |
+|---|---|---|---|---|---|---|---|
+| [[invest/tickers/PVS\|PVS]] | KHẢ QUAN | 47.800 | 27.100 | ~+76,4% | 2.157 (+18,5%) | 2.946 (+36,6%) | 6,0 |
+| [[invest/tickers/PVT\|PVT]] | KHẢ QUAN | 27.700 | 18.600 | ~+48,9% | 1.601 (+46,3%) | 1.544 (−3,5%) | 10,5 |
+| [[invest/tickers/PLX\|PLX]] | KHẢ QUAN | 57.600 | 30.650 | ~+87,9% | 4.657 (+74,1%) | 5.460 (+17,3%) | 7,9 |
+| [[invest/tickers/BSR\|BSR]] | KHẢ QUAN, nhưng không chọn | 29.200 | 23.450 | ~+24,5% | 27.958 (+436,3%) | 9.597 (−65,7%) | 13,2 |
+| [[invest/tickers/GAS\|GAS]] | TRUNG LẬP | 81.400 | 72.100 | ~+12,9% | 15.715 (+37,7%) | 14.896 (−5,2%) | 11,3 |
+| [[invest/tickers/PVD\|PVD]] | TRUNG LẬP | 16.900 | 17.000 | ~−0,6% | 981 (−5,4%) | 1.158 (+18,0%) | 10,2 |
+
+- BSR lệch giữa các bản: email ghi "trung lập" và LNST 2027F −59,1%; bảng trong PDF ghi KHẢ QUAN và −65,7%. Trang tóm tắt của PDF lại xếp BSR gần nhóm TRUNG LẬP. Ở đây dùng bảng trong PDF.
+- **Khác với TCBS:** Outlook 2027 của TCBS "Thận trọng", ưu tiên mảng khí; MBS trung lập với GAS và chọn dịch vụ, vận tải, phân phối.
+
+**Kịch bản Brent 2027:**
+- Cơ sở (55%): 75–90 USD. Rủi ro (20%): 100–140 USD. Dư cung (25%): 60–70 USD.
+- Brent bình quân T10/2026 124 USD. EIA: 97 USD (2026), 86 USD (2027). Cung 2027 tăng 8,5 triệu thùng/ngày, cầu tăng 2,6 triệu.
+- Nhạy nhất khi dư cung: thượng nguồn và lọc dầu (−4 trên thang 5); dịch vụ kỹ thuật chỉ −1.
+
+**Dự án và nguồn việc:**
+- **Lô B – Ô Môn:** khí đầu tiên 8/2027, 5,06 tỷ m³/năm. PVS có 3 gói EPCI khoảng 1,2 tỷ USD và FSO khoảng 480 triệu USD; PVD VI khoan 40 giếng.
+- **QatarEnergy** (ký 22/10/2026): khoảng 3 tỷ USD, PVS tối thiểu một nửa, ghi nhận 2027–2030.
+- **Sư Tử Trắng 2B** có khí từ 29/6/2026; **Lạc Đà Vàng** có dầu đầu tiên cuối 2026; **Cá Voi Xanh** chưa có FID.
+- Petrovietnam chi 14,23 tỷ USD thăm dò, khai thác 2026–2030, gấp 2,3 lần giai đoạn trước.
+
+**Khí và LNG:**
+- Sản lượng khí nội địa 8,08 tỷ m³ (2022) → 5,99 (2025). Nhu cầu 2030 20,4–35,0 tỷ m³, MBS ước thiếu 5–6 đến 14 tỷ m³.
+- Kho LNG: Thị Vải 1 triệu tấn/năm (duy nhất đang chạy); Sơn Mỹ 3,6 triệu tấn, kế hoạch 2027 nhưng có thể trễ; Vũng Áng 2029–2030.
+
+**Khoan và vận tải:**
+- PVD kín lịch đến 2028, giá thuê giàn 90–94 nghìn USD/ngày. PVD I và PVD X (giàn thứ 8, vận hành Q2/2027) chưa có hợp đồng tiếp theo.
+- Cước tái ký 2H2026 của PVT cao hơn 21–48% so với 2025. PVT dự báo cước có thể giảm khoảng 30% khi Hormuz thông suốt.
+
+**Chính sách:**
+- Luật Dầu khí 10/2026/QH16 hiệu lực 1/3/2027; nghị định hướng dẫn dự kiến trình 12/2026.
+- Dự thảo nghị định xăng dầu: bỏ giá cơ sở định kỳ, kho từ 15.000 m³, dự trữ từ 20 ngày, 40 cửa hàng sở hữu từ 2029. Có lợi cho PLX, OIL.
+
+**Mốc 2027:** 1/3 Luật Dầu khí; Q2 PVD X vận hành; 8/2027 khí Lô B; 10/8 Nghi Sơn dừng bảo dưỡng khoảng 48 ngày.
+
+- Liên quan: [[invest/themes/gia-hang-hoa|gia-hang-hoa]] · [[invest/themes/nganh-dien|nganh-dien]] (OIL chưa có file ticker)
+- Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
+
+**Quyết định của mình:**

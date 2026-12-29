@@ -30,3 +30,12 @@ Tập đoàn đa ngành (BĐS, ô tô, bán lẻ, du lịch); chi phối VN-Inde
 - Nguồn: bản tin TCBS 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/09/2026-09-10|2026-09-10]]: Vào danh mục FTSE GEIS (MBS) (ghi bổ sung 29/12/2026)
+- MBS ước vốn thụ động mua VIC khoảng **624,8 triệu USD** qua bốn giai đoạn đến T9/2027, lớn nhất trong 27 mã. Giai đoạn 1 (T9/2026): 62,5 triệu USD, tương đương 1,05 phiên giao dịch (email ghi ~58 triệu USD).
+- Các giai đoạn sau: 125,0 (T3/2027), 218,7 (T6/2027), 218,7 triệu USD (T9/2027). Dữ liệu 28/8/2026.
+- Khối ngoại sở hữu 3,2%. Báo cáo không đưa khuyến nghị cho mã này.
+- Chi tiết: [[invest/themes/dong-von-ngoai|dong-von-ngoai]]
+- Nguồn: [Báo cáo MBS Danh mục FTSE GEIS](https://mbs.com.vn/files/uploads/2026/09/BC_CLTT_20260909.pdf) · [trang web MBS](https://www.mbs.com.vn/bao-cao-chien-luoc-thi-truong-danh-muc-ftse-geis-nhung-co-phieu-tam-diem-thu-hut-dong-von-nuoc-ngoai/)
+
+**Quyết định của mình:**

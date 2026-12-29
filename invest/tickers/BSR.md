@@ -36,3 +36,15 @@ Lọc dầu Dung Quất. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin TCBS 24/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: MBS: KHẢ QUAN 29.200 đ nhưng không chọn đầu tư (ghi bổ sung 29/12/2026)
+- **MBS: KHẢ QUAN, giá mục tiêu 29.200 đ, nhưng "không lựa chọn BSR đầu tư trong giai đoạn này" (2026-12-03).** Giá 2/12 23.450 đ, chênh ~+24,5% (tính khi ingest). Giá 25/12: 18.900 đ (báo cáo tuần MBS 28/12).
+- BSR lệch giữa các bản: email ghi "trung lập" và LNST 2027F −59,1%; bảng trong PDF ghi KHẢ QUAN và −65,7%. Trang tóm tắt của PDF lại xếp BSR gần nhóm TRUNG LẬP. Ở đây dùng bảng trong PDF.
+- **Dự phóng MBS:** LN ròng 2026 27.958 tỷ (+436,3%), 2027 9.597 tỷ (−65,7%) khi crack spread về bình thường; P/E 2027F 13,2.
+- **Q3/2026:** biên gộp 16,2% (cùng kỳ 2,9%), LNST 8.969 tỷ; 9T 24.902 tỷ. MBS xem 2026 là đỉnh chu kỳ biên lọc dầu.
+- **Nâng cấp Dung Quất (148 → 171 nghìn thùng/ngày):** phần tổng quan ghi xong 2028, phần luận điểm MBS ước cuối 2029.
+- **Nhiên liệu sinh học:** nhà máy Dung Quất chạy lại từ 20/01/2026, hưởng lợi từ xăng E10.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
+
+**Quyết định của mình:**

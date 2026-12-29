@@ -1,13 +1,13 @@
 ---
 name: ingest-mbs
-description: Turns the MBS sources in inbox/mbs/ into invest/ notes (daily note, ticker and theme entries). Handles "Tổng hợp thông tin sáng ngày DD/MM/YYYY" morning-brief images (jpg/png) and "Báo cáo Chiến lược thị trường tuần DD/MM/YYYY" weekly strategy emails (.eml), including the linked web page and PDF. Use when the user asks to process, ingest or file the MBS images, the MBS email or the mbs inbox. Not for TCBS emails (use ingest-tcbs), and not for questions about notes that already exist.
+description: Turns the MBS sources in inbox/mbs/ into invest/ notes (daily note, ticker and theme entries). Handles "Tổng hợp thông tin sáng ngày DD/MM/YYYY" morning-brief images (jpg/png) and any MBS Research email (.eml): weekly strategy, sector, stock and covered-warrant reports, including the linked web page and PDF. Use when the user asks to process, ingest or file the MBS images, the MBS email or the mbs inbox. Not for TCBS emails (use ingest-tcbs), and not for questions about notes that already exist.
 ---
 
-# Ingest MBS morning-brief images and weekly strategy emails
+# Ingest MBS morning-brief images and MBS Research emails
 
 Two kinds of source land in `inbox/mbs/`:
 - **Images** (`jpg`/`png`): the daily morning brief. Follow **Steps** below.
-- **`.eml`**: the weekly strategy report. Follow **Weekly strategy email** near the end.
+- **`.eml`**: MBS Research reports. Follow **MBS Research emails** near the end.
 
 If both are present, do the images first. Run the shared steps (Verify, Notify investary, Report) once for both.
 
@@ -30,7 +30,7 @@ How the OCR stays honest: each image is read twice (4× and 5× upscale, `vie+en
 ## Steps
 
 ### Step 1: Check the inbox
-`ls "$ROOT/inbox/mbs"`. If it is empty, reply "nothing to ingest" and stop. If it only has `.eml` files, go to **Weekly strategy email**.
+`ls "$ROOT/inbox/mbs"`. If it is empty, reply "nothing to ingest" and stop. If it only has `.eml` files, go to **MBS Research emails**.
 
 ### Step 2: OCR and parse
 ```bash
@@ -80,35 +80,47 @@ Once `check.py` prints `all checks passed`, open or comment on the investary iss
 ### Step 8: Report
 A few lines: daily note, tickers and themes written, items you corrected or skipped, any `DIFF`/`FAIL` checks, the investary issue link. Do not commit. `inbox/` is in `.graphifyignore`, so the images never reach the graph. The Stop hook will still ask for `/graphify . --update` for the changed notes; run it as CLAUDE.md says.
 
-## Weekly strategy email
+## MBS Research emails
 
-The email is only a short summary. The content is in the PDF linked from the MBS web page (about 27 pages, with a text layer, so no OCR).
+The email is only a short summary. The content is in the PDF linked from the MBS web page, which has a text layer, so no OCR.
 
 ### W1: Fetch
 ```bash
-$PY "$SK/weekly_report.py" "$OUT" "$ROOT/inbox/mbs" --root "$ROOT"
+$PY "$SK/mbs_report.py" "$OUT" "$ROOT/inbox/mbs" --root "$ROOT"
 ```
-- It prints `OK`/`FAIL` per email. On `FAIL`, report the reason. Never fill in content that was not read.
-- Read `$OUT/<date>.raw.txt` (prose and table rows in the right order). Use `<date>.layout.txt`, or `pdftotext -table -f <page> -l <page>`, only for the bar-chart pages (index contribution, sector performance). In `raw`, the names and values on those pages come out as separate lists.
-- `<date>` is the date in the subject, which may be earlier than the day the email was sent.
+- It prints `OK`/`FAIL` per email, with `[kind]`, the date and the page count. On `FAIL`, report the reason. Never fill in content that was not read.
+- Files are named `<date>_<slug>`. `<date>` is the publish date on the web page, which may be earlier than the day the email was sent. If it prints `date from SEND DATE`, check the date in the PDF.
+- Read all of `<name>.raw.txt` (prose and table rows in the right order), except the disclaimer. Use `<name>.layout.txt`, or `pdftotext -table -f <page> -l <page>`, only for charts and tables that `raw` splits into separate lists.
+- Compare `<name>.email.txt`, `<name>.page.txt` and the PDF. They can disagree on numbers or ratings; use the PDF and note the difference.
 
 ### W2: Write the notes
-Formats are in `ingest-tcbs/references/note-formats.md`, with `MBS:` instead of `TCBS:`. Live example: `invest/daily/2026/12/2026-12-28.md` and the entries that link to it.
-- **Daily** `invest/daily/YYYY/MM/<date>.md`: week recap, macro, MBS view, recommendations, portfolio table, `Quyết định của mình`. Say at the top that the figures are for the **previous week**. If the note exists, append a `## MBS (chiến lược tuần DD/MM)` section instead.
-- **Theme `chien-luoc-thi-truong-mbs`**: always append an entry with support, resistance, the cautious scenario, sectors to watch and the portfolio table.
-- **Other themes**, when the report has real content for them: `vi-mo-viet-nam` (OMO, FX swap, interbank and exchange rates, Fed), `nganh-ngan-hang`, `dong-von-ngoai` (foreign and proprietary flows), `gia-hang-hoa`, `nganh-chung-khoan` (liquidity), `nganh-bat-dong-san`.
-- **Tickers in "Danh mục cổ phiếu tiêu biểu"** (target price, 2026 forecast, thesis): append an entry. The portfolio is monthly, so skip a ticker whose target and thesis have not changed since the last report. Create the file if it is missing (unlike the morning brief); check the company name and exchange first, because the report does not give them.
-- **`reports/index.md`**: one row for the PDF.
-- **`market-daily.csv`**: never written. The report only has weekly averages.
+Formats are in `ingest-tcbs/references/note-formats.md`, with `MBS:` instead of `TCBS:`.
+
+| Kind | Daily note | Themes | Tickers |
+|---|---|---|---|
+| `weekly` | week recap, macro, MBS view, portfolio table | always `chien-luoc-thi-truong-mbs`; others with real content (`vi-mo-viet-nam`, `nganh-ngan-hang`, `dong-von-ngoai`, `gia-hang-hoa`, `nganh-chung-khoan`, `nganh-bat-dong-san`) | "Danh mục cổ phiếu tiêu biểu" |
+| `strategy` | main points | the matching theme (e.g. FTSE → `dong-von-ngoai`) | only the few most affected |
+| `sector` | ratings, one line per ticker | the sector theme, with a table of ratings or forecasts | every ticker with a rating, target or own forecast |
+| `stock` | rating and key results | the sector theme, if it adds something for the sector | that ticker |
+| `warrant` | market breadth and value | `chung-quyen` | none |
+
+Live examples: `weekly` 2026-12-28, `sector` 2026-12-03 and 2026-12-24, `stock` and `strategy` 2026-09-10, `warrant` 2026-10-23.
+
+- **Daily** `invest/daily/YYYY/MM/<date>.md`. If the note exists, append a `## MBS (<report>)` section and change nothing else. For a weekly report, say at the top that the figures are for the **previous week**.
+- **Ticker files** are created when missing if the report gives a rating, a target or its own forecast (unlike the morning brief). Check the company name and exchange first if the report does not give them.
+- The weekly portfolio is monthly, so skip a ticker whose target and thesis have not changed since the last report.
+- **`reports/index.md`**: one row per PDF.
+- **`market-daily.csv`**: never written.
 
 Rules:
-- The portfolio has target prices but no rating. Write `MBS: giá mục tiêu <x> đ (<date>)`; never "Mua".
-- Compare MBS's upside column with the closing prices on the performance pages. If they do not match, keep MBS's number and add the recalculated one, labelled as ours.
-- When MBS and TCBS disagree (foreign YTD, Brent…), keep both, with sources.
+- Use MBS's own rating words (KHẢ QUAN, TRUNG LẬP, KÉM KHẢ QUAN) with the target: `MBS: KHẢ QUAN, giá mục tiêu <x> đ (<date>)`. When there is no rating, write that; never turn a target or a forecast into "Mua".
+- Give the price and date behind each target. If MBS's upside does not match its own prices, keep MBS's number and add the recalculated one, labelled as ours.
+- When MBS and TCBS disagree, keep both, with sources.
+- **Old reports:** use the real report date, create the daily note if needed (say that it has no session data), and append at the bottom of tickers and themes with `(ghi bổ sung DD/MM/YYYY)` in the heading. If a later report replaces a target, say so in the older entry when writing it.
 
-### W3: Check the numbers and move the email
-- Check every number you wrote against `<date>.raw.txt`. Only recalculated values and figures quoted from other notes may be missing there.
-- Move the `.eml` to `inbox/_processed/mbs/`, then continue from Step 6.
+### W3: Check the numbers and move the emails
+- Check every number you wrote against that report's `raw`, `page` and `email` text. Only recalculated values and figures quoted from other notes may be missing there.
+- Move the `.eml` files to `inbox/_processed/mbs/`, then continue from Step 6.
 
 ## Fallback (no Tesseract, or OCR unusable)
 - View the images with the Read tool (about 400–500 tokens each).

@@ -38,3 +38,14 @@ Dịch vụ kỹ thuật dầu khí: cơ khí xây dựng (EPC), vận hành b�
 - Nguồn: [Báo cáo TCBS chuyển sàn](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261217_TCBS_Bao_Cao_Su_Kien_Thi_Truong_Chuyen_San_HNX_Sang_HOSE_VN.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: MBS: KHẢ QUAN, giá mục tiêu 47.800 đ (ghi bổ sung 29/12/2026)
+- **MBS: KHẢ QUAN, giá mục tiêu 47.800 đ (2026-12-03)**, một trong ba mã ưu tiên. Giá 2/12 27.100 đ, chênh ~+76,4% (tính khi ingest). Giá 25/12: 25.300 đ (báo cáo tuần MBS 28/12).
+- **Dự phóng MBS:** LN ròng 2026 2.157 tỷ (+18,5%), 2027 2.946 tỷ (+36,6%) dù doanh thu 2027 −19,7%; P/E 2027F 6,0.
+- **Luận điểm:** backlog 2027 khoảng 20 nghìn tỷ; Lô B (3 gói EPCI khoảng 1,2 tỷ USD, FSO khoảng 480 triệu USD); QatarEnergy tối thiểu khoảng 1,5 tỷ USD, ghi nhận 2027–2030; ít nhạy với giá dầu.
+- **Yếu tố thúc đẩy:** nghị định Luật Dầu khí đúng hạn; có thể hoàn nhập dự phòng tối đa ~635 tỷ (Q4/2026).
+- **Rủi ro:** Lô B lùi sang cuối 2027 hoặc 2028; FID Hải Sư Vàng, Cá Voi Xanh chậm.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
+
+**Quyết định của mình:**

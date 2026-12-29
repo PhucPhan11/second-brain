@@ -113,3 +113,13 @@ Chủ đề ngành, gồm hai nhóm: (1) vận tải biển (tàu dầu PVT, PVP
 - Nguồn: [Báo cáo TCBS cán cân thương mại](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261222_Can_can_thuong_mai_11T2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/06/2026-06-08|2026-06-08]]: HAH đặt kế hoạch 2026 thận trọng, tăng gấp đôi số tàu đóng mới (MBS) (ghi bổ sung 29/12/2026)
+- **Kế hoạch 2026:** doanh thu 5.140 tỷ (+0,9%); LNST công ty mẹ 1.250 tỷ (+3,6%); sản lượng 1.202.300 TEU (−16,6%), gồm cảng 500.000 (−14,6%), tàu 496.600 (−26,4%), depot 205.700 (+14,1%).
+- **Đội tàu:** 4 tàu 3.000 TEU và 4 tàu 7.100 TEU đến cuối 2028; mục tiêu khoảng 30 tàu. ONE thành cổ đông Pan-HaiAn.
+- Ban lãnh đạo HAH cho rằng căng thẳng Trung Đông hỗ trợ giá cước và nhu cầu thuê tàu; yêu cầu giảm phát thải giúp bớt dư cung.
+- MBS không đưa khuyến nghị (2026-06-08).
+- Liên quan: [[invest/tickers/HAH|HAH]]
+- Nguồn: [Báo cáo MBS HAH ĐHCĐ 2026](https://mbs.com.vn/files/uploads/2026/06/HAH_CapnhatDaihoicodong2026.pdf) · [trang web MBS](https://www.mbs.com.vn/hah-cap-nhat-thong-tin-dhcd-thuong-nien-2026/)
+
+**Quyết định của mình:**

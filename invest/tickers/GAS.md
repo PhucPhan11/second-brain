@@ -26,3 +26,13 @@ Thu gom, phân phối khí khô, LPG. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin TCBS 18/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-03|2026-12-03]]: MBS: TRUNG LẬP, giá mục tiêu 81.400 đ (ghi bổ sung 29/12/2026)
+- **MBS: TRUNG LẬP, giá mục tiêu 81.400 đ (2026-12-03)**, vì giá đã gần mục tiêu. Giá 2/12 72.100 đ, chênh ~+12,9% (tính khi ingest). Giá 25/12: 67.300 đ (báo cáo tuần MBS 28/12).
+- **Dự phóng MBS:** LN ròng 2026 15.715 tỷ (+37,7%), 2027 14.896 tỷ (−5,2%); tỷ suất cổ tức 2027 7,5%.
+- **Luận điểm:** tăng trưởng từ LNG (Thị Vải 1 → 3 triệu tấn/năm) và khí Lô B từ 8/2027.
+- **Rủi ro:** cơ chế Qc và giá điện LNG chưa rõ; Sơn Mỹ (3,6 triệu tấn/năm) có thể trễ sang 2028.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
+
+**Quyết định của mình:**
