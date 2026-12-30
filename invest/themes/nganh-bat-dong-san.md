@@ -185,3 +185,37 @@ Chủ đề ngành gồm 14 DN nhà ở niêm yết TCBS theo dõi (VHM, NVL, KD
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: BĐS dân cư chuyển từ gom quỹ đất sang chọn lọc dự án (TCBS, đề ngày 24/12)
+**TCBS (2026-12-29):** báo cáo ghi không phải khuyến nghị đầu tư. TCBS đánh giá đây là thay đổi về mô hình, sẽ tiếp tục cả khi thị trường phục hồi.
+- **Mô hình cũ (2018–2022):** tồn kho mười doanh nghiệp tăng 2,7 lần (99 → 267 nghìn tỷ), nợ vay 1,9 lần; vòng quay tồn kho 0,61 → 0,23 lần.
+- **Từ cuối 2022 đến Q3/2026:** tồn kho +82% lên 485 nghìn tỷ, 84% phần tăng từ VHM; không tính VHM chỉ +18%. Dòng tiền kinh doanh không gồm VHM âm luỹ kế 49 nghìn tỷ từ 2022.
+- **Dự kiến của TCBS:** biên lợi nhuận thấp hơn nhưng ổn định hơn; nhu cầu vốn đỉnh 2027–2028; quỹ đất tăng theo số sản phẩm, không theo diện tích.
+
+**Năm hướng và doanh nghiệp (● = có sự kiện đã công bố 2025–2026, không phản ánh mức độ):**
+
+| Mã | Thu hẹp danh mục | Vị trí, cách tạo quỹ đất | Căn hộ, NƠXH | Quay vòng vốn, đối tác | Vốn cổ phần |
+|---|---|---|---|---|---|
+| [[invest/tickers/DXG\|DXG]] | ● | ● | ● | – | ● |
+| [[invest/tickers/KDH\|KDH]] | – | ● | ● | ● | – |
+| [[invest/tickers/VHM\|VHM]] | ● | ● | ● | – | – |
+| NVL | ● | – | – | ● | ● |
+| [[invest/tickers/NLG\|NLG]] | – | – | ● | ● | ● |
+| PDR | ● | ● | – | ● | ● |
+| [[invest/tickers/DIG\|DIG]] | ● | – | – | ● | – |
+| HDC | ● | – | ● | ● | – |
+| AGG | – | ● | – | – | – |
+| SCR | – | ● | – | – | ● |
+
+**Áp lực và chính sách:**
+- Trái phiếu BĐS đáo hạn 136 nghìn tỷ năm 2027 (riêng Q2 62 nghìn tỷ), 123 nghìn tỷ năm 2028. Lãi vay mua nhà thả nổi 13–15%.
+- Q3/2026: tỷ lệ hấp thụ TP.HCM 45%; Hà Nội bán 3.900 căn, −66%.
+- Nhà ở xã hội đăng ký 926.329 căn (10/2026); lợi nhuận định mức 10%, đề xuất 13% còn là dự thảo. Ba luật sửa đổi hiệu lực 1/7/2027.
+
+**Thị trường 2026 (Bộ Xây dựng, [[invest/daily/2026/12/2026-12-28|2026-12-28]]):** hơn 464.000 giao dịch, giảm gần 20%; giá chung cư −5–15%, nhà riêng lẻ và đất nền −10–20%.
+- **Theo dõi:** KDH lấy ý kiến cổ đông đến 05/01/2027 (hai dự án, 58.409 tỷ).
+- **Điều có thể đổi nhận định:** bán hàng dự án mới chậm; lợi nhuận định mức NƠXH không được nâng; doanh nghiệp quay lại gom đất khi lãi suất giảm.
+- Liên quan: [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]] · [[invest/themes/mua-ban-sap-nhap|mua-ban-sap-nhap]] (NVL, PDR, HDC, AGG, SCR chưa có file ticker)
+- Nguồn: [Báo cáo TCBS BĐS dân cư](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf) · bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**

@@ -227,3 +227,17 @@ Chủ đề: diễn biến mua/bán ròng của khối ngoại trên thị trư�
 - Nguồn: [Báo cáo MBS Danh mục FTSE GEIS](https://mbs.com.vn/files/uploads/2026/09/BC_CLTT_20260909.pdf) · [trang web MBS](https://www.mbs.com.vn/bao-cao-chien-luoc-thi-truong-danh-muc-ftse-geis-nhung-co-phieu-tam-diem-thu-hut-dong-von-nuoc-ngoai/)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Khối ngoại mua ròng hai phiên liên tiếp (28–29/12)
+| Phiên | Ròng HoSE | Mua ròng | Bán ròng |
+|---|---|---|---|
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | +176,9 tỷ | VIC, HPG, TCB | MSB, SHB, FPT |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | +556,6 tỷ | TCB, VCB, SSI, VHM | VIC, HDB, STB, SHB |
+
+- TCB được mua ròng và SHB bị bán ròng cả hai phiên; VIC chuyển từ mua ròng sang bị bán ròng mạnh nhất.
+- **Luỹ kế từ đầu năm:** bán ròng 139.901,1 tỷ trên HoSE (đến 29/12).
+- Từ 28/12, số liệu HoSE gồm cả 299 cổ phiếu chuyển từ HNX.
+- Liên quan: [[invest/tickers/TCB|TCB]] · [[invest/tickers/VCB|VCB]] · [[invest/tickers/SSI|SSI]] · [[invest/tickers/VHM|VHM]] · [[invest/tickers/VIC|VIC]] · [[invest/tickers/HPG|HPG]] · [[invest/tickers/STB|STB]] · [[invest/tickers/SHB|SHB]] · [[invest/tickers/FPT|FPT]] (MSB, HDB chưa có file ticker)
+- Nguồn: bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**

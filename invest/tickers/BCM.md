@@ -27,3 +27,11 @@ Phát triển khu công nghiệp, đô thị và hạ tầng tại khu vực Bì
 - Nguồn: [Báo cáo MBS ngành KCN](https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-khu-cong-nghiep-loi-nhuan-q4-2026-tang-nho-nhom-cao-su/)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Phát hành trái phiếu riêng lẻ lần 3 và 4 năm 2026
+- **TCBS:** không có khuyến nghị mới trong bản tin (2026-12-29); gần nhất là Chờ mua ([[invest/daily/2026/12/2026-12-25|2026-12-25]]).
+- HĐQT duyệt ngày 28/12: lần 3 tối đa 586 tỷ, góp vốn cho cao tốc TP.HCM – Thủ Dầu Một – Chơn Thành và Vành đai 4 TP.HCM; lần 4 tối đa 800 tỷ, cơ cấu lại các khoản vay tại BIDV.
+- Chi tiết: [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]]
+- Nguồn: bản tin TCBS 29/12/2026
+
+**Quyết định của mình:**

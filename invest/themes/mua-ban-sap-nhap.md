@@ -40,3 +40,12 @@ Chủ đề M&A: quy mô thị trường, các thương vụ có doanh nghiệp 
 - Nguồn: [Báo cáo TCBS M&A Việt Nam 2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261224_Bao_cao_chuyen_de_MA_Viet_Nam_2026_va_co_dong_nho_le.pdf) · bản tin TCBS 24/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: SBT nâng sở hữu Betrimex; HAG, VIXEX
+- **SBT:** HĐQT duyệt (28/12) nâng sở hữu trực tiếp và gián tiếp tại Betrimex từ 25,99% lên tối đa 60% (131,66 triệu cp), mua từ cổ đông hiện hữu, xong trước 30/6/2027.
+- **HAG:** ông Đoàn Nguyên Đức đăng ký mua 50 triệu cp (31/12/2026–29/1/2027), từ 25,72% lên 29,66% nếu hoàn tất. ([[invest/daily/2026/12/2026-12-28|2026-12-28]])
+- **VIXEX:** SBI cùng đối tác và FPT xem xét đầu tư, hướng tới tổng 49%. → [[invest/themes/tai-san-ma-hoa|tai-san-ma-hoa]] · [[invest/tickers/FPT|FPT]]
+- (SBT, HAG chưa có file ticker)
+- Nguồn: bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**

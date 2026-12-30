@@ -119,3 +119,13 @@ Nhà phát triển BĐS nhà ở lớn nhất; thành viên Vingroup. File ghi d
 - Nguồn: [Báo cáo MBS Danh mục FTSE GEIS](https://mbs.com.vn/files/uploads/2026/09/BC_CLTT_20260909.pdf) · [trang web MBS](https://www.mbs.com.vn/bao-cao-chien-luoc-thi-truong-danh-muc-ftse-geis-nhung-co-phieu-tam-diem-thu-hut-dong-von-nuoc-ngoai/)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Ba lô trái phiếu 5.595 tỷ được Vinpearl bảo đảm; ngừng mở rộng quỹ đất (TCBS)
+- **TCBS:** không có khuyến nghị (2026-12-29).
+- **Trái phiếu riêng lẻ:** VHML12623 (tối đa 1.870 tỷ), VHML12624 (2.135 tỷ), VHML12625 (1.590 tỷ), tổng 5.595 tỷ; HĐQT Vinpearl ngày 28/12 duyệt dùng tài sản của Vinpearl làm tài sản bảo đảm. → [[invest/tickers/VPL|VPL]] · [[invest/themes/thi-truong-trai-phieu|thi-truong-trai-phieu]]
+- **Báo cáo BĐS dân cư:** VHM tuyên bố ngừng mở rộng quỹ đất trong nước (16/06/2026), nhưng chiếm 84% phần tăng tồn kho của nhóm mười doanh nghiệp từ cuối 2022 do triển khai nhiều đại dự án cùng lúc; khởi công 4.400 căn nhà ở xã hội ở Hưng Yên.
+- Khối ngoại mua ròng VHM phiên 29/12.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS BĐS dân cư](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf) · bản tin TCBS 29/12/2026
+
+**Quyết định của mình:**

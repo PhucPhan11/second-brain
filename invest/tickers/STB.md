@@ -15,3 +15,12 @@ Ngân hàng tư nhân, đang trong đề án tái cơ cấu; tên cũ Sài Gòn 
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Tổng Giám đốc mới; đối tác của sàn SCEX
+- **TCBS:** không có khuyến nghị (2026-12-29). Chỉ có tin doanh nghiệp.
+- Bà Nguyễn Thị Kiều Anh làm Tổng Giám đốc (công bố 28/12) sau khi NHNN chấp thuận; trước đó là Quyền Tổng Giám đốc từ 2/11/2026.
+- Sacombank là đối tác của SCEX, sàn tài sản mã hóa đầu tiên được cấp phép; hai bên ký hợp tác ngày 04/12. → [[invest/themes/tai-san-ma-hoa|tai-san-ma-hoa]]
+- Khối ngoại bán ròng STB phiên 29/12.
+- Nguồn: [Báo cáo TCBS Tài sản mã hóa 12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_TSMH_Cap_nhat_quy_dinh_giam_sat_va_tien_do_ung_vien_lap_san_thang_12_2026.pdf) · bản tin TCBS 29/12/2026
+
+**Quyết định của mình:**

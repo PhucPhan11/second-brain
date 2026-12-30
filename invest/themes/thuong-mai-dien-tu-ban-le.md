@@ -76,3 +76,11 @@ Theo dõi tác động của sàn TMĐT (Shopee, TikTok Shop, Lazada, Tiki) lên
 - Nguồn: [Báo cáo TCBS ngành Bán lẻ](https://www.tcbs.com.vn/wp-content/uploads/2026/12/21122026_Bao-cao-nganh-Ban-le-Truoc-them-KQKD-Q4_2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Bộ Tài chính xác nhận không gia hạn giảm VAT 2%
+- VAT nhiều hàng hoá, dịch vụ về 10% (từ 8%) từ 01/01/2027. Tín hiệu theo dõi ở các mục trên (gia hạn giảm VAT) như vậy không xảy ra.
+- Cùng lúc, đề xuất VAT 10% với xăng dầu tương đương khoảng 1.900 tỷ/tháng, phần lớn do người tiêu dùng trả. TCBS đánh giá sức mua hộ gia đình "tiêu cực, ngay trước Tết" (2026-12-28).
+- Chi tiết: [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]] · [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo TCBS VAT xăng dầu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261228_Xang_dau_Cap_nhat_De_xuat_ap_lai_VAT_10_tac_dong_kinh_te_PLX_OIL.pdf)
+
+**Quyết định của mình:**

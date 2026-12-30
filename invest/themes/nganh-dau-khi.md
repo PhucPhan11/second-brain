@@ -146,3 +146,32 @@ Chủ đề ngành: thượng nguồn – dịch vụ dầu khí (PVS, PVD, PVT)
 - Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Đề xuất áp lại VAT 10% với xăng dầu (TCBS); PVT xuống Chờ mua
+**Tình trạng:** dự thảo nghị quyết đã giải trình ý kiến, **chưa ban hành**, dự kiến hiệu lực 01/01/2027. Nếu không có văn bản mới, VAT vẫn về 10% theo luật, còn ưu đãi thuế nhập khẩu và BVMT hết hiệu lực.
+
+| Thuế | Hiện nay | Phương án 1 (đề xuất) | Phương án 2 | Từ 01/4/2027 nếu không gia hạn |
+|---|---|---|---|---|
+| VAT | không phải nộp | 10% | 10% | 10% |
+| BVMT xăng (đ/lít) | 0 | 0 | 1.000 | 4.000 |
+| BVMT diesel (đ/lít) | 0 | 0 | 0 | 2.000 |
+| TTĐB xăng E10 | 0% | 0% | 0% | 7% |
+| Nhập khẩu xăng / diesel | 0% | 0% | 0% | 10% / 7% |
+
+- **Giá bán lẻ (TCBS tính, giá trước thuế không đổi):** E10 18.631 → ~20.500 đ/lít (phương án 1); khoảng 25.900 nếu hết mọi ưu đãi sau 31/3/2027. Diesel 22.357 → ~24.600.
+- **Đánh giá của TCBS (2026-12-28), báo cáo ghi không phải khuyến nghị đầu tư:**
+
+| Mã | Đánh giá | VAT đầu vào chờ khấu trừ 30/9 | Nhu cầu vốn thêm tối đa |
+|---|---|---|---|
+| [[invest/tickers/PLX\|PLX]] | Trung tính | 1.578 tỷ | 1.389 tỷ |
+| [[invest/tickers/OIL\|OIL]] | Trung tính, nhạy với sản lượng | 501 tỷ | 289 tỷ |
+| [[invest/tickers/BSR\|BSR]] | Tích cực, dòng tiền | 6.509 tỷ | (không nêu) |
+
+- **Còn bỏ ngỏ:** cách tính VAT cho hàng nhập trước 01/01/2027; nghị định kinh doanh xăng dầu (yêu cầu trong tháng 12, chưa có), dự thảo bỏ Quỹ bình ổn giá.
+- **Theo dõi:** sản lượng bán tháng 1/2027; lộ trình thuế trước 31/3/2027.
+- **TCBS: Chờ mua PVT (2026-12-28)**, trước đó Nắm giữ ([[invest/daily/2026/12/2026-12-21|2026-12-21]]). → [[invest/tickers/PVT|PVT]]
+- 29/12: các vụ tấn công tàu chở dầu gần Hormuz đẩy Brent lên quanh 91 USD. → [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Liên quan: [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]] · mục dự thảo ngày [[invest/daily/2026/12/2026-12-23|2026-12-23]]
+- Nguồn: [Báo cáo TCBS VAT xăng dầu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261228_Xang_dau_Cap_nhat_De_xuat_ap_lai_VAT_10_tac_dong_kinh_te_PLX_OIL.pdf) · bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**

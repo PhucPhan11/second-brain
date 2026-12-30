@@ -441,3 +441,30 @@ Danh sách báo cáo phân tích, mới nhất ở dưới. Cột Ngày link v�
 | [[invest/daily/2026/10/2026-10-23\|2026-10-23]] | Phân tích | Chứng quyền | MBS - Báo cáo Chứng quyền Tuần 19/10–23/10/2026 (ghi bổ sung 29/12/2026) | [PDF](https://mbs.com.vn/files/uploads/2026/10/Bao-cao-Chung-quyen_Tuan-23.10.26.pdf) | [[invest/themes/chung-quyen\|chung-quyen]] |
 | [[invest/daily/2026/12/2026-12-03\|2026-12-03]] | Phân tích | Chủ đề | MBS - Triển vọng 2027 ngành Dầu khí: Giữa bão địa chính trị, dòng dầu khí vẫn chảy (ghi bổ sung 29/12/2026) | [PDF](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) | [[invest/themes/nganh-dau-khi\|nganh-dau-khi]] |
 | [[invest/daily/2026/12/2026-12-24\|2026-12-24]] | Phân tích | Chủ đề | MBS - Ngành KCN: Lợi nhuận Q4/2026 tăng nhờ nhóm cao su (ghi bổ sung 29/12/2026) | [PDF](https://mbs.com.vn/files/uploads/2026/12/BDSkhucongnghiep_20261224.pdf) | [[invest/themes/nganh-khu-cong-nghiep\|nganh-khu-cong-nghiep]] |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | Phân tích | Chủ đề | Đề xuất áp lại VAT 10% với xăng dầu từ 2027: Tác động tới PLX và OIL | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261228_Xang_dau_Cap_nhat_De_xuat_ap_lai_VAT_10_tac_dong_kinh_te_PLX_OIL.pdf) | [[invest/themes/nganh-dau-khi\|nganh-dau-khi]] |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | PVT | Báo cáo 1-click PVT (khuyến nghị Chờ mua) | [PDF](https://static.tcbs.com.vn/oneclick/PVT.pdf) | [[invest/tickers/PVT\|PVT]] |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | VIC | Báo cáo 1-click VIC | [PDF](https://static.tcbs.com.vn/oneclick/VIC.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | HPG | Báo cáo 1-click HPG | [PDF](https://static.tcbs.com.vn/oneclick/HPG.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | TCB | Báo cáo 1-click TCB | [PDF](https://static.tcbs.com.vn/oneclick/TCB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | MSB | Báo cáo 1-click MSB | [PDF](https://static.tcbs.com.vn/oneclick/MSB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | SHB | Báo cáo 1-click SHB | [PDF](https://static.tcbs.com.vn/oneclick/SHB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | FPT | Báo cáo 1-click FPT | [PDF](https://static.tcbs.com.vn/oneclick/FPT.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | HAG | Báo cáo 1-click HAG | [PDF](https://static.tcbs.com.vn/oneclick/HAG.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-28\|2026-12-28]] | 1-click | GEX | Báo cáo 1-click GEX | [PDF](https://static.tcbs.com.vn/oneclick/GEX.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | Phân tích | Chủ đề | BĐS dân cư: từ gom quỹ đất sang chọn lọc dự án | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf) | [[invest/themes/nganh-bat-dong-san\|nganh-bat-dong-san]] |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | Phân tích | Chủ đề | Tài sản mã hóa tháng 12/2026: cập nhật quy định giám sát và tiến độ các ứng viên lập sàn | [PDF](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_TSMH_Cap_nhat_quy_dinh_giam_sat_va_tien_do_ung_vien_lap_san_thang_12_2026.pdf) | [[invest/themes/tai-san-ma-hoa\|tai-san-ma-hoa]] |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | DPM | Báo cáo 1-click DPM (khuyến nghị Chờ mua) | [PDF](https://static.tcbs.com.vn/oneclick/DPM.pdf) | [[invest/tickers/DPM\|DPM]] |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | TCB | Báo cáo 1-click TCB | [PDF](https://static.tcbs.com.vn/oneclick/TCB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | VCB | Báo cáo 1-click VCB | [PDF](https://static.tcbs.com.vn/oneclick/VCB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | SSI | Báo cáo 1-click SSI | [PDF](https://static.tcbs.com.vn/oneclick/SSI.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | VHM | Báo cáo 1-click VHM | [PDF](https://static.tcbs.com.vn/oneclick/VHM.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | VIC | Báo cáo 1-click VIC | [PDF](https://static.tcbs.com.vn/oneclick/VIC.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | HDB | Báo cáo 1-click HDB | [PDF](https://static.tcbs.com.vn/oneclick/HDB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | STB | Báo cáo 1-click STB | [PDF](https://static.tcbs.com.vn/oneclick/STB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | SHB | Báo cáo 1-click SHB | [PDF](https://static.tcbs.com.vn/oneclick/SHB.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | GVR | Báo cáo 1-click GVR | [PDF](https://static.tcbs.com.vn/oneclick/GVR.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | VPL | Báo cáo 1-click VPL | [PDF](https://static.tcbs.com.vn/oneclick/VPL.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | HAG | Báo cáo 1-click HAG | [PDF](https://static.tcbs.com.vn/oneclick/HAG.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | HUT | Báo cáo 1-click HUT | [PDF](https://static.tcbs.com.vn/oneclick/HUT.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | SBT | Báo cáo 1-click SBT | [PDF](https://static.tcbs.com.vn/oneclick/SBT.pdf) | (chưa fetch) |
+| [[invest/daily/2026/12/2026-12-29\|2026-12-29]] | 1-click | BCM | Báo cáo 1-click BCM | [PDF](https://static.tcbs.com.vn/oneclick/BCM.pdf) | (chưa fetch) |

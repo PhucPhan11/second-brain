@@ -72,3 +72,13 @@ File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 14/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: DPM Chờ mua; Vinachem đổi tên và dự án kali tại Lào
+- **TCBS: Chờ mua DPM (2026-12-29);** biên lợi nhuận "đã đi qua vùng đỉnh và chưa có động lực tăng trở lại". Doanh thu 2026 ước ~20.500 tỷ (+24%). → [[invest/tickers/DPM|DPM]]
+- **Vinachem** (28/12) đổi tên thành Tập đoàn Hóa chất Quốc gia Việt Nam. Doanh thu hợp nhất 2026 ước 69.012 tỷ (+12%), phân bón khoảng 63%.
+- **Muối mỏ kali tại Lào:** ~500 triệu USD, 500.000 tấn/năm, tái khởi động từ 10/2026, mục tiêu sản xuất trong 2028. Việt Nam nhập gần 1 triệu tấn kali mỗi năm.
+- Chính phủ yêu cầu phát triển hoá chất tinh khiết cho bán dẫn.
+- Liên quan: [[invest/tickers/DCM|DCM]] · [[invest/themes/gia-hang-hoa|gia-hang-hoa]]
+- Nguồn: [1-click DPM](https://static.tcbs.com.vn/oneclick/DPM.pdf) · bản tin TCBS 29/12/2026
+
+**Quyết định của mình:**

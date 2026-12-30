@@ -48,3 +48,12 @@ Lọc dầu Dung Quất. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: VAT đầu vào tồn đọng 6.509 tỷ sẽ được khấu trừ nếu áp lại VAT (TCBS)
+- **TCBS: tác động "tích cực, dòng tiền" (2026-12-28)**, lợi nhuận gần như không đổi. Báo cáo ghi không phải khuyến nghị đầu tư.
+- VAT đầu vào chờ khấu trừ tăng từ 136 tỷ (31/12/2025) lên 6.509 tỷ (30/9/2026), vì mua đầu vào có VAT nhưng bán ra không có thuế để bù. BSR hưởng lợi rõ hơn PLX, OIL.
+- **Theo dõi:** nghị quyết có kịp ban hành trước 01/01/2027; tốc độ khấu trừ.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [Báo cáo TCBS VAT xăng dầu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261228_Xang_dau_Cap_nhat_De_xuat_ap_lai_VAT_10_tac_dong_kinh_te_PLX_OIL.pdf) · bản tin TCBS 28/12/2026
+
+**Quyết định của mình:**

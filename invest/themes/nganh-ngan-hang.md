@@ -200,3 +200,13 @@ Chủ đề ngành: các ngân hàng niêm yết (quốc doanh VCB, BID, CTG; t�
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Lãi suất 1 tuần lên 9,5%; STB có Tổng Giám đốc mới
+- **Liên ngân hàng 28/12:** qua đêm 1,6%/năm (−1,3 điểm %), 1 tuần 9,5%/năm (+0,7 điểm %); NHNN bơm ròng 6.960,4 tỷ. Chi tiết: [[invest/themes/vi-mo-viet-nam|vi-mo-viet-nam]]
+- **STB:** bà Nguyễn Thị Kiều Anh làm Tổng Giám đốc (28/12). → [[invest/tickers/STB|STB]]
+- **Sàn tài sản mã hóa:** Sacombank là đối tác của SCEX (đã được cấp phép); CAEX thuộc hệ sinh thái VPBank. → [[invest/themes/tai-san-ma-hoa|tai-san-ma-hoa]]
+- **Giá và dòng tiền:** phần lớn cổ phiếu ngân hàng giảm 28/12, tăng lại 29/12. Khối ngoại 29/12 mua ròng TCB, VCB; bán ròng HDB, STB, SHB.
+- Liên quan: [[invest/tickers/TCB|TCB]] · [[invest/tickers/VCB|VCB]] · [[invest/tickers/SHB|SHB]] · [[invest/tickers/VPB|VPB]] (HDB chưa có file ticker)
+- Nguồn: [Báo cáo TCBS Tài sản mã hóa 12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_TSMH_Cap_nhat_quy_dinh_giam_sat_va_tien_do_ung_vien_lap_san_thang_12_2026.pdf) · bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**

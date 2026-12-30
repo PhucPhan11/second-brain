@@ -63,3 +63,14 @@ Vận tải dầu thô, sản phẩm dầu, LPG. File ghi dồn, mới nhất �
 - Nguồn: [Báo cáo MBS ngành Dầu khí 2027](https://mbs.com.vn/files/uploads/2026/12/DauKhi_20261203-2.pdf) · [trang web MBS](https://www.mbs.com.vn/nganh-dau-khi-giua-bao-dia-chinh-tri-dong-dau-khi-van-chay/)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Khuyến nghị trong bản tin: Chờ mua (trước đó Nắm giữ)
+- **TCBS: Chờ mua (2026-12-28).** Mức trước là Nắm giữ ([[invest/daily/2026/12/2026-12-21|2026-12-21]]). Bản tin không giải thích việc đổi mức; lý do thận trọng nêu ra: địa chính trị khó lường làm cước biến động, thị trường chung chưa thuận lợi trong ngắn hạn.
+- **Ước KQKD 2026:** như bản tin 21/12: doanh thu 21.000 tỷ (+28% YoY, 127% kế hoạch), LNTT 3.000 tỷ (+81%). LNTT Q4 ước 1.020 tỷ (+130% YoY, +67% QoQ; bản tin 21/12 ghi +133% và +66%).
+- **Luận điểm:** đội tàu 69 chiếc (hơn 2,1 triệu DWT), kế hoạch khoảng 100 chiếc; cước dầu cao do gián đoạn tại Hormuz; tái ký hợp đồng định hạn ở mặt bằng cao trong 2027.
+- P/E forward 2026 ~5,4x (ngành 10,8x); P/B 1,0x.
+- **1-click (lấy ngày 25/12):** giá 17,6 nghìn đ; vốn hoá 9.072 tỷ; P/E 5,9; P/B 0,9; cổ tức 0,0%; TCRating 2,8/5.
+- Chi tiết ngành: [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- Nguồn: [1-click PVT](https://static.tcbs.com.vn/oneclick/PVT.pdf) · bản tin TCBS 28/12/2026
+
+**Quyết định của mình:**

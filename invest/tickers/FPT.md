@@ -32,3 +32,13 @@ Công nghệ thông tin, viễn thông, giáo dục; mở rộng sang bán dẫn
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: Ký ghi nhớ với SBI, GELEX và VIXEX về tài sản mã hóa
+- **TCBS:** không có khuyến nghị (2026-12-28). Chỉ có tin doanh nghiệp.
+- Biên bản ghi nhớ ký ngày 25/12 về tài chính số và blockchain. SBI cùng các đối tác và FPT xem xét phương án đầu tư, hướng tới tổng sở hữu tương đương 49% VIXEX, tùy phê duyệt. Tiếp nối định hướng nêu ngày [[invest/daily/2026/12/2026-12-22|2026-12-22]].
+- VIXEX chưa công bố đủ vốn 10.000 tỷ và an toàn thông tin cấp độ 4, là hai điều kiện cấp phép (báo cáo TCBS 29/12).
+- Khối ngoại bán ròng FPT phiên 28/12.
+- Chi tiết: [[invest/themes/tai-san-ma-hoa|tai-san-ma-hoa]]
+- Nguồn: [Báo cáo TCBS Tài sản mã hóa 12/2026](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_TSMH_Cap_nhat_quy_dinh_giam_sat_va_tien_do_ung_vien_lap_san_thang_12_2026.pdf) · bản tin TCBS 28/12/2026
+
+**Quyết định của mình:**

@@ -68,3 +68,12 @@ Theo dõi phát hành, lãi suất, đáo hạn trái phiếu doanh nghiệp và
 - Nguồn: bản tin TCBS 24/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: VHM ba lô 5.595 tỷ; BCM 1.386 tỷ; HUT dừng trái phiếu chuyển đổi
+- **VHM:** VHML12623 (tối đa 1.870 tỷ), VHML12624 (2.135 tỷ), VHML12625 (1.590 tỷ); bảo đảm bằng tài sản của Vinpearl. → [[invest/tickers/VHM|VHM]] · [[invest/tickers/VPL|VPL]]
+- **BCM:** lần 3 tối đa 586 tỷ (góp vốn đường cao tốc và Vành đai 4), lần 4 tối đa 800 tỷ (cơ cấu nợ tại BIDV). → [[invest/tickers/BCM|BCM]]
+- **HUT (Tasco):** dừng chào bán trái phiếu chuyển đổi HUT426001 gần 3.561 tỷ, theo đề xuất của nhóm cổ đông sở hữu 66%. (chưa có file ticker)
+- **Đáo hạn trái phiếu BĐS:** 136 nghìn tỷ năm 2027 (54% tổng TPDN đáo hạn trong năm; riêng Q2 62 nghìn tỷ), 123 nghìn tỷ năm 2028, 81 năm 2029, 34 năm 2030. → [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS BĐS dân cư](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf) · bản tin TCBS 29/12/2026
+
+**Quyết định của mình:**

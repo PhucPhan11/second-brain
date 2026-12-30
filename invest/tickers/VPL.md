@@ -26,3 +26,10 @@ Khách sạn, nghỉ dưỡng, vui chơi giải trí và BĐS nghỉ dưỡng; t
 - Nguồn: [Báo cáo TCBS APEC 2027](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261217_Vi_mo_Bao_cao_chuyen_de_APEC_2027_tac_dong_kinh_te_va_co_phieu_huong_loi.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Dùng tài sản bảo đảm cho 5.595 tỷ trái phiếu của Vinhomes
+- **TCBS:** không có khuyến nghị (2026-12-29). Chỉ có tin doanh nghiệp.
+- HĐQT ngày 28/12 thông qua dùng tài sản của công ty bảo đảm cho ba lô trái phiếu riêng lẻ của Vinhomes: VHML12623, VHML12624, VHML12625; tổng mệnh giá tối đa 5.595 tỷ. Bản tin không nêu tài sản cụ thể. → [[invest/tickers/VHM|VHM]]
+- Nguồn: bản tin TCBS 29/12/2026
+
+**Quyết định của mình:**

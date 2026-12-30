@@ -55,3 +55,12 @@ Bất động sản nhà ở. File ghi dồn, mới nhất ở dưới.
 - Nguồn: [Báo cáo TCBS NLG](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261225_NLG_Cap_nhat_gap_go_doanh_nghiep.pdf) · bản tin TCBS 25/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Tách mảng nhà vừa túi tiền, hợp tác đối tác Nhật (TCBS, đề ngày 24/12)
+- **TCBS:** báo cáo ghi không phải khuyến nghị đầu tư (2026-12-29).
+- Tách mảng nhà vừa túi tiền thành Nam Long ADC, nhận vốn đối tác Nhật (07/2026); hợp tác dự án với Tokyu và Nishi-Nippon Railroad.
+- Tồn kho giảm từ cuối 2022 (nhóm NLG, HDG, SCR giảm 29–59%), ngược với KDH và VHM.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS BĐS dân cư](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf)
+
+**Quyết định của mình:**

@@ -143,3 +143,13 @@ Chủ đề theo dõi giá hàng hoá (dầu Brent, quặng sắt, than mỡ, ca
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Dầu và vàng 28–29/12 (TCBS)
+- **Brent (USD/thùng):** 90,15 (đóng cửa 28/12) → quanh 91 (chiều 29/12), do các vụ tấn công tàu chở dầu gần Hormuz.
+- **Vàng COMEX tháng 2/2027:** quanh 3.630 USD/oz (29/12).
+- **SJC (triệu đ/lượng):** 130,4–134,4 (28/12, −1,1 triệu so với cuối tuần trước), đi ngang 29/12.
+- **Urea trong nước:** chững lại, chịu áp lực giảm nhẹ theo giá thế giới. → [[invest/tickers/DPM|DPM]]
+- Liên quan: [[invest/themes/nganh-dau-khi|nganh-dau-khi]] · [[invest/themes/nganh-hoa-chat|nganh-hoa-chat]] · [[invest/daily/2026/12/2026-12-28|2026-12-28]]
+- Nguồn: bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**

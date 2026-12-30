@@ -36,3 +36,13 @@ Phát triển và môi giới bất động sản. File ghi dồn, mới nhất 
 - Nguồn: bản tin TCBS 23/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Chiến lược mới, chấm dứt hai khu đô thị ở tỉnh (TCBS, đề ngày 24/12)
+- **TCBS:** báo cáo ghi không phải khuyến nghị đầu tư (2026-12-29).
+- Chấm dứt hai khu đô thị Mái Dầm và Bá Hiến (04/08/2026), tổng khoảng 134,7 ha, ở Cần Thơ và Phú Thọ.
+- Chiến lược đầu tư mới: dồn vốn cho căn hộ; trọng tâm là khu quanh giao thông công cộng (TOD), khu trung tâm và metro; huy động bằng phát hành cổ phiếu.
+- **Rủi ro (chung cho xu hướng):** có thể ghi nhận tổn thất một lần khi dừng dự án; cổ đông bị pha loãng.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS BĐS dân cư](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf)
+
+**Quyết định của mình:**

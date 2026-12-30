@@ -168,3 +168,12 @@ Chủ đề ngành gồm 81 CTCK (SSI, VND, VIX, VCK, VPX, TCX, MBS, CTS, HCM, S
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-28|2026-12-28]]: 299 cổ phiếu HNX chính thức sang HoSE; HNX-Index dừng tính
+- Phiên đầu 28/12, sau phiên cuối trên HNX 23/12 và hai ngày tạm ngừng 24–25/12. Biên độ ±7%, tính vào VN-Index ngay; HNX-Index và HNX30 dừng tính từ cùng ngày.
+- **Lưu ý số liệu:** thanh khoản và khối ngoại HoSE từ 28/12 gồm cả nhóm này, không so sánh trực tiếp với trước đó.
+- **Thanh khoản khớp lệnh HoSE:** hơn 10.400 tỷ (28/12), 10.231,4 tỷ (29/12, +11,3% so với bình quân 30 phiên). → [[invest/daily/2026/12/2026-12-29|2026-12-29]]
+- Công ty chứng khoán tham gia lập sàn tài sản mã hóa (VPX, TCX, VIX, PSI): → [[invest/themes/tai-san-ma-hoa|tai-san-ma-hoa]]
+- Nguồn: bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**

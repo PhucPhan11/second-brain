@@ -45,3 +45,14 @@ Bất động sản nhà ở TP.HCM, quỹ đất lớn; tham gia dự án BT. F
 - Nguồn: TCBS Outlook 2027 – Báo cáo Chiến lược đầu tư (PDF, mục 6.2)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Nhà ở xã hội Bình Lợi và nhu cầu vốn (TCBS, đề ngày 24/12)
+- **TCBS:** báo cáo ghi không phải khuyến nghị đầu tư (2026-12-29).
+- Góp thêm 2.500 tỷ vào công ty con Khang Phúc; trình cổ đông dự án nhà ở xã hội Bình Lợi khoảng 93 ha, 38.409 tỷ. **Hạn lấy ý kiến 05/01/2027.**
+- Hai dự án trình cổ đông có tổng vốn 58.409 tỷ, bằng khoảng 135% tổng tài sản cuối Q3/2026.
+- Tồn kho tăng 2,4 lần từ cuối 2022. TCBS dự kiến nhu cầu vốn đạt đỉnh trong 2027–2028.
+- **Rủi ro:** bán hàng chậm lại sẽ gây áp lực trước tiên lên nhóm vay thêm để đầu tư; biên nhà ở xã hội mỏng (định mức 10%, đề xuất 13% còn là dự thảo).
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS BĐS dân cư](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf)
+
+**Quyết định của mình:**

@@ -39,3 +39,12 @@ Bất động sản. File ghi dồn, mới nhất ở dưới.
 - Nguồn: bản tin sáng MBS 16/12/2026
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: Bán dự án cũ để lấy vốn (TCBS, đề ngày 24/12)
+- **TCBS:** báo cáo ghi không phải khuyến nghị đầu tư (2026-12-29).
+- Bán 60,5 ha ở Đại Phước; huỷ góp vốn dự án Nam Tiến 2.
+- TCBS xếp DIG vào nhóm thu hẹp danh mục và quay vòng vốn.
+- Chi tiết ngành: [[invest/themes/nganh-bat-dong-san|nganh-bat-dong-san]]
+- Nguồn: [Báo cáo TCBS BĐS dân cư](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261229_BDS_Bao_cao_chuyen_de_xu_huong_phat_trien_du_an.pdf)
+
+**Quyết định của mình:**

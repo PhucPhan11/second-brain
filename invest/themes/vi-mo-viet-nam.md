@@ -276,3 +276,16 @@ Chủ đề vĩ mô kéo dài: sản xuất, xuất nhập khẩu, CPI, chính s
 - Nguồn: [Báo cáo chiến lược tuần MBS 28/12/2026](https://mbs.com.vn/files/uploads/2026/12/Bao-cao-Chien-luoc-thi-truong-tuan-28.12-31.12.2026.pdf)
 
 **Quyết định của mình:**
+
+### [[invest/daily/2026/12/2026-12-29|2026-12-29]]: VAT chung về 10% từ 01/01/2027; lãi suất liên ngân hàng phân hoá (28–29/12)
+- **VAT:** Bộ Tài chính xác nhận không gia hạn giảm 2 điểm % VAT, nên nhiều hàng hoá, dịch vụ tăng từ 8% lên 10% từ 01/01/2027, cùng lúc với đề xuất áp lại VAT 10% cho xăng dầu.
+- **CPI:** riêng VAT xăng dầu làm CPI tăng thêm ~0,25% (phương án 1) hoặc 0,33% (phương án 2) theo Bộ Tài chính. CPI bình quân 11 tháng +4,44%, sát mục tiêu khoảng 4,5% của 2026 và 2027.
+- **Lãi suất:** TCBS cho rằng giá tăng do thuế chỉ xảy ra một lần, khó đổi chính sách tiền tệ, nhưng làm hẹp dư địa giảm lãi suất. → [[invest/themes/nganh-dau-khi|nganh-dau-khi]]
+- **Liên ngân hàng 28/12 (VIRA):** qua đêm 1,6%/năm (−1,3 điểm %), 1 tuần 9,5%/năm (+0,7 điểm %). MBS ghi cuối tuần trước 2,97% và 7,3% ([[invest/daily/2026/12/2026-12-28|2026-12-28]]); mức 1 tuần không khớp với mức tăng 0,7 điểm của TCBS, có thể khác nguồn số liệu.
+- **OMO:** bơm ròng 6.960,4 tỷ (28/12).
+- **Tỷ giá trung tâm:** 25.701 (25/12) → 25.696 (28/12, suy ra) → 25.700 (29/12, +4 đ). Vietcombank 25.760–26.140.
+- **Quốc tế:** UST 10 năm ~5,04%. Ông Trump cho biết sẽ để đạo luật hạn chế Trung Quốc tiếp cận chip AI thành luật mà không ký. Mỹ không kích Havana 28/12, Cuba cắt quan hệ ngoại giao còn lại.
+- Liên quan: [[invest/themes/thuong-mai-dien-tu-ban-le|thuong-mai-dien-tu-ban-le]] · [[invest/themes/nganh-ngan-hang|nganh-ngan-hang]]
+- Nguồn: [Báo cáo TCBS VAT xăng dầu](https://www.tcbs.com.vn/wp-content/uploads/2026/12/20261228_Xang_dau_Cap_nhat_De_xuat_ap_lai_VAT_10_tac_dong_kinh_te_PLX_OIL.pdf) · bản tin TCBS 28/12 và 29/12/2026
+
+**Quyết định của mình:**
